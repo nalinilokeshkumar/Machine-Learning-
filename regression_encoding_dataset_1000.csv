@@ -1,0 +1,1001 @@
+area_sqft,bedrooms,property_age_years,city,property_type,locality,furnishing_level,monthly_rent
+2420,4,28,Pune,Apartment,Tech Park,Fully Furnished,14653
+2634,4,9,Chennai,Apartment,Suburban,Semi-Furnished,15904
+1266,1,4,Mumbai,Apartment,Tech Park,Unfurnished,12336
+1539,1,6,Pune,Apartment,Outskirts,Semi-Furnished,9301
+3333,5,4,Bengaluru,Independent House,Central,Unfurnished,18815
+3049,4,29,Mumbai,Apartment,Tech Park,Fully Furnished,18233
+1710,2,27,Pune,Villa,Suburban,Semi-Furnished,14174
+1185,3,25,Pune,Apartment,Central,Unfurnished,11582
+1369,2,22,Bengaluru,Independent House,Central,Unfurnished,11808
+2092,4,10,Chennai,Apartment,Outskirts,Fully Furnished,12148
+2179,3,14,Chennai,Independent House,Central,Unfurnished,14414
+1011,2,26,Mumbai,Apartment,Suburban,Fully Furnished,12360
+650,1,25,Hyderabad,Apartment,Central,Fully Furnished,9880
+1961,2,16,Pune,Villa,Suburban,Semi-Furnished,13807
+2883,5,25,Chennai,Apartment,Suburban,Unfurnished,13826
+915,1,10,Bengaluru,Apartment,Suburban,Semi-Furnished,9226
+1695,3,12,Hyderabad,Independent House,Suburban,Fully Furnished,12824
+942,1,26,Bengaluru,Independent House,Central,Unfurnished,10380
+1188,2,11,Pune,Apartment,Outskirts,Semi-Furnished,10546
+2317,3,23,Hyderabad,Apartment,Suburban,Unfurnished,11465
+1323,3,14,Pune,Villa,Outskirts,Semi-Furnished,11446
+1254,2,9,Chennai,Independent House,Central,Semi-Furnished,11550
+3487,5,6,Mumbai,Villa,Central,Semi-Furnished,21248
+975,2,18,Mumbai,Apartment,Suburban,Semi-Furnished,11768
+1027,2,14,Pune,Independent House,Suburban,Semi-Furnished,12089
+3286,5,11,Bengaluru,Apartment,Suburban,Unfurnished,15839
+2128,2,23,Chennai,Villa,Tech Park,Unfurnished,14051
+581,1,0,Bengaluru,Apartment,Suburban,Fully Furnished,9732
+1746,2,2,Bengaluru,Independent House,Suburban,Semi-Furnished,13452
+2174,4,29,Pune,Apartment,Outskirts,Semi-Furnished,11443
+1222,2,20,Pune,Apartment,Central,Fully Furnished,11619
+2122,2,17,Mumbai,Independent House,Suburban,Unfurnished,13415
+2428,4,0,Chennai,Apartment,Suburban,Unfurnished,13906
+1214,1,18,Chennai,Villa,Suburban,Unfurnished,10325
+2928,4,13,Chennai,Apartment,Central,Fully Furnished,16046
+1831,2,18,Bengaluru,Independent House,Tech Park,Semi-Furnished,14772
+3389,5,1,Bengaluru,Apartment,Tech Park,Semi-Furnished,20161
+717,1,17,Chennai,Apartment,Central,Unfurnished,7807
+1439,4,17,Bengaluru,Apartment,Outskirts,Unfurnished,8723
+2650,5,8,Hyderabad,Apartment,Tech Park,Semi-Furnished,14494
+3180,5,1,Chennai,Apartment,Suburban,Semi-Furnished,15990
+1126,2,30,Pune,Independent House,Tech Park,Fully Furnished,12321
+3440,4,21,Pune,Independent House,Outskirts,Fully Furnished,16211
+1040,1,19,Chennai,Independent House,Tech Park,Semi-Furnished,10834
+1719,3,23,Pune,Apartment,Tech Park,Semi-Furnished,12501
+1410,1,20,Pune,Apartment,Central,Fully Furnished,10888
+1744,3,4,Chennai,Apartment,Suburban,Semi-Furnished,11813
+3203,4,14,Chennai,Independent House,Suburban,Semi-Furnished,15978
+2685,4,27,Pune,Independent House,Central,Fully Furnished,14698
+2880,4,8,Bengaluru,Apartment,Suburban,Unfurnished,13443
+1224,2,30,Bengaluru,Independent House,Tech Park,Fully Furnished,11011
+3338,5,1,Bengaluru,Apartment,Central,Unfurnished,18002
+1778,4,10,Pune,Apartment,Suburban,Semi-Furnished,12605
+2439,4,10,Hyderabad,Apartment,Tech Park,Fully Furnished,15522
+2578,3,19,Pune,Apartment,Suburban,Semi-Furnished,11553
+2472,4,5,Pune,Independent House,Suburban,Semi-Furnished,13631
+2286,3,7,Chennai,Villa,Tech Park,Semi-Furnished,16232
+1914,3,20,Hyderabad,Apartment,Suburban,Unfurnished,8469
+2425,4,8,Bengaluru,Apartment,Central,Unfurnished,15735
+3211,5,27,Bengaluru,Independent House,Central,Unfurnished,15137
+1639,2,26,Hyderabad,Villa,Tech Park,Semi-Furnished,13631
+2008,3,9,Chennai,Independent House,Suburban,Semi-Furnished,12462
+999,1,17,Hyderabad,Apartment,Suburban,Unfurnished,9227
+1533,3,10,Pune,Independent House,Central,Fully Furnished,16907
+2805,5,10,Hyderabad,Apartment,Suburban,Semi-Furnished,12745
+2403,4,20,Hyderabad,Villa,Tech Park,Semi-Furnished,16272
+1094,2,9,Hyderabad,Apartment,Suburban,Semi-Furnished,8265
+2116,3,4,Chennai,Independent House,Tech Park,Unfurnished,14298
+2927,5,8,Bengaluru,Apartment,Suburban,Semi-Furnished,15451
+828,2,28,Chennai,Apartment,Suburban,Semi-Furnished,8696
+639,1,8,Bengaluru,Independent House,Tech Park,Unfurnished,9311
+1648,2,11,Chennai,Independent House,Suburban,Fully Furnished,13268
+2453,5,19,Mumbai,Apartment,Suburban,Fully Furnished,14243
+1405,2,3,Bengaluru,Villa,Tech Park,Semi-Furnished,15033
+2954,5,8,Bengaluru,Independent House,Suburban,Fully Furnished,16825
+3033,4,5,Chennai,Apartment,Suburban,Fully Furnished,14482
+2074,4,28,Chennai,Apartment,Tech Park,Semi-Furnished,14331
+1605,3,28,Hyderabad,Apartment,Central,Semi-Furnished,11600
+577,1,23,Hyderabad,Independent House,Suburban,Semi-Furnished,10344
+2956,5,7,Pune,Apartment,Central,Unfurnished,17042
+3181,5,19,Hyderabad,Apartment,Suburban,Unfurnished,13857
+1799,2,20,Chennai,Villa,Suburban,Unfurnished,12101
+2025,4,26,Pune,Villa,Outskirts,Semi-Furnished,12891
+2748,5,4,Bengaluru,Independent House,Central,Fully Furnished,19414
+2571,4,22,Bengaluru,Villa,Outskirts,Fully Furnished,15403
+862,1,6,Bengaluru,Independent House,Suburban,Semi-Furnished,10649
+2501,4,17,Pune,Independent House,Suburban,Unfurnished,13707
+3271,5,27,Chennai,Independent House,Suburban,Semi-Furnished,15959
+2740,4,1,Bengaluru,Apartment,Outskirts,Semi-Furnished,15083
+1916,2,4,Hyderabad,Apartment,Suburban,Fully Furnished,12447
+2046,4,25,Bengaluru,Apartment,Suburban,Fully Furnished,12816
+1242,1,0,Pune,Independent House,Tech Park,Fully Furnished,12150
+2465,4,21,Chennai,Apartment,Outskirts,Fully Furnished,12133
+1186,2,15,Chennai,Apartment,Suburban,Fully Furnished,9254
+1493,4,10,Chennai,Apartment,Tech Park,Semi-Furnished,11810
+1258,1,26,Hyderabad,Apartment,Suburban,Unfurnished,9770
+1473,2,26,Chennai,Apartment,Central,Unfurnished,10337
+1568,2,10,Bengaluru,Independent House,Suburban,Semi-Furnished,12877
+703,1,0,Bengaluru,Independent House,Central,Unfurnished,8695
+2639,3,3,Mumbai,Apartment,Suburban,Unfurnished,15068
+1795,2,3,Mumbai,Apartment,Outskirts,Fully Furnished,12189
+3347,4,30,Pune,Apartment,Central,Unfurnished,14845
+1001,2,18,Bengaluru,Independent House,Tech Park,Fully Furnished,12255
+2491,3,20,Mumbai,Independent House,Tech Park,Fully Furnished,15935
+996,1,7,Pune,Apartment,Outskirts,Semi-Furnished,6415
+2119,4,26,Pune,Independent House,Outskirts,Semi-Furnished,12910
+1947,2,22,Chennai,Apartment,Outskirts,Semi-Furnished,10217
+1818,3,23,Bengaluru,Apartment,Tech Park,Semi-Furnished,12250
+2447,3,14,Bengaluru,Villa,Suburban,Unfurnished,13789
+2976,5,21,Mumbai,Apartment,Central,Fully Furnished,16332
+1416,3,16,Chennai,Apartment,Suburban,Semi-Furnished,11005
+3042,4,11,Bengaluru,Apartment,Suburban,Unfurnished,16145
+1013,1,18,Chennai,Independent House,Central,Semi-Furnished,11150
+1344,2,10,Hyderabad,Villa,Outskirts,Semi-Furnished,9728
+1397,2,29,Bengaluru,Villa,Central,Semi-Furnished,13231
+3358,5,22,Mumbai,Apartment,Tech Park,Semi-Furnished,17464
+811,2,22,Pune,Apartment,Suburban,Unfurnished,9091
+1655,2,22,Pune,Independent House,Central,Semi-Furnished,13232
+1744,3,13,Chennai,Apartment,Central,Unfurnished,9440
+2891,5,29,Hyderabad,Villa,Suburban,Unfurnished,15807
+1932,4,6,Hyderabad,Independent House,Suburban,Unfurnished,12084
+3399,5,17,Hyderabad,Apartment,Central,Semi-Furnished,15543
+2708,4,2,Bengaluru,Independent House,Suburban,Semi-Furnished,15727
+2596,3,9,Chennai,Apartment,Central,Semi-Furnished,15066
+2747,3,17,Bengaluru,Apartment,Suburban,Unfurnished,11877
+942,2,15,Hyderabad,Apartment,Suburban,Unfurnished,9337
+1820,3,29,Chennai,Apartment,Suburban,Semi-Furnished,11754
+2238,3,19,Bengaluru,Independent House,Suburban,Unfurnished,13137
+1086,2,12,Bengaluru,Independent House,Central,Semi-Furnished,11460
+812,1,13,Hyderabad,Villa,Central,Fully Furnished,11289
+864,1,18,Bengaluru,Villa,Suburban,Semi-Furnished,11778
+2857,5,24,Mumbai,Apartment,Tech Park,Fully Furnished,15610
+2454,3,8,Hyderabad,Apartment,Tech Park,Unfurnished,14401
+1308,3,18,Chennai,Independent House,Tech Park,Unfurnished,11438
+2699,5,17,Hyderabad,Villa,Suburban,Semi-Furnished,15967
+2571,4,0,Bengaluru,Apartment,Suburban,Fully Furnished,13862
+2941,5,28,Mumbai,Apartment,Suburban,Fully Furnished,16034
+3226,4,17,Hyderabad,Apartment,Tech Park,Unfurnished,15662
+3141,5,7,Pune,Apartment,Tech Park,Fully Furnished,16028
+1002,2,19,Bengaluru,Independent House,Tech Park,Semi-Furnished,11898
+2797,4,21,Hyderabad,Apartment,Tech Park,Semi-Furnished,14709
+1648,3,28,Hyderabad,Independent House,Suburban,Unfurnished,10371
+1679,2,1,Mumbai,Independent House,Tech Park,Fully Furnished,15850
+2424,4,12,Hyderabad,Independent House,Tech Park,Unfurnished,12568
+2287,4,5,Chennai,Apartment,Suburban,Fully Furnished,14490
+1730,3,17,Bengaluru,Apartment,Tech Park,Semi-Furnished,14075
+3499,4,15,Chennai,Independent House,Central,Semi-Furnished,18969
+983,1,14,Hyderabad,Independent House,Tech Park,Semi-Furnished,11035
+745,2,30,Chennai,Apartment,Tech Park,Fully Furnished,9443
+538,1,16,Bengaluru,Villa,Central,Unfurnished,10188
+2934,3,12,Pune,Apartment,Outskirts,Unfurnished,12199
+1690,3,2,Mumbai,Independent House,Central,Semi-Furnished,15698
+1784,3,8,Bengaluru,Apartment,Tech Park,Semi-Furnished,12410
+2430,3,27,Hyderabad,Apartment,Tech Park,Unfurnished,13220
+1778,3,14,Bengaluru,Apartment,Outskirts,Unfurnished,12174
+2201,3,28,Hyderabad,Apartment,Tech Park,Semi-Furnished,12556
+628,1,16,Chennai,Apartment,Central,Unfurnished,7539
+926,2,16,Hyderabad,Apartment,Suburban,Unfurnished,7414
+3293,5,13,Pune,Apartment,Suburban,Fully Furnished,17179
+1825,4,17,Pune,Independent House,Central,Semi-Furnished,14114
+960,2,2,Bengaluru,Apartment,Suburban,Fully Furnished,11815
+1577,3,1,Mumbai,Independent House,Suburban,Fully Furnished,14036
+1471,3,14,Bengaluru,Independent House,Suburban,Unfurnished,12457
+1286,1,18,Bengaluru,Apartment,Suburban,Semi-Furnished,9798
+1345,3,17,Hyderabad,Apartment,Tech Park,Semi-Furnished,10650
+2675,4,13,Chennai,Independent House,Suburban,Semi-Furnished,14572
+775,1,9,Pune,Independent House,Tech Park,Unfurnished,8995
+1394,2,21,Pune,Apartment,Suburban,Unfurnished,11373
+1877,3,18,Chennai,Independent House,Suburban,Unfurnished,11895
+2097,3,1,Mumbai,Apartment,Suburban,Semi-Furnished,14689
+3136,3,14,Chennai,Apartment,Suburban,Fully Furnished,14622
+3266,5,22,Hyderabad,Independent House,Suburban,Semi-Furnished,15172
+1357,3,24,Bengaluru,Apartment,Suburban,Semi-Furnished,10509
+2095,4,8,Mumbai,Independent House,Central,Fully Furnished,17831
+518,1,28,Bengaluru,Apartment,Suburban,Semi-Furnished,7409
+2332,5,20,Bengaluru,Independent House,Outskirts,Unfurnished,12164
+916,2,13,Chennai,Apartment,Suburban,Fully Furnished,10179
+673,1,19,Mumbai,Apartment,Tech Park,Semi-Furnished,10657
+2499,5,27,Mumbai,Apartment,Suburban,Unfurnished,15561
+993,2,7,Pune,Apartment,Tech Park,Semi-Furnished,11089
+1906,2,4,Mumbai,Independent House,Tech Park,Fully Furnished,16002
+758,1,13,Mumbai,Apartment,Tech Park,Unfurnished,10704
+2725,4,2,Hyderabad,Apartment,Tech Park,Semi-Furnished,14295
+2783,5,25,Chennai,Apartment,Central,Unfurnished,13802
+2203,3,30,Pune,Apartment,Suburban,Unfurnished,10351
+3000,5,18,Hyderabad,Independent House,Central,Unfurnished,15041
+1782,3,30,Chennai,Apartment,Tech Park,Semi-Furnished,12458
+1018,2,2,Bengaluru,Villa,Outskirts,Fully Furnished,12009
+911,1,19,Pune,Apartment,Suburban,Unfurnished,8280
+1118,2,13,Bengaluru,Independent House,Tech Park,Unfurnished,9029
+1061,2,8,Mumbai,Apartment,Central,Unfurnished,13518
+1436,3,9,Bengaluru,Apartment,Outskirts,Unfurnished,8956
+1103,1,16,Bengaluru,Independent House,Outskirts,Semi-Furnished,11193
+2253,3,19,Pune,Villa,Central,Semi-Furnished,14122
+902,2,5,Bengaluru,Independent House,Outskirts,Semi-Furnished,9138
+2347,5,19,Bengaluru,Apartment,Tech Park,Semi-Furnished,12741
+1469,2,28,Hyderabad,Apartment,Central,Semi-Furnished,11251
+2545,4,0,Mumbai,Independent House,Suburban,Unfurnished,14853
+2014,4,27,Bengaluru,Apartment,Suburban,Unfurnished,10849
+3211,5,18,Chennai,Independent House,Outskirts,Fully Furnished,14448
+1792,3,10,Pune,Apartment,Central,Fully Furnished,14363
+1350,2,22,Mumbai,Apartment,Tech Park,Fully Furnished,13185
+2247,4,19,Hyderabad,Independent House,Tech Park,Fully Furnished,16695
+2459,5,23,Bengaluru,Independent House,Central,Semi-Furnished,15362
+1790,3,2,Bengaluru,Apartment,Suburban,Fully Furnished,13416
+2157,3,1,Bengaluru,Apartment,Outskirts,Semi-Furnished,11074
+1886,3,19,Bengaluru,Independent House,Outskirts,Unfurnished,10854
+1383,3,9,Hyderabad,Apartment,Suburban,Unfurnished,9882
+1406,2,7,Bengaluru,Apartment,Central,Unfurnished,12056
+3218,5,13,Hyderabad,Apartment,Central,Unfurnished,16938
+2510,3,22,Pune,Independent House,Tech Park,Semi-Furnished,15523
+741,2,5,Hyderabad,Independent House,Suburban,Semi-Furnished,9473
+3385,4,30,Bengaluru,Apartment,Tech Park,Fully Furnished,17457
+2622,4,13,Pune,Apartment,Suburban,Semi-Furnished,13982
+603,1,4,Pune,Apartment,Tech Park,Unfurnished,8744
+2670,5,2,Pune,Apartment,Central,Semi-Furnished,15529
+2248,3,26,Bengaluru,Apartment,Central,Semi-Furnished,13097
+3242,5,3,Bengaluru,Apartment,Tech Park,Unfurnished,18291
+1943,3,12,Mumbai,Independent House,Tech Park,Unfurnished,14667
+2032,4,20,Chennai,Apartment,Suburban,Semi-Furnished,12524
+1410,1,15,Chennai,Apartment,Suburban,Unfurnished,9100
+1431,1,8,Hyderabad,Apartment,Suburban,Fully Furnished,12996
+2335,5,3,Hyderabad,Villa,Suburban,Fully Furnished,17693
+2975,5,22,Mumbai,Independent House,Central,Semi-Furnished,17259
+3167,4,15,Chennai,Apartment,Tech Park,Unfurnished,14929
+2801,4,1,Mumbai,Villa,Suburban,Fully Furnished,18244
+2310,4,5,Bengaluru,Apartment,Outskirts,Semi-Furnished,12957
+1976,4,17,Hyderabad,Apartment,Central,Unfurnished,12153
+1486,4,5,Hyderabad,Villa,Central,Semi-Furnished,15091
+2792,5,12,Bengaluru,Apartment,Outskirts,Semi-Furnished,15280
+1420,2,3,Bengaluru,Apartment,Suburban,Semi-Furnished,10165
+1267,3,24,Chennai,Apartment,Outskirts,Unfurnished,7315
+3097,4,19,Mumbai,Apartment,Central,Semi-Furnished,16514
+2248,3,24,Hyderabad,Independent House,Tech Park,Unfurnished,12798
+1530,1,1,Mumbai,Apartment,Outskirts,Unfurnished,12017
+3089,4,11,Pune,Apartment,Tech Park,Unfurnished,16193
+3387,5,8,Chennai,Apartment,Central,Fully Furnished,18753
+1420,1,19,Pune,Apartment,Suburban,Unfurnished,9039
+2040,3,25,Bengaluru,Apartment,Suburban,Semi-Furnished,11851
+1925,2,7,Bengaluru,Apartment,Suburban,Semi-Furnished,10921
+2590,2,23,Pune,Independent House,Suburban,Fully Furnished,14808
+3351,4,17,Pune,Apartment,Central,Semi-Furnished,16914
+2123,3,25,Bengaluru,Apartment,Suburban,Fully Furnished,14041
+2885,4,2,Hyderabad,Apartment,Suburban,Unfurnished,14079
+2267,5,30,Hyderabad,Apartment,Suburban,Unfurnished,12033
+3156,4,13,Mumbai,Apartment,Central,Semi-Furnished,17496
+1684,3,8,Hyderabad,Independent House,Suburban,Semi-Furnished,13329
+1625,2,5,Chennai,Apartment,Outskirts,Fully Furnished,9364
+1738,3,30,Chennai,Villa,Suburban,Fully Furnished,13912
+3490,5,27,Chennai,Villa,Suburban,Semi-Furnished,17346
+2315,4,4,Hyderabad,Apartment,Suburban,Fully Furnished,13229
+915,1,13,Mumbai,Apartment,Tech Park,Semi-Furnished,9110
+574,1,22,Chennai,Apartment,Suburban,Unfurnished,7143
+2032,3,18,Bengaluru,Independent House,Outskirts,Semi-Furnished,13410
+2908,4,5,Bengaluru,Apartment,Tech Park,Unfurnished,16989
+1912,4,11,Pune,Independent House,Suburban,Fully Furnished,14440
+2159,4,11,Pune,Independent House,Tech Park,Unfurnished,16005
+2886,4,8,Bengaluru,Independent House,Tech Park,Semi-Furnished,16762
+2025,3,29,Bengaluru,Apartment,Central,Semi-Furnished,13855
+3222,5,6,Hyderabad,Villa,Suburban,Unfurnished,16640
+2396,3,21,Bengaluru,Apartment,Outskirts,Unfurnished,10773
+2680,4,28,Pune,Apartment,Tech Park,Semi-Furnished,13658
+2834,4,24,Chennai,Apartment,Suburban,Unfurnished,11417
+2362,3,24,Bengaluru,Villa,Central,Semi-Furnished,16889
+602,1,4,Mumbai,Apartment,Outskirts,Semi-Furnished,8157
+1754,2,4,Bengaluru,Independent House,Central,Unfurnished,12682
+881,2,24,Chennai,Apartment,Tech Park,Unfurnished,8008
+2007,3,23,Bengaluru,Villa,Suburban,Fully Furnished,14346
+886,3,22,Bengaluru,Apartment,Outskirts,Fully Furnished,10808
+2003,4,12,Bengaluru,Apartment,Tech Park,Unfurnished,15151
+1499,3,16,Bengaluru,Villa,Outskirts,Fully Furnished,11083
+512,1,0,Bengaluru,Apartment,Outskirts,Semi-Furnished,7606
+830,3,9,Bengaluru,Apartment,Tech Park,Semi-Furnished,10157
+1984,3,16,Hyderabad,Apartment,Tech Park,Semi-Furnished,13586
+690,1,3,Pune,Apartment,Tech Park,Semi-Furnished,10122
+3061,4,4,Chennai,Apartment,Central,Fully Furnished,16375
+2764,5,1,Chennai,Apartment,Outskirts,Semi-Furnished,14075
+2613,4,6,Hyderabad,Apartment,Suburban,Semi-Furnished,13688
+975,2,30,Mumbai,Independent House,Tech Park,Semi-Furnished,13150
+2877,5,21,Mumbai,Apartment,Outskirts,Unfurnished,14439
+2386,4,29,Bengaluru,Apartment,Suburban,Semi-Furnished,13708
+1641,3,7,Bengaluru,Apartment,Central,Unfurnished,10181
+451,1,18,Bengaluru,Apartment,Suburban,Unfurnished,7527
+2063,2,27,Bengaluru,Independent House,Outskirts,Unfurnished,12592
+2878,5,10,Hyderabad,Villa,Suburban,Unfurnished,17337
+552,1,20,Chennai,Villa,Central,Semi-Furnished,9147
+610,1,21,Bengaluru,Apartment,Tech Park,Semi-Furnished,8904
+1618,2,25,Chennai,Apartment,Tech Park,Semi-Furnished,10091
+2010,3,30,Hyderabad,Apartment,Central,Unfurnished,13361
+1897,2,19,Bengaluru,Apartment,Suburban,Semi-Furnished,11849
+1750,2,18,Pune,Apartment,Tech Park,Semi-Furnished,11174
+1228,1,26,Bengaluru,Independent House,Outskirts,Semi-Furnished,9190
+632,1,21,Mumbai,Apartment,Outskirts,Semi-Furnished,5686
+545,1,11,Bengaluru,Apartment,Suburban,Semi-Furnished,7723
+751,2,19,Pune,Apartment,Suburban,Semi-Furnished,8955
+2556,4,17,Mumbai,Apartment,Central,Fully Furnished,17264
+2848,5,7,Mumbai,Apartment,Outskirts,Fully Furnished,13969
+1777,2,15,Pune,Apartment,Central,Semi-Furnished,12014
+686,1,19,Pune,Independent House,Central,Semi-Furnished,11244
+1718,3,28,Hyderabad,Apartment,Outskirts,Unfurnished,7691
+3457,5,17,Pune,Apartment,Tech Park,Fully Furnished,17651
+1212,2,5,Bengaluru,Apartment,Tech Park,Semi-Furnished,11680
+1948,4,30,Hyderabad,Independent House,Suburban,Unfurnished,13484
+2090,3,17,Hyderabad,Apartment,Suburban,Fully Furnished,12467
+1456,3,8,Mumbai,Independent House,Suburban,Semi-Furnished,13193
+1786,2,23,Chennai,Villa,Suburban,Unfurnished,12785
+1889,2,11,Chennai,Apartment,Suburban,Unfurnished,9778
+1896,3,11,Hyderabad,Independent House,Suburban,Unfurnished,12038
+2639,5,26,Bengaluru,Apartment,Outskirts,Semi-Furnished,12612
+2222,4,26,Bengaluru,Villa,Tech Park,Unfurnished,14771
+612,1,16,Chennai,Apartment,Tech Park,Fully Furnished,10379
+469,1,11,Chennai,Villa,Central,Fully Furnished,12139
+1703,2,26,Bengaluru,Apartment,Suburban,Semi-Furnished,10232
+3219,5,5,Chennai,Apartment,Central,Semi-Furnished,17208
+562,1,23,Chennai,Apartment,Suburban,Unfurnished,8537
+666,1,18,Chennai,Independent House,Suburban,Unfurnished,7790
+2522,5,26,Chennai,Apartment,Central,Semi-Furnished,14807
+1825,2,13,Pune,Apartment,Tech Park,Unfurnished,11474
+1153,1,25,Chennai,Independent House,Suburban,Unfurnished,9190
+1082,3,0,Mumbai,Independent House,Tech Park,Semi-Furnished,12255
+2478,4,23,Mumbai,Apartment,Central,Unfurnished,16138
+2048,3,2,Hyderabad,Apartment,Central,Semi-Furnished,13064
+2397,4,19,Chennai,Apartment,Suburban,Semi-Furnished,14102
+1304,2,6,Hyderabad,Independent House,Central,Fully Furnished,12509
+2055,1,29,Pune,Apartment,Suburban,Semi-Furnished,10198
+3073,4,23,Hyderabad,Independent House,Tech Park,Fully Furnished,17710
+1415,2,3,Pune,Apartment,Suburban,Semi-Furnished,11931
+1659,2,27,Hyderabad,Apartment,Central,Fully Furnished,12157
+949,2,7,Hyderabad,Apartment,Outskirts,Semi-Furnished,9163
+2398,4,16,Chennai,Apartment,Suburban,Unfurnished,12456
+549,1,2,Pune,Independent House,Outskirts,Fully Furnished,9105
+1209,1,3,Bengaluru,Apartment,Suburban,Unfurnished,9258
+2625,4,7,Pune,Apartment,Tech Park,Unfurnished,15311
+509,1,16,Mumbai,Villa,Central,Unfurnished,10875
+3467,5,16,Bengaluru,Villa,Suburban,Semi-Furnished,19547
+1683,2,26,Hyderabad,Independent House,Outskirts,Semi-Furnished,9780
+1666,4,5,Bengaluru,Apartment,Tech Park,Semi-Furnished,13492
+2086,2,23,Pune,Apartment,Suburban,Fully Furnished,12828
+2400,3,0,Bengaluru,Independent House,Outskirts,Unfurnished,13111
+1852,3,9,Mumbai,Apartment,Central,Semi-Furnished,14066
+3147,4,5,Bengaluru,Apartment,Central,Semi-Furnished,16857
+3385,5,3,Mumbai,Independent House,Central,Fully Furnished,21028
+1061,2,18,Pune,Apartment,Outskirts,Unfurnished,7222
+2606,4,27,Hyderabad,Apartment,Suburban,Unfurnished,12444
+1368,2,20,Pune,Villa,Outskirts,Semi-Furnished,10782
+3487,5,26,Pune,Independent House,Central,Semi-Furnished,18481
+1222,2,18,Mumbai,Apartment,Tech Park,Fully Furnished,12366
+1350,2,1,Bengaluru,Apartment,Tech Park,Semi-Furnished,13717
+2629,4,10,Hyderabad,Apartment,Central,Fully Furnished,15530
+2857,5,25,Bengaluru,Apartment,Central,Semi-Furnished,15611
+842,2,1,Hyderabad,Independent House,Central,Unfurnished,10969
+2145,2,3,Bengaluru,Independent House,Tech Park,Unfurnished,12785
+1504,2,25,Hyderabad,Apartment,Suburban,Unfurnished,8500
+2316,2,1,Hyderabad,Apartment,Suburban,Semi-Furnished,12341
+2148,4,29,Chennai,Independent House,Suburban,Semi-Furnished,14128
+3457,5,23,Hyderabad,Apartment,Tech Park,Semi-Furnished,16345
+3298,5,20,Pune,Apartment,Suburban,Semi-Furnished,15140
+2445,3,16,Pune,Apartment,Suburban,Semi-Furnished,14168
+2522,5,2,Hyderabad,Independent House,Tech Park,Semi-Furnished,17652
+3192,4,12,Hyderabad,Apartment,Central,Semi-Furnished,17293
+1009,2,25,Mumbai,Independent House,Tech Park,Semi-Furnished,11226
+2664,5,28,Bengaluru,Apartment,Central,Semi-Furnished,14839
+2805,4,13,Bengaluru,Independent House,Suburban,Semi-Furnished,17238
+838,1,26,Bengaluru,Apartment,Tech Park,Semi-Furnished,9657
+3138,5,24,Hyderabad,Apartment,Outskirts,Semi-Furnished,13419
+2583,5,1,Chennai,Apartment,Outskirts,Semi-Furnished,14276
+1509,3,19,Pune,Apartment,Suburban,Semi-Furnished,11870
+1927,4,19,Hyderabad,Apartment,Suburban,Semi-Furnished,11577
+1943,4,16,Chennai,Apartment,Suburban,Unfurnished,11958
+3253,5,23,Mumbai,Apartment,Suburban,Semi-Furnished,17280
+3407,5,27,Pune,Apartment,Suburban,Fully Furnished,15045
+2911,5,17,Bengaluru,Villa,Suburban,Unfurnished,16409
+2439,3,9,Chennai,Apartment,Suburban,Fully Furnished,12864
+767,2,30,Chennai,Independent House,Suburban,Unfurnished,7775
+3241,5,29,Bengaluru,Villa,Suburban,Semi-Furnished,16644
+858,1,21,Bengaluru,Apartment,Central,Semi-Furnished,10436
+958,1,19,Mumbai,Independent House,Tech Park,Unfurnished,10817
+662,1,3,Chennai,Independent House,Outskirts,Fully Furnished,8622
+3341,5,12,Chennai,Independent House,Central,Semi-Furnished,17972
+1954,4,6,Pune,Apartment,Outskirts,Fully Furnished,11301
+1169,1,15,Hyderabad,Apartment,Tech Park,Unfurnished,9916
+696,1,25,Mumbai,Apartment,Suburban,Fully Furnished,10805
+1706,3,6,Pune,Apartment,Central,Fully Furnished,13591
+2657,4,30,Chennai,Villa,Central,Semi-Furnished,15947
+3484,5,4,Chennai,Villa,Central,Unfurnished,19222
+2135,4,3,Mumbai,Apartment,Tech Park,Semi-Furnished,13523
+2302,3,30,Pune,Independent House,Tech Park,Semi-Furnished,14317
+3000,5,3,Mumbai,Apartment,Central,Fully Furnished,21307
+3201,5,22,Bengaluru,Villa,Outskirts,Semi-Furnished,16072
+1303,1,23,Mumbai,Apartment,Central,Unfurnished,10944
+3476,4,10,Hyderabad,Villa,Outskirts,Unfurnished,16419
+2033,3,1,Bengaluru,Independent House,Tech Park,Semi-Furnished,16355
+3287,5,9,Hyderabad,Apartment,Suburban,Fully Furnished,17325
+808,2,2,Pune,Apartment,Central,Unfurnished,8367
+747,1,20,Bengaluru,Independent House,Outskirts,Semi-Furnished,8926
+3148,3,27,Chennai,Apartment,Tech Park,Fully Furnished,17661
+2502,4,30,Pune,Apartment,Suburban,Unfurnished,12964
+983,1,24,Chennai,Villa,Central,Unfurnished,9895
+3180,5,24,Chennai,Apartment,Central,Semi-Furnished,16402
+762,1,27,Chennai,Apartment,Outskirts,Semi-Furnished,5683
+2531,4,23,Chennai,Apartment,Outskirts,Unfurnished,12590
+1075,2,20,Mumbai,Apartment,Tech Park,Fully Furnished,11197
+665,1,30,Pune,Villa,Tech Park,Semi-Furnished,10463
+2909,4,9,Bengaluru,Apartment,Tech Park,Fully Furnished,15732
+3035,5,12,Mumbai,Apartment,Tech Park,Fully Furnished,17392
+772,2,28,Mumbai,Apartment,Suburban,Fully Furnished,11599
+734,1,9,Chennai,Villa,Outskirts,Semi-Furnished,9480
+2324,4,9,Pune,Apartment,Suburban,Unfurnished,12472
+537,1,4,Bengaluru,Independent House,Suburban,Semi-Furnished,8867
+2726,3,8,Mumbai,Independent House,Tech Park,Unfurnished,14530
+3243,5,18,Hyderabad,Independent House,Outskirts,Semi-Furnished,13924
+2741,4,27,Hyderabad,Villa,Tech Park,Unfurnished,15542
+1153,1,4,Bengaluru,Independent House,Suburban,Semi-Furnished,12074
+1029,2,21,Mumbai,Villa,Suburban,Unfurnished,11212
+2526,4,23,Bengaluru,Apartment,Suburban,Unfurnished,14483
+638,1,27,Bengaluru,Independent House,Central,Unfurnished,8929
+2090,3,23,Bengaluru,Apartment,Suburban,Semi-Furnished,12090
+1819,3,4,Pune,Apartment,Suburban,Fully Furnished,11918
+2721,4,15,Bengaluru,Villa,Central,Unfurnished,17631
+1067,1,29,Mumbai,Villa,Tech Park,Fully Furnished,14873
+2775,5,28,Hyderabad,Independent House,Central,Fully Furnished,14932
+2583,4,18,Bengaluru,Apartment,Central,Semi-Furnished,14803
+1178,2,29,Bengaluru,Apartment,Tech Park,Semi-Furnished,11607
+1538,1,20,Bengaluru,Apartment,Central,Semi-Furnished,10178
+651,1,2,Hyderabad,Apartment,Tech Park,Unfurnished,9537
+1820,2,28,Pune,Apartment,Outskirts,Semi-Furnished,10661
+1245,3,5,Bengaluru,Apartment,Central,Unfurnished,11910
+796,1,11,Pune,Apartment,Outskirts,Fully Furnished,8822
+2158,4,7,Bengaluru,Independent House,Outskirts,Fully Furnished,15502
+2181,3,22,Pune,Apartment,Tech Park,Fully Furnished,15394
+712,1,0,Mumbai,Villa,Tech Park,Semi-Furnished,12889
+1016,1,19,Pune,Independent House,Outskirts,Semi-Furnished,8249
+702,2,26,Pune,Apartment,Outskirts,Fully Furnished,7076
+2521,3,24,Pune,Apartment,Suburban,Unfurnished,13143
+1481,1,9,Bengaluru,Apartment,Outskirts,Unfurnished,7721
+667,1,27,Bengaluru,Villa,Tech Park,Semi-Furnished,10608
+1034,1,11,Bengaluru,Apartment,Outskirts,Semi-Furnished,8619
+3427,5,21,Hyderabad,Apartment,Outskirts,Semi-Furnished,13949
+1230,1,15,Pune,Villa,Suburban,Unfurnished,11110
+2538,3,2,Hyderabad,Villa,Tech Park,Semi-Furnished,18598
+1879,1,0,Mumbai,Apartment,Tech Park,Unfurnished,12886
+1004,1,5,Bengaluru,Apartment,Central,Unfurnished,10042
+1387,3,28,Pune,Apartment,Suburban,Unfurnished,10616
+493,1,29,Bengaluru,Apartment,Suburban,Semi-Furnished,7996
+2729,4,12,Bengaluru,Apartment,Suburban,Fully Furnished,16486
+1470,2,30,Pune,Apartment,Outskirts,Semi-Furnished,8885
+1973,2,1,Mumbai,Villa,Central,Semi-Furnished,16075
+916,1,29,Hyderabad,Apartment,Suburban,Fully Furnished,7163
+2964,5,7,Bengaluru,Independent House,Outskirts,Semi-Furnished,14002
+1116,2,1,Hyderabad,Apartment,Outskirts,Fully Furnished,8046
+2177,4,23,Bengaluru,Independent House,Outskirts,Semi-Furnished,12978
+3112,5,11,Mumbai,Independent House,Outskirts,Semi-Furnished,15164
+2625,4,9,Pune,Independent House,Outskirts,Unfurnished,14438
+2290,4,23,Bengaluru,Villa,Tech Park,Unfurnished,15201
+3159,5,10,Bengaluru,Apartment,Outskirts,Fully Furnished,15214
+988,1,23,Bengaluru,Apartment,Suburban,Fully Furnished,8930
+3389,5,6,Mumbai,Apartment,Outskirts,Fully Furnished,17457
+2148,2,2,Chennai,Apartment,Central,Fully Furnished,13497
+1700,2,10,Pune,Villa,Suburban,Unfurnished,11633
+1230,3,18,Hyderabad,Apartment,Suburban,Fully Furnished,11893
+2722,3,6,Hyderabad,Independent House,Tech Park,Semi-Furnished,15915
+3428,5,4,Bengaluru,Apartment,Outskirts,Fully Furnished,16057
+2555,4,23,Mumbai,Apartment,Central,Unfurnished,15608
+549,1,15,Chennai,Apartment,Outskirts,Unfurnished,6336
+1881,2,13,Hyderabad,Independent House,Suburban,Fully Furnished,13210
+2684,5,7,Pune,Independent House,Outskirts,Fully Furnished,14436
+1662,3,0,Hyderabad,Apartment,Tech Park,Semi-Furnished,14604
+2808,5,1,Mumbai,Apartment,Outskirts,Semi-Furnished,14780
+2607,3,21,Bengaluru,Independent House,Outskirts,Semi-Furnished,14580
+654,1,2,Hyderabad,Apartment,Suburban,Fully Furnished,9263
+2152,3,7,Chennai,Villa,Suburban,Semi-Furnished,15281
+974,1,28,Chennai,Apartment,Tech Park,Semi-Furnished,9896
+1934,4,10,Bengaluru,Apartment,Outskirts,Semi-Furnished,12844
+1622,3,23,Bengaluru,Apartment,Suburban,Semi-Furnished,10565
+2911,4,10,Bengaluru,Apartment,Suburban,Semi-Furnished,16031
+3098,5,28,Chennai,Apartment,Central,Semi-Furnished,17458
+1857,2,25,Chennai,Apartment,Central,Fully Furnished,12342
+2088,2,14,Hyderabad,Villa,Central,Fully Furnished,15286
+2360,3,21,Hyderabad,Apartment,Suburban,Fully Furnished,12590
+2449,3,12,Chennai,Apartment,Tech Park,Semi-Furnished,13641
+2388,4,29,Chennai,Apartment,Suburban,Semi-Furnished,14250
+2838,5,11,Bengaluru,Apartment,Suburban,Semi-Furnished,14411
+3446,5,25,Hyderabad,Apartment,Central,Fully Furnished,16314
+2976,4,19,Chennai,Apartment,Suburban,Semi-Furnished,15844
+861,1,19,Bengaluru,Independent House,Tech Park,Semi-Furnished,11265
+1903,3,10,Chennai,Apartment,Suburban,Semi-Furnished,14005
+1857,2,25,Chennai,Villa,Tech Park,Semi-Furnished,13069
+2002,3,23,Bengaluru,Apartment,Tech Park,Semi-Furnished,13033
+2062,3,25,Hyderabad,Villa,Central,Unfurnished,13361
+2640,4,24,Hyderabad,Apartment,Outskirts,Semi-Furnished,12293
+1734,3,4,Pune,Apartment,Tech Park,Semi-Furnished,11315
+1253,3,27,Hyderabad,Independent House,Suburban,Unfurnished,10783
+1846,3,26,Hyderabad,Independent House,Central,Fully Furnished,14048
+3057,5,7,Chennai,Independent House,Tech Park,Semi-Furnished,17203
+1400,3,30,Pune,Apartment,Tech Park,Unfurnished,10089
+513,1,16,Hyderabad,Independent House,Suburban,Fully Furnished,8602
+3428,5,9,Chennai,Independent House,Outskirts,Semi-Furnished,16599
+1047,1,6,Hyderabad,Independent House,Suburban,Fully Furnished,9925
+2289,3,11,Chennai,Apartment,Tech Park,Semi-Furnished,14123
+2891,4,1,Hyderabad,Independent House,Suburban,Fully Furnished,18293
+1287,2,21,Pune,Independent House,Central,Semi-Furnished,13295
+1488,3,21,Mumbai,Villa,Outskirts,Semi-Furnished,11175
+1305,2,20,Mumbai,Apartment,Tech Park,Unfurnished,10857
+907,1,17,Hyderabad,Apartment,Tech Park,Semi-Furnished,9869
+916,1,11,Hyderabad,Independent House,Suburban,Semi-Furnished,9815
+1019,2,22,Pune,Apartment,Central,Semi-Furnished,9190
+1847,3,27,Chennai,Independent House,Tech Park,Semi-Furnished,13260
+2069,3,2,Pune,Apartment,Tech Park,Fully Furnished,14296
+498,2,11,Hyderabad,Apartment,Suburban,Semi-Furnished,10274
+3031,5,30,Bengaluru,Independent House,Outskirts,Unfurnished,13737
+2512,4,26,Bengaluru,Apartment,Suburban,Fully Furnished,15156
+665,1,30,Pune,Apartment,Suburban,Semi-Furnished,6656
+3021,4,5,Bengaluru,Independent House,Central,Fully Furnished,17194
+542,1,14,Chennai,Independent House,Central,Fully Furnished,11408
+2160,3,4,Chennai,Villa,Suburban,Fully Furnished,16281
+1869,3,26,Bengaluru,Apartment,Tech Park,Fully Furnished,12243
+1982,3,16,Chennai,Apartment,Central,Semi-Furnished,13114
+3367,4,7,Pune,Villa,Suburban,Unfurnished,15812
+3278,5,2,Bengaluru,Apartment,Suburban,Semi-Furnished,16481
+1301,2,22,Pune,Apartment,Suburban,Fully Furnished,11295
+2218,2,25,Mumbai,Apartment,Central,Semi-Furnished,13541
+3376,5,27,Chennai,Apartment,Outskirts,Fully Furnished,14500
+2673,4,30,Bengaluru,Villa,Suburban,Unfurnished,13846
+3158,5,25,Hyderabad,Independent House,Outskirts,Semi-Furnished,13973
+1776,2,24,Bengaluru,Independent House,Tech Park,Semi-Furnished,14432
+1313,3,25,Chennai,Apartment,Central,Semi-Furnished,11348
+2008,3,30,Mumbai,Apartment,Tech Park,Unfurnished,11915
+2942,4,14,Mumbai,Apartment,Tech Park,Unfurnished,15665
+3283,4,23,Pune,Apartment,Tech Park,Fully Furnished,14922
+2542,5,25,Chennai,Apartment,Outskirts,Semi-Furnished,11550
+2605,5,3,Pune,Apartment,Outskirts,Unfurnished,14310
+2011,3,21,Pune,Apartment,Outskirts,Unfurnished,10000
+1425,3,10,Chennai,Apartment,Outskirts,Semi-Furnished,11594
+1740,3,4,Hyderabad,Independent House,Central,Unfurnished,13238
+1968,4,5,Bengaluru,Apartment,Tech Park,Semi-Furnished,14075
+2938,4,3,Bengaluru,Apartment,Outskirts,Fully Furnished,15412
+2144,5,27,Hyderabad,Independent House,Tech Park,Unfurnished,11332
+2869,5,23,Bengaluru,Independent House,Suburban,Semi-Furnished,15924
+533,1,3,Bengaluru,Independent House,Central,Unfurnished,10390
+2759,4,19,Pune,Apartment,Suburban,Semi-Furnished,15376
+1997,3,20,Mumbai,Independent House,Suburban,Fully Furnished,15412
+3495,4,16,Hyderabad,Apartment,Suburban,Semi-Furnished,14499
+1889,3,18,Pune,Apartment,Suburban,Fully Furnished,13525
+1909,2,28,Mumbai,Apartment,Suburban,Unfurnished,11213
+838,2,16,Bengaluru,Apartment,Suburban,Semi-Furnished,8726
+2911,4,20,Chennai,Apartment,Suburban,Semi-Furnished,14390
+2590,4,17,Chennai,Apartment,Tech Park,Semi-Furnished,14292
+3081,4,12,Bengaluru,Independent House,Central,Fully Furnished,19315
+732,1,27,Pune,Apartment,Suburban,Unfurnished,7779
+1095,3,12,Chennai,Apartment,Suburban,Fully Furnished,11095
+3125,5,24,Chennai,Apartment,Suburban,Fully Furnished,16343
+578,1,18,Bengaluru,Apartment,Suburban,Semi-Furnished,9437
+2000,3,21,Bengaluru,Apartment,Outskirts,Semi-Furnished,11710
+1684,3,23,Mumbai,Apartment,Tech Park,Semi-Furnished,14329
+3316,5,22,Bengaluru,Apartment,Suburban,Unfurnished,15771
+3063,4,17,Bengaluru,Independent House,Outskirts,Fully Furnished,15518
+3185,5,19,Chennai,Villa,Central,Semi-Furnished,19299
+1332,1,15,Hyderabad,Apartment,Suburban,Fully Furnished,10190
+2242,4,10,Hyderabad,Independent House,Suburban,Semi-Furnished,14088
+2585,5,22,Hyderabad,Independent House,Central,Semi-Furnished,17338
+3401,5,27,Bengaluru,Villa,Outskirts,Semi-Furnished,17837
+472,1,21,Bengaluru,Independent House,Outskirts,Semi-Furnished,7789
+3430,5,23,Pune,Villa,Outskirts,Fully Furnished,16510
+1534,2,25,Hyderabad,Villa,Suburban,Unfurnished,12613
+841,1,11,Hyderabad,Independent House,Outskirts,Fully Furnished,9841
+2327,4,1,Hyderabad,Apartment,Suburban,Fully Furnished,14626
+2834,5,10,Pune,Apartment,Central,Fully Furnished,16462
+845,1,23,Bengaluru,Apartment,Central,Semi-Furnished,10188
+574,1,25,Chennai,Apartment,Outskirts,Fully Furnished,7111
+3185,5,15,Hyderabad,Apartment,Tech Park,Semi-Furnished,15566
+3298,5,24,Chennai,Apartment,Central,Fully Furnished,17112
+926,1,2,Pune,Apartment,Outskirts,Unfurnished,8043
+3208,5,19,Hyderabad,Apartment,Tech Park,Semi-Furnished,15694
+3225,5,21,Pune,Independent House,Tech Park,Semi-Furnished,17891
+3493,5,15,Mumbai,Apartment,Suburban,Semi-Furnished,18470
+1110,1,22,Hyderabad,Apartment,Outskirts,Semi-Furnished,8564
+2215,4,15,Mumbai,Independent House,Outskirts,Fully Furnished,14228
+3483,3,16,Hyderabad,Independent House,Tech Park,Unfurnished,16825
+3203,5,18,Mumbai,Villa,Central,Semi-Furnished,19536
+2295,3,24,Chennai,Independent House,Tech Park,Unfurnished,12277
+1051,2,7,Hyderabad,Villa,Central,Fully Furnished,13998
+707,1,9,Hyderabad,Apartment,Tech Park,Fully Furnished,10161
+1240,3,12,Bengaluru,Apartment,Central,Semi-Furnished,14448
+649,1,6,Chennai,Apartment,Central,Semi-Furnished,11154
+1045,2,10,Mumbai,Independent House,Central,Fully Furnished,14285
+678,1,10,Hyderabad,Villa,Suburban,Fully Furnished,11148
+2775,3,9,Bengaluru,Apartment,Suburban,Semi-Furnished,14520
+2249,5,12,Chennai,Apartment,Central,Semi-Furnished,13830
+2030,2,15,Bengaluru,Apartment,Suburban,Fully Furnished,11123
+2920,5,21,Bengaluru,Apartment,Suburban,Unfurnished,13652
+1703,3,9,Mumbai,Apartment,Tech Park,Fully Furnished,14278
+1679,3,26,Chennai,Apartment,Tech Park,Semi-Furnished,9811
+1081,1,14,Chennai,Villa,Outskirts,Fully Furnished,10000
+1807,3,22,Hyderabad,Apartment,Central,Unfurnished,11532
+982,1,3,Bengaluru,Independent House,Suburban,Unfurnished,10083
+2247,3,5,Bengaluru,Independent House,Tech Park,Fully Furnished,15148
+3493,5,14,Pune,Apartment,Central,Fully Furnished,17648
+2076,3,11,Hyderabad,Apartment,Suburban,Fully Furnished,14466
+1362,2,15,Mumbai,Independent House,Tech Park,Fully Furnished,14381
+2549,5,4,Hyderabad,Apartment,Tech Park,Semi-Furnished,14819
+2951,4,14,Chennai,Villa,Suburban,Unfurnished,15706
+1889,3,21,Pune,Apartment,Outskirts,Unfurnished,9846
+1213,2,22,Mumbai,Independent House,Suburban,Semi-Furnished,11066
+2627,3,7,Pune,Independent House,Tech Park,Unfurnished,14259
+1021,1,10,Mumbai,Apartment,Central,Fully Furnished,13154
+3492,5,16,Pune,Apartment,Central,Unfurnished,16285
+1419,2,16,Mumbai,Villa,Outskirts,Unfurnished,10575
+1518,3,24,Bengaluru,Apartment,Suburban,Unfurnished,10419
+2667,4,12,Pune,Apartment,Outskirts,Unfurnished,12467
+487,1,20,Chennai,Apartment,Suburban,Unfurnished,5397
+1068,1,27,Hyderabad,Apartment,Tech Park,Semi-Furnished,9341
+833,2,9,Hyderabad,Independent House,Tech Park,Semi-Furnished,11825
+1643,2,25,Mumbai,Independent House,Suburban,Semi-Furnished,12931
+2138,4,10,Mumbai,Apartment,Tech Park,Fully Furnished,17647
+997,2,10,Chennai,Independent House,Suburban,Semi-Furnished,11770
+1500,1,20,Pune,Apartment,Suburban,Semi-Furnished,11304
+2805,3,19,Pune,Apartment,Central,Semi-Furnished,17306
+3317,5,17,Chennai,Apartment,Tech Park,Unfurnished,16533
+493,1,7,Bengaluru,Villa,Tech Park,Semi-Furnished,11517
+2364,3,2,Bengaluru,Apartment,Tech Park,Fully Furnished,16101
+528,1,28,Pune,Apartment,Tech Park,Semi-Furnished,7895
+2037,3,27,Hyderabad,Apartment,Tech Park,Unfurnished,11810
+3133,4,27,Mumbai,Independent House,Suburban,Semi-Furnished,15881
+2884,5,15,Chennai,Apartment,Tech Park,Fully Furnished,16590
+1160,1,27,Mumbai,Apartment,Outskirts,Semi-Furnished,8284
+1238,3,14,Chennai,Independent House,Suburban,Semi-Furnished,10802
+2840,4,2,Pune,Apartment,Outskirts,Fully Furnished,14746
+2951,4,6,Bengaluru,Apartment,Suburban,Semi-Furnished,15203
+1307,2,8,Hyderabad,Apartment,Suburban,Semi-Furnished,8650
+459,1,11,Pune,Apartment,Suburban,Unfurnished,6309
+1806,3,29,Mumbai,Apartment,Central,Unfurnished,11705
+2340,3,10,Pune,Independent House,Suburban,Fully Furnished,13819
+1803,3,18,Bengaluru,Independent House,Tech Park,Semi-Furnished,13999
+3301,4,8,Chennai,Independent House,Outskirts,Semi-Furnished,15469
+2932,5,19,Bengaluru,Villa,Suburban,Semi-Furnished,17911
+2853,5,17,Bengaluru,Apartment,Suburban,Unfurnished,15154
+511,2,4,Hyderabad,Apartment,Suburban,Fully Furnished,10458
+3054,5,14,Pune,Villa,Suburban,Unfurnished,17081
+2754,5,3,Pune,Apartment,Tech Park,Fully Furnished,16787
+1661,2,27,Mumbai,Independent House,Central,Semi-Furnished,14563
+2248,4,21,Pune,Independent House,Outskirts,Unfurnished,12803
+2964,4,29,Pune,Apartment,Tech Park,Unfurnished,14558
+3214,4,27,Bengaluru,Apartment,Outskirts,Fully Furnished,15478
+2130,2,6,Bengaluru,Apartment,Tech Park,Unfurnished,10792
+576,1,21,Hyderabad,Apartment,Suburban,Unfurnished,6953
+2337,3,3,Mumbai,Apartment,Tech Park,Fully Furnished,15647
+2524,4,29,Bengaluru,Apartment,Outskirts,Semi-Furnished,13233
+629,1,24,Hyderabad,Independent House,Tech Park,Semi-Furnished,10905
+2943,3,21,Hyderabad,Villa,Outskirts,Unfurnished,12380
+1064,3,30,Bengaluru,Independent House,Tech Park,Fully Furnished,13404
+3166,5,26,Chennai,Apartment,Tech Park,Unfurnished,14074
+2130,3,26,Mumbai,Apartment,Suburban,Unfurnished,11426
+1432,2,3,Hyderabad,Apartment,Tech Park,Semi-Furnished,11461
+629,2,0,Bengaluru,Apartment,Outskirts,Unfurnished,7735
+504,1,29,Mumbai,Villa,Suburban,Semi-Furnished,9001
+2712,4,7,Chennai,Apartment,Tech Park,Unfurnished,15165
+1600,3,13,Mumbai,Apartment,Suburban,Unfurnished,12536
+3013,4,1,Chennai,Independent House,Outskirts,Semi-Furnished,15931
+1153,2,19,Hyderabad,Apartment,Central,Fully Furnished,10876
+3258,5,25,Chennai,Apartment,Suburban,Unfurnished,14531
+3322,5,26,Bengaluru,Apartment,Tech Park,Unfurnished,15829
+760,1,18,Mumbai,Independent House,Suburban,Fully Furnished,12655
+2423,4,20,Bengaluru,Independent House,Suburban,Fully Furnished,12537
+3317,5,15,Bengaluru,Apartment,Suburban,Semi-Furnished,15279
+1435,1,13,Chennai,Villa,Suburban,Unfurnished,11283
+656,2,17,Pune,Independent House,Tech Park,Semi-Furnished,9536
+3121,4,29,Pune,Independent House,Tech Park,Unfurnished,15217
+1896,3,7,Mumbai,Apartment,Central,Unfurnished,13803
+532,1,14,Chennai,Apartment,Outskirts,Semi-Furnished,6345
+3013,5,18,Chennai,Independent House,Suburban,Semi-Furnished,15925
+2521,2,17,Bengaluru,Apartment,Outskirts,Semi-Furnished,12394
+664,2,0,Hyderabad,Independent House,Suburban,Semi-Furnished,10082
+1239,1,8,Mumbai,Independent House,Suburban,Unfurnished,10984
+505,2,20,Pune,Apartment,Suburban,Semi-Furnished,8211
+3363,5,21,Hyderabad,Independent House,Outskirts,Fully Furnished,15761
+526,1,22,Chennai,Villa,Suburban,Fully Furnished,8598
+2878,5,30,Mumbai,Independent House,Suburban,Semi-Furnished,16659
+2009,3,20,Hyderabad,Apartment,Tech Park,Semi-Furnished,12163
+2227,4,17,Bengaluru,Independent House,Outskirts,Unfurnished,13547
+2926,5,10,Chennai,Apartment,Suburban,Unfurnished,15077
+3180,5,11,Bengaluru,Independent House,Tech Park,Semi-Furnished,18786
+838,1,25,Bengaluru,Independent House,Tech Park,Unfurnished,8875
+504,1,14,Bengaluru,Independent House,Central,Semi-Furnished,10144
+830,1,22,Chennai,Apartment,Outskirts,Semi-Furnished,6085
+2532,3,3,Hyderabad,Apartment,Suburban,Unfurnished,12398
+2184,3,3,Chennai,Apartment,Outskirts,Unfurnished,12328
+705,1,6,Chennai,Apartment,Suburban,Semi-Furnished,10199
+1164,2,6,Mumbai,Apartment,Outskirts,Fully Furnished,9841
+2089,4,18,Pune,Apartment,Suburban,Semi-Furnished,12264
+2677,5,19,Hyderabad,Apartment,Suburban,Semi-Furnished,14048
+1497,2,17,Chennai,Independent House,Tech Park,Unfurnished,12106
+3347,5,8,Mumbai,Villa,Suburban,Semi-Furnished,17535
+3477,4,17,Bengaluru,Apartment,Tech Park,Unfurnished,14694
+2787,5,3,Chennai,Independent House,Tech Park,Semi-Furnished,17308
+1835,3,14,Mumbai,Independent House,Tech Park,Fully Furnished,13519
+3126,5,4,Hyderabad,Apartment,Central,Semi-Furnished,16432
+2670,3,2,Pune,Apartment,Tech Park,Unfurnished,14513
+2035,3,5,Hyderabad,Independent House,Central,Unfurnished,14273
+1803,3,3,Hyderabad,Villa,Suburban,Unfurnished,13174
+2989,4,14,Chennai,Independent House,Tech Park,Semi-Furnished,16018
+2149,4,16,Bengaluru,Villa,Outskirts,Fully Furnished,15153
+1008,3,18,Chennai,Villa,Suburban,Unfurnished,11313
+3500,5,13,Bengaluru,Apartment,Suburban,Semi-Furnished,16033
+658,1,5,Mumbai,Independent House,Tech Park,Semi-Furnished,11741
+2570,3,0,Chennai,Apartment,Outskirts,Unfurnished,12492
+2451,5,22,Hyderabad,Villa,Suburban,Unfurnished,16254
+2238,4,30,Pune,Apartment,Tech Park,Semi-Furnished,13957
+608,1,8,Pune,Apartment,Suburban,Semi-Furnished,9760
+1952,3,6,Chennai,Independent House,Central,Semi-Furnished,13830
+3172,4,9,Chennai,Apartment,Outskirts,Semi-Furnished,13584
+1180,2,6,Mumbai,Independent House,Tech Park,Fully Furnished,13596
+2559,4,6,Hyderabad,Apartment,Suburban,Fully Furnished,14475
+3070,5,15,Pune,Villa,Suburban,Fully Furnished,16815
+3355,5,24,Mumbai,Villa,Central,Fully Furnished,21255
+2024,3,22,Pune,Apartment,Tech Park,Fully Furnished,14105
+1407,2,29,Bengaluru,Independent House,Suburban,Fully Furnished,11375
+2584,4,11,Hyderabad,Apartment,Suburban,Semi-Furnished,14409
+1933,4,15,Bengaluru,Independent House,Tech Park,Fully Furnished,15285
+2363,5,11,Hyderabad,Independent House,Central,Fully Furnished,17065
+2712,5,1,Mumbai,Independent House,Outskirts,Semi-Furnished,14790
+2617,5,12,Hyderabad,Apartment,Suburban,Semi-Furnished,14175
+1190,2,8,Chennai,Apartment,Tech Park,Semi-Furnished,10987
+2755,4,14,Bengaluru,Independent House,Suburban,Fully Furnished,16617
+2103,4,4,Mumbai,Apartment,Suburban,Semi-Furnished,13871
+3289,5,22,Bengaluru,Apartment,Central,Fully Furnished,15217
+2462,3,26,Bengaluru,Apartment,Outskirts,Fully Furnished,11377
+3170,5,29,Bengaluru,Apartment,Tech Park,Fully Furnished,16547
+3436,5,2,Bengaluru,Independent House,Central,Unfurnished,18433
+3484,5,3,Chennai,Apartment,Suburban,Semi-Furnished,18147
+2722,5,29,Hyderabad,Apartment,Tech Park,Fully Furnished,15686
+2272,4,26,Chennai,Villa,Central,Fully Furnished,16175
+810,2,18,Bengaluru,Apartment,Suburban,Fully Furnished,9962
+1628,3,9,Bengaluru,Independent House,Outskirts,Semi-Furnished,12658
+1900,3,16,Chennai,Apartment,Suburban,Semi-Furnished,11289
+2831,4,16,Bengaluru,Independent House,Suburban,Unfurnished,14799
+2246,3,26,Pune,Independent House,Suburban,Fully Furnished,12716
+1789,3,16,Bengaluru,Villa,Central,Unfurnished,15564
+897,1,0,Chennai,Apartment,Suburban,Semi-Furnished,9887
+2633,4,21,Chennai,Apartment,Outskirts,Fully Furnished,12348
+1767,2,24,Chennai,Independent House,Outskirts,Semi-Furnished,10328
+560,1,9,Bengaluru,Apartment,Central,Unfurnished,9780
+1316,2,3,Bengaluru,Apartment,Tech Park,Unfurnished,11103
+3133,4,4,Mumbai,Apartment,Central,Fully Furnished,17818
+812,2,26,Bengaluru,Villa,Tech Park,Semi-Furnished,11046
+1689,2,13,Hyderabad,Independent House,Suburban,Unfurnished,11567
+2012,1,16,Hyderabad,Independent House,Tech Park,Semi-Furnished,12433
+705,1,29,Chennai,Independent House,Suburban,Unfurnished,7717
+955,2,1,Chennai,Apartment,Central,Fully Furnished,10558
+3318,4,6,Pune,Apartment,Suburban,Semi-Furnished,15868
+2251,4,25,Pune,Apartment,Central,Unfurnished,13039
+1091,3,16,Bengaluru,Independent House,Suburban,Unfurnished,10532
+967,1,0,Chennai,Apartment,Outskirts,Semi-Furnished,8660
+1748,3,21,Bengaluru,Villa,Tech Park,Semi-Furnished,14949
+2657,3,4,Chennai,Independent House,Central,Fully Furnished,17181
+2678,5,24,Pune,Apartment,Tech Park,Semi-Furnished,15391
+1045,2,24,Bengaluru,Apartment,Tech Park,Semi-Furnished,10198
+2663,4,25,Chennai,Apartment,Tech Park,Unfurnished,13157
+3184,5,14,Mumbai,Villa,Outskirts,Unfurnished,15767
+1140,2,8,Bengaluru,Villa,Outskirts,Fully Furnished,11200
+529,1,27,Chennai,Villa,Suburban,Unfurnished,8764
+3375,5,17,Pune,Apartment,Outskirts,Fully Furnished,14565
+2042,3,19,Bengaluru,Apartment,Tech Park,Semi-Furnished,13270
+2818,4,4,Bengaluru,Apartment,Central,Unfurnished,14769
+1426,1,19,Bengaluru,Apartment,Suburban,Unfurnished,8095
+1362,2,17,Mumbai,Apartment,Central,Unfurnished,12633
+1136,1,9,Bengaluru,Apartment,Tech Park,Fully Furnished,11004
+1112,3,23,Bengaluru,Villa,Suburban,Semi-Furnished,11297
+1888,3,4,Bengaluru,Apartment,Outskirts,Semi-Furnished,10550
+772,1,22,Bengaluru,Apartment,Tech Park,Semi-Furnished,9862
+3019,4,29,Hyderabad,Independent House,Tech Park,Semi-Furnished,16872
+2009,2,17,Bengaluru,Apartment,Central,Fully Furnished,13291
+3242,4,3,Hyderabad,Independent House,Tech Park,Fully Furnished,17679
+1982,4,17,Hyderabad,Independent House,Tech Park,Semi-Furnished,14962
+1375,4,16,Pune,Villa,Central,Fully Furnished,13138
+2021,4,17,Bengaluru,Independent House,Tech Park,Fully Furnished,16949
+920,1,8,Mumbai,Apartment,Suburban,Semi-Furnished,12622
+2964,4,19,Hyderabad,Independent House,Outskirts,Semi-Furnished,11534
+2647,3,8,Bengaluru,Apartment,Suburban,Unfurnished,13461
+898,3,17,Pune,Apartment,Suburban,Fully Furnished,9724
+2225,3,18,Mumbai,Apartment,Central,Fully Furnished,15074
+2091,5,20,Bengaluru,Apartment,Central,Unfurnished,13465
+1063,3,24,Mumbai,Independent House,Central,Fully Furnished,14233
+822,1,27,Chennai,Apartment,Outskirts,Fully Furnished,7460
+2769,4,24,Hyderabad,Apartment,Suburban,Unfurnished,12215
+1255,1,24,Mumbai,Apartment,Suburban,Semi-Furnished,10251
+2033,3,26,Chennai,Independent House,Outskirts,Fully Furnished,12413
+1205,2,7,Pune,Apartment,Outskirts,Fully Furnished,8750
+2443,5,9,Chennai,Independent House,Suburban,Unfurnished,12994
+599,1,16,Pune,Independent House,Tech Park,Semi-Furnished,11781
+1546,3,14,Hyderabad,Apartment,Suburban,Semi-Furnished,10488
+2119,4,21,Bengaluru,Independent House,Tech Park,Unfurnished,13881
+1789,3,0,Chennai,Apartment,Central,Semi-Furnished,13049
+2318,4,4,Chennai,Apartment,Outskirts,Unfurnished,12381
+1000,1,23,Bengaluru,Independent House,Tech Park,Unfurnished,11811
+1797,3,25,Bengaluru,Villa,Tech Park,Semi-Furnished,14721
+2758,5,9,Chennai,Apartment,Outskirts,Semi-Furnished,12270
+1467,2,9,Bengaluru,Apartment,Outskirts,Semi-Furnished,8730
+929,2,17,Bengaluru,Apartment,Suburban,Fully Furnished,9927
+3036,5,14,Pune,Apartment,Outskirts,Semi-Furnished,13854
+2824,5,5,Pune,Independent House,Tech Park,Unfurnished,14806
+2525,4,15,Pune,Independent House,Tech Park,Unfurnished,15565
+2884,4,25,Chennai,Independent House,Suburban,Unfurnished,13254
+2826,4,22,Mumbai,Apartment,Central,Semi-Furnished,17589
+2727,4,25,Hyderabad,Independent House,Outskirts,Unfurnished,14240
+2004,3,19,Bengaluru,Independent House,Central,Unfurnished,13480
+509,1,27,Bengaluru,Independent House,Suburban,Unfurnished,8599
+2271,3,7,Pune,Apartment,Suburban,Semi-Furnished,11995
+1283,1,1,Bengaluru,Apartment,Outskirts,Semi-Furnished,10061
+2809,3,3,Hyderabad,Apartment,Central,Fully Furnished,15466
+1878,3,30,Mumbai,Apartment,Central,Fully Furnished,13065
+3211,4,19,Bengaluru,Apartment,Central,Semi-Furnished,16128
+2267,3,7,Bengaluru,Apartment,Tech Park,Unfurnished,13177
+2129,3,26,Mumbai,Independent House,Outskirts,Semi-Furnished,12458
+3254,4,9,Hyderabad,Apartment,Central,Unfurnished,16683
+1899,3,18,Bengaluru,Independent House,Central,Semi-Furnished,13421
+1595,3,7,Mumbai,Apartment,Outskirts,Semi-Furnished,13146
+1583,2,2,Mumbai,Independent House,Suburban,Semi-Furnished,12242
+3119,4,8,Hyderabad,Apartment,Outskirts,Unfurnished,14744
+2757,5,7,Hyderabad,Apartment,Suburban,Semi-Furnished,13910
+948,1,17,Bengaluru,Independent House,Tech Park,Fully Furnished,11575
+1952,2,0,Bengaluru,Villa,Suburban,Fully Furnished,14558
+1582,3,7,Hyderabad,Apartment,Outskirts,Semi-Furnished,9948
+2423,4,17,Chennai,Apartment,Central,Semi-Furnished,15145
+609,1,12,Hyderabad,Independent House,Tech Park,Unfurnished,10739
+2628,5,19,Pune,Independent House,Tech Park,Semi-Furnished,16985
+2715,3,20,Bengaluru,Apartment,Outskirts,Semi-Furnished,12187
+1141,3,29,Hyderabad,Apartment,Suburban,Unfurnished,9107
+909,2,25,Bengaluru,Apartment,Suburban,Semi-Furnished,8580
+2364,4,7,Mumbai,Villa,Tech Park,Fully Furnished,17157
+1234,2,21,Bengaluru,Apartment,Outskirts,Semi-Furnished,7915
+3322,5,19,Hyderabad,Apartment,Suburban,Semi-Furnished,15077
+2815,4,18,Hyderabad,Villa,Suburban,Semi-Furnished,16026
+3363,5,24,Chennai,Apartment,Suburban,Semi-Furnished,13712
+2081,3,4,Hyderabad,Apartment,Tech Park,Semi-Furnished,13398
+3313,5,11,Pune,Apartment,Outskirts,Unfurnished,15577
+492,1,25,Hyderabad,Apartment,Outskirts,Semi-Furnished,7268
+1334,2,27,Pune,Apartment,Outskirts,Semi-Furnished,8060
+456,2,1,Mumbai,Apartment,Suburban,Unfurnished,8355
+2517,3,14,Chennai,Independent House,Suburban,Fully Furnished,15120
+2008,3,8,Hyderabad,Independent House,Central,Unfurnished,11621
+1327,1,5,Bengaluru,Apartment,Tech Park,Semi-Furnished,12411
+1380,2,1,Pune,Apartment,Suburban,Semi-Furnished,10861
+2414,3,16,Hyderabad,Apartment,Suburban,Semi-Furnished,14448
+1000,1,20,Chennai,Villa,Suburban,Semi-Furnished,9096
+2019,4,16,Bengaluru,Apartment,Suburban,Fully Furnished,14346
+2322,3,11,Mumbai,Independent House,Outskirts,Semi-Furnished,13741
+1182,2,23,Chennai,Apartment,Suburban,Semi-Furnished,9249
+1146,2,20,Pune,Independent House,Central,Semi-Furnished,10474
+1530,3,28,Bengaluru,Apartment,Tech Park,Unfurnished,11639
+2256,4,10,Mumbai,Independent House,Suburban,Unfurnished,15396
+1226,4,7,Bengaluru,Apartment,Suburban,Semi-Furnished,13266
+1607,3,14,Bengaluru,Villa,Suburban,Unfurnished,13802
+2108,3,15,Mumbai,Apartment,Tech Park,Semi-Furnished,13767
+1019,1,14,Mumbai,Independent House,Suburban,Semi-Furnished,10356
+2185,3,25,Bengaluru,Independent House,Tech Park,Semi-Furnished,12882
+871,2,1,Chennai,Villa,Tech Park,Unfurnished,13210
+884,3,16,Pune,Apartment,Outskirts,Fully Furnished,8486
+1172,3,13,Mumbai,Apartment,Suburban,Semi-Furnished,12958
+1324,3,6,Chennai,Apartment,Outskirts,Semi-Furnished,10333
+541,1,19,Hyderabad,Apartment,Suburban,Unfurnished,7528
+3383,5,24,Pune,Apartment,Suburban,Semi-Furnished,15298
+1390,1,16,Pune,Villa,Suburban,Unfurnished,11744
+2904,3,2,Pune,Villa,Suburban,Semi-Furnished,16444
+3201,5,2,Hyderabad,Apartment,Central,Semi-Furnished,16750
+2892,5,13,Bengaluru,Independent House,Suburban,Fully Furnished,17465
+2986,5,20,Mumbai,Independent House,Central,Semi-Furnished,17891
+755,2,9,Mumbai,Villa,Suburban,Semi-Furnished,11562
+1584,3,9,Pune,Apartment,Outskirts,Unfurnished,10311
+2726,4,26,Bengaluru,Apartment,Tech Park,Semi-Furnished,14697
+2206,3,0,Bengaluru,Independent House,Central,Semi-Furnished,16023
+467,1,2,Pune,Apartment,Outskirts,Semi-Furnished,7032
+2181,2,4,Bengaluru,Apartment,Suburban,Unfurnished,11212
+2904,5,30,Mumbai,Villa,Central,Unfurnished,19260
+2978,4,15,Chennai,Villa,Suburban,Unfurnished,17171
+1621,3,4,Pune,Villa,Central,Fully Furnished,16170
+1170,3,9,Mumbai,Independent House,Suburban,Semi-Furnished,12353
+1394,2,30,Chennai,Apartment,Suburban,Unfurnished,8807
+1354,2,21,Chennai,Apartment,Suburban,Fully Furnished,11842
+1507,2,6,Hyderabad,Apartment,Suburban,Unfurnished,9976
+1370,1,7,Hyderabad,Apartment,Central,Semi-Furnished,10643
+1844,3,2,Chennai,Apartment,Central,Semi-Furnished,15117
+574,1,23,Hyderabad,Independent House,Central,Fully Furnished,10277
+1289,2,4,Mumbai,Apartment,Suburban,Semi-Furnished,13418
+1410,4,8,Chennai,Independent House,Suburban,Semi-Furnished,11242
+917,1,10,Bengaluru,Apartment,Suburban,Fully Furnished,10592
+3128,5,19,Chennai,Apartment,Suburban,Unfurnished,16428
+2510,3,18,Chennai,Apartment,Central,Fully Furnished,14738
+3232,5,24,Bengaluru,Apartment,Tech Park,Fully Furnished,16720
+2163,4,9,Bengaluru,Independent House,Central,Fully Furnished,15086
+784,1,11,Pune,Apartment,Central,Unfurnished,10376
+3209,4,12,Chennai,Apartment,Central,Unfurnished,15006
+1847,2,1,Mumbai,Independent House,Tech Park,Semi-Furnished,14748
+2538,5,22,Bengaluru,Apartment,Outskirts,Semi-Furnished,11879
+1613,4,16,Bengaluru,Apartment,Outskirts,Semi-Furnished,12269
+1958,3,14,Pune,Apartment,Tech Park,Fully Furnished,14571
+1943,2,30,Mumbai,Apartment,Central,Semi-Furnished,13102
+1318,2,5,Bengaluru,Independent House,Tech Park,Semi-Furnished,11704
+2142,5,30,Bengaluru,Apartment,Suburban,Semi-Furnished,14381
+2688,4,21,Bengaluru,Apartment,Outskirts,Unfurnished,11970
+511,2,6,Hyderabad,Apartment,Suburban,Unfurnished,7208
+849,1,21,Chennai,Apartment,Suburban,Unfurnished,6302
+3019,5,23,Bengaluru,Apartment,Tech Park,Fully Furnished,15974
+2187,4,11,Bengaluru,Independent House,Central,Semi-Furnished,14189
+3420,5,10,Hyderabad,Apartment,Tech Park,Semi-Furnished,16321
+2294,3,25,Mumbai,Independent House,Suburban,Semi-Furnished,15012
+2443,3,4,Hyderabad,Apartment,Outskirts,Semi-Furnished,11862
+3192,5,0,Hyderabad,Apartment,Tech Park,Fully Furnished,17773
+2465,5,20,Bengaluru,Apartment,Central,Fully Furnished,15175
+1455,3,28,Bengaluru,Independent House,Tech Park,Semi-Furnished,12504
+2060,4,15,Chennai,Villa,Outskirts,Fully Furnished,15580
+1168,2,4,Pune,Apartment,Outskirts,Semi-Furnished,8959
+1469,2,16,Mumbai,Apartment,Central,Semi-Furnished,13111
+2525,5,7,Mumbai,Villa,Suburban,Fully Furnished,16629
+904,2,25,Mumbai,Apartment,Outskirts,Semi-Furnished,10241
+2500,3,18,Mumbai,Apartment,Suburban,Semi-Furnished,13761
+2231,3,10,Mumbai,Apartment,Central,Semi-Furnished,16031
+1390,2,19,Bengaluru,Independent House,Suburban,Semi-Furnished,11353
+587,1,20,Bengaluru,Independent House,Tech Park,Semi-Furnished,10633
+2599,4,21,Chennai,Apartment,Central,Semi-Furnished,15217
+2965,5,11,Hyderabad,Villa,Outskirts,Semi-Furnished,15274
+2677,5,17,Bengaluru,Apartment,Tech Park,Unfurnished,15889
+1734,4,1,Pune,Apartment,Central,Fully Furnished,13713
+2443,2,12,Hyderabad,Apartment,Central,Semi-Furnished,14390
+1715,3,11,Hyderabad,Apartment,Outskirts,Fully Furnished,10605
+1543,3,16,Bengaluru,Apartment,Central,Unfurnished,12285
+1448,1,29,Bengaluru,Apartment,Outskirts,Semi-Furnished,8170
+1093,1,29,Bengaluru,Apartment,Outskirts,Semi-Furnished,7885
+3407,5,14,Mumbai,Independent House,Outskirts,Fully Furnished,16507
+2482,4,20,Hyderabad,Apartment,Suburban,Unfurnished,12835
+983,3,3,Pune,Apartment,Outskirts,Fully Furnished,10019
+3089,5,14,Chennai,Independent House,Outskirts,Semi-Furnished,14521
+911,1,21,Chennai,Independent House,Suburban,Semi-Furnished,9469
+2261,4,21,Chennai,Independent House,Outskirts,Semi-Furnished,12624
+955,2,29,Pune,Independent House,Tech Park,Unfurnished,9446
+1552,3,14,Pune,Independent House,Outskirts,Semi-Furnished,10863
+2459,4,28,Bengaluru,Apartment,Suburban,Unfurnished,11799
+3498,5,30,Mumbai,Apartment,Suburban,Semi-Furnished,18757
+3476,5,17,Bengaluru,Independent House,Central,Semi-Furnished,19338
+3182,5,2,Mumbai,Apartment,Suburban,Semi-Furnished,17488
+1168,1,11,Bengaluru,Apartment,Central,Unfurnished,11563
+735,2,23,Bengaluru,Apartment,Tech Park,Unfurnished,7427
+3213,5,18,Pune,Apartment,Suburban,Unfurnished,12585
+3266,5,29,Bengaluru,Apartment,Tech Park,Unfurnished,15244
+1300,3,25,Chennai,Apartment,Central,Semi-Furnished,10014
+508,1,1,Chennai,Independent House,Suburban,Unfurnished,8759
+2426,4,26,Bengaluru,Villa,Suburban,Fully Furnished,15910
+682,1,11,Pune,Apartment,Suburban,Unfurnished,8916
+573,1,25,Mumbai,Villa,Tech Park,Unfurnished,9904
+3309,5,15,Mumbai,Apartment,Tech Park,Fully Furnished,18684
+1962,3,14,Chennai,Villa,Tech Park,Unfurnished,14053
+791,1,2,Hyderabad,Villa,Central,Semi-Furnished,12334
+2447,5,3,Bengaluru,Apartment,Tech Park,Fully Furnished,15786
+1576,3,18,Bengaluru,Independent House,Central,Fully Furnished,15294
+2086,3,17,Bengaluru,Villa,Tech Park,Semi-Furnished,15072
+3192,5,17,Mumbai,Villa,Suburban,Unfurnished,19385
+1175,2,4,Mumbai,Villa,Suburban,Semi-Furnished,12676
+2422,4,15,Pune,Apartment,Central,Fully Furnished,15880
+2977,4,1,Hyderabad,Apartment,Central,Fully Furnished,16753
+1742,3,4,Hyderabad,Independent House,Suburban,Unfurnished,11933
+3409,5,15,Hyderabad,Independent House,Tech Park,Semi-Furnished,18103
+1817,1,19,Hyderabad,Independent House,Tech Park,Semi-Furnished,11941
+1851,3,20,Chennai,Apartment,Tech Park,Unfurnished,9341
+3147,5,30,Bengaluru,Apartment,Central,Semi-Furnished,13452
+2390,4,26,Bengaluru,Apartment,Outskirts,Unfurnished,12594
+3100,4,11,Mumbai,Independent House,Suburban,Semi-Furnished,18222
+2861,4,24,Hyderabad,Apartment,Suburban,Unfurnished,14927
+2623,5,2,Mumbai,Independent House,Suburban,Semi-Furnished,16953
+1186,2,26,Bengaluru,Independent House,Suburban,Unfurnished,8957
+1666,3,11,Hyderabad,Apartment,Outskirts,Semi-Furnished,9876
+3087,5,23,Bengaluru,Apartment,Central,Unfurnished,15808
+2329,3,30,Bengaluru,Apartment,Suburban,Fully Furnished,12185
+1304,3,21,Bengaluru,Villa,Outskirts,Unfurnished,12227
+1448,2,28,Bengaluru,Independent House,Central,Semi-Furnished,14296
+2817,5,0,Mumbai,Apartment,Tech Park,Unfurnished,17196
+993,2,5,Chennai,Apartment,Suburban,Unfurnished,9351
+792,1,19,Hyderabad,Apartment,Tech Park,Unfurnished,7393
+2784,4,16,Chennai,Apartment,Outskirts,Unfurnished,13718
+1329,2,3,Chennai,Villa,Outskirts,Unfurnished,10825
+2785,4,22,Hyderabad,Independent House,Outskirts,Semi-Furnished,13198
+2078,4,1,Bengaluru,Apartment,Tech Park,Semi-Furnished,14952
+3494,5,30,Mumbai,Independent House,Outskirts,Unfurnished,15210
+2051,3,4,Pune,Apartment,Suburban,Semi-Furnished,12909
+3096,5,13,Pune,Independent House,Central,Semi-Furnished,16168
+3044,5,25,Chennai,Apartment,Outskirts,Unfurnished,13896
+1096,3,15,Bengaluru,Independent House,Central,Semi-Furnished,12483
+3489,5,23,Mumbai,Villa,Suburban,Unfurnished,19185
+2725,4,21,Chennai,Apartment,Central,Unfurnished,14096
+777,1,29,Bengaluru,Independent House,Suburban,Semi-Furnished,9154
+468,2,14,Chennai,Villa,Central,Fully Furnished,10862
+1278,3,30,Pune,Apartment,Outskirts,Fully Furnished,10068
+499,1,16,Hyderabad,Apartment,Tech Park,Fully Furnished,8490
+1541,2,27,Pune,Independent House,Tech Park,Semi-Furnished,11483
+3489,5,22,Pune,Apartment,Suburban,Unfurnished,15288
+1911,3,4,Bengaluru,Apartment,Suburban,Semi-Furnished,12892
+522,2,19,Mumbai,Apartment,Outskirts,Unfurnished,6206
+1956,2,27,Chennai,Independent House,Suburban,Unfurnished,11085
+1118,1,3,Hyderabad,Apartment,Outskirts,Unfurnished,8679
+3062,4,25,Bengaluru,Apartment,Suburban,Semi-Furnished,14365
+726,1,3,Mumbai,Independent House,Tech Park,Semi-Furnished,11737
+2800,5,27,Chennai,Apartment,Central,Unfurnished,14761

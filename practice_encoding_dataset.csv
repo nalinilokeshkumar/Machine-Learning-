@@ -1,0 +1,1001 @@
+Property_ID,City,Locality,Area_sqft,Bedrooms,Bathrooms,Property_Type,Furnishing,Age_Years,Floor,Parking,Price_INR
+PROP-0001,Bengaluru,Yelahanka,2351,5,5,Apartment,Semi-furnished,23,7,No,14061000
+PROP-0002,Pune,Baner,677,1,1,Independent House,Semi-furnished,6,2,No,5069000
+PROP-0003,Pune,Kharadi,1365,2,1,Villa,Unfurnished,1,4,No,9125000
+PROP-0004,Hyderabad,Madhapur,1489,3,4,Apartment,Semi-furnished,9,20,Yes,10351000
+PROP-0005,Hyderabad,Gachibowli,2186,5,5,Apartment,Unfurnished,26,13,Yes,14515000
+PROP-0006,Coimbatore,Vadavalli,814,2,1,Apartment,Semi-furnished,15,3,Yes,3273000
+PROP-0007,Bengaluru,Yelahanka,1440,2,1,Apartment,Unfurnished,24,10,Yes,7532000
+PROP-0008,Pune,Kharadi,862,1,1,Independent House,Unfurnished,15,4,Yes,4117000
+PROP-0009,Chennai,Porur,2165,3,4,Apartment,Unfurnished,15,9,No,12230000
+PROP-0010,Bengaluru,Electronic City,1846,2,2,Apartment,Fully-furnished,18,3,Yes,11976000
+PROP-0011,Hyderabad,Kondapur,1568,3,4,Apartment,Fully-furnished,29,12,Yes,10599000
+PROP-0012,Coimbatore,Gandhipuram,1355,3,2,Apartment,Fully-furnished,13,11,Yes,6131000
+PROP-0013,Pune,Wakad,864,2,2,Apartment,Semi-furnished,18,13,No,4314000
+PROP-0014,Pune,Wakad,2440,3,2,Independent House,Semi-furnished,28,9,No,13691000
+PROP-0015,Pune,Kharadi,1878,3,3,Apartment,Semi-furnished,11,6,Yes,11619000
+PROP-0016,Pune,Hadapsar,1204,2,2,Apartment,Fully-furnished,26,5,No,5446000
+PROP-0017,Hyderabad,Kondapur,1398,4,5,Independent House,Semi-furnished,16,4,Yes,9725000
+PROP-0018,Bengaluru,Electronic City,2039,3,3,Apartment,Semi-furnished,27,9,Yes,13226000
+PROP-0019,Coimbatore,RS Puram,2025,3,4,Apartment,Semi-furnished,14,9,No,10569000
+PROP-0020,Hyderabad,Gachibowli,1495,4,4,Apartment,Semi-furnished,19,14,No,9878000
+PROP-0021,Hyderabad,Gachibowli,1171,2,1,Villa,Unfurnished,10,1,Yes,8041000
+PROP-0022,Chennai,Anna Nagar,1903,4,5,Independent House,Semi-furnished,19,5,Yes,14195000
+PROP-0023,Bengaluru,Yelahanka,1900,4,4,Apartment,Unfurnished,10,17,Yes,11920000
+PROP-0024,Coimbatore,Vadavalli,1779,3,2,Apartment,Fully-furnished,18,19,No,7255000
+PROP-0025,Pune,Hadapsar,699,2,3,Apartment,Semi-furnished,24,19,No,3586000
+PROP-0026,Pune,Hinjewadi,1519,2,3,Independent House,Fully-furnished,13,6,Yes,8485000
+PROP-0027,Hyderabad,Gachibowli,1809,4,3,Apartment,Semi-furnished,13,2,Yes,12198000
+PROP-0028,Coimbatore,Peelamedu,2498,4,5,Villa,Fully-furnished,9,4,No,11903000
+PROP-0029,Hyderabad,Miyapur,1627,3,4,Independent House,Unfurnished,22,2,Yes,8548000
+PROP-0030,Hyderabad,Kondapur,1252,2,3,Apartment,Fully-furnished,18,20,Yes,8061000
+PROP-0031,Hyderabad,Miyapur,1689,3,2,Independent House,Semi-furnished,16,18,Yes,9384000
+PROP-0032,Chennai,Anna Nagar,913,2,2,Villa,Unfurnished,0,17,Yes,7387000
+PROP-0033,Bengaluru,HSR Layout,736,1,1,Apartment,Unfurnished,3,15,Yes,6036000
+PROP-0034,Hyderabad,Kondapur,1940,3,3,Independent House,Unfurnished,0,7,No,11601000
+PROP-0035,Coimbatore,RS Puram,2572,4,4,Villa,Semi-furnished,26,9,No,14155000
+PROP-0036,Bengaluru,HSR Layout,2285,3,3,Apartment,Semi-furnished,26,17,Yes,17841000
+PROP-0037,Coimbatore,Vadavalli,1747,3,3,Independent House,Fully-furnished,2,17,Yes,7839000
+PROP-0038,Coimbatore,RS Puram,632,1,2,Apartment,Semi-furnished,1,10,Yes,3709000
+PROP-0039,Chennai,Tambaram,2576,5,5,Independent House,Semi-furnished,24,17,Yes,13477000
+PROP-0040,Pune,Hadapsar,1472,2,1,Independent House,Semi-furnished,16,7,No,6726000
+PROP-0041,Bengaluru,HSR Layout,1144,2,1,Apartment,Fully-furnished,9,8,No,9378000
+PROP-0042,Pune,Hadapsar,2380,4,5,Apartment,Fully-furnished,19,17,No,12179000
+PROP-0043,Pune,Kharadi,2080,5,5,Apartment,Unfurnished,7,7,No,12313000
+PROP-0044,Chennai,Velachery,2087,4,4,Apartment,Fully-furnished,6,15,Yes,13097000
+PROP-0045,Bengaluru,HSR Layout,1119,2,1,Apartment,Semi-furnished,11,9,Yes,9260000
+PROP-0046,Coimbatore,RS Puram,2584,5,5,Apartment,Fully-furnished,27,6,Yes,13303000
+PROP-0047,Hyderabad,Kondapur,1478,1,1,Apartment,Fully-furnished,23,4,Yes,8777000
+PROP-0048,Coimbatore,Gandhipuram,1639,3,3,Apartment,Semi-furnished,5,12,Yes,7197000
+PROP-0049,Pune,Baner,2090,5,4,Apartment,Unfurnished,17,10,No,13273000
+PROP-0050,Pune,Hinjewadi,1903,4,3,Independent House,Semi-furnished,27,7,Yes,9780000
+PROP-0051,Pune,Kharadi,903,2,3,Apartment,Unfurnished,29,15,Yes,5071000
+PROP-0052,Bengaluru,Sarjapur,1170,2,2,Apartment,Fully-furnished,23,0,Yes,8390000
+PROP-0053,Chennai,Tambaram,1290,3,2,Apartment,Unfurnished,3,1,Yes,7029000
+PROP-0054,Hyderabad,Madhapur,2493,3,3,Apartment,Semi-furnished,7,20,No,17090000
+PROP-0055,Hyderabad,Gachibowli,2015,3,2,Independent House,Fully-furnished,6,13,No,13751000
+PROP-0056,Bengaluru,Yelahanka,1301,2,2,Apartment,Unfurnished,4,11,No,8102000
+PROP-0057,Hyderabad,Miyapur,2056,3,3,Apartment,Semi-furnished,5,0,Yes,9791000
+PROP-0058,Bengaluru,HSR Layout,2064,5,5,Villa,Semi-furnished,9,12,No,16998000
+PROP-0059,Pune,Kharadi,1358,2,3,Independent House,Semi-furnished,17,9,No,7909000
+PROP-0060,Pune,Wakad,1376,1,1,Independent House,Unfurnished,12,12,No,7490000
+PROP-0061,Coimbatore,Gandhipuram,2384,4,3,Independent House,Unfurnished,13,0,Yes,10748000
+PROP-0062,Pune,Baner,1702,1,1,Villa,Semi-furnished,7,11,Yes,11594000
+PROP-0063,Chennai,Anna Nagar,856,1,2,Apartment,Semi-furnished,4,12,Yes,6531000
+PROP-0064,Coimbatore,Gandhipuram,2026,4,4,Apartment,Semi-furnished,30,6,Yes,7931000
+PROP-0065,Hyderabad,Kukatpally,1759,3,2,Apartment,Unfurnished,18,1,No,9335000
+PROP-0066,Chennai,Velachery,1593,4,5,Apartment,Semi-furnished,7,20,Yes,9556000
+PROP-0067,Coimbatore,Vadavalli,2037,4,4,Apartment,Semi-furnished,25,14,No,8002000
+PROP-0068,Chennai,Porur,2410,4,3,Apartment,Unfurnished,25,13,No,12878000
+PROP-0069,Bengaluru,Sarjapur,1227,1,1,Independent House,Semi-furnished,29,16,Yes,10621000
+PROP-0070,Hyderabad,Gachibowli,1409,3,2,Independent House,Unfurnished,4,14,No,9970000
+PROP-0071,Pune,Baner,938,2,3,Independent House,Semi-furnished,19,2,No,5862000
+PROP-0072,Bengaluru,Sarjapur,1877,4,3,Apartment,Fully-furnished,30,9,Yes,14560000
+PROP-0073,Hyderabad,Kukatpally,1375,3,3,Apartment,Semi-furnished,25,18,Yes,8381000
+PROP-0074,Bengaluru,Electronic City,1252,2,2,Apartment,Semi-furnished,6,6,No,6950000
+PROP-0075,Pune,Kharadi,1978,5,4,Apartment,Unfurnished,27,20,Yes,11426000
+PROP-0076,Hyderabad,Gachibowli,1387,2,2,Villa,Unfurnished,13,1,Yes,9886000
+PROP-0077,Chennai,Porur,1502,3,2,Independent House,Unfurnished,15,6,No,8165000
+PROP-0078,Chennai,Anna Nagar,1452,2,2,Villa,Fully-furnished,17,7,No,10939000
+PROP-0079,Hyderabad,Miyapur,1080,1,2,Independent House,Fully-furnished,23,12,Yes,5386000
+PROP-0080,Pune,Hadapsar,808,2,3,Villa,Unfurnished,3,3,Yes,5592000
+PROP-0081,Coimbatore,Vadavalli,2246,4,3,Apartment,Unfurnished,16,4,Yes,8173000
+PROP-0082,Hyderabad,Madhapur,738,2,1,Apartment,Unfurnished,25,13,Yes,4738000
+PROP-0083,Bengaluru,Yelahanka,1216,2,2,Apartment,Semi-furnished,17,5,No,7968000
+PROP-0084,Coimbatore,Saravanampatti,1919,3,4,Apartment,Semi-furnished,8,18,Yes,8686000
+PROP-0085,Pune,Wakad,819,2,3,Apartment,Semi-furnished,1,18,Yes,4733000
+PROP-0086,Pune,Hadapsar,1894,3,2,Apartment,Fully-furnished,17,6,No,8800000
+PROP-0087,Bengaluru,Yelahanka,2053,3,2,Villa,Unfurnished,21,11,Yes,13375000
+PROP-0088,Chennai,OMR,1909,3,2,Apartment,Semi-furnished,17,6,No,11409000
+PROP-0089,Pune,Baner,1175,2,1,Villa,Semi-furnished,30,7,Yes,8277000
+PROP-0090,Coimbatore,RS Puram,590,1,1,Independent House,Unfurnished,18,14,Yes,2695000
+PROP-0091,Hyderabad,Miyapur,2369,3,4,Independent House,Fully-furnished,15,6,Yes,12693000
+PROP-0092,Coimbatore,Saravanampatti,1219,2,1,Independent House,Unfurnished,1,3,Yes,5833000
+PROP-0093,Coimbatore,Vadavalli,2201,4,5,Apartment,Semi-furnished,17,5,Yes,8962000
+PROP-0094,Chennai,Velachery,955,2,2,Independent House,Semi-furnished,5,19,No,7045000
+PROP-0095,Coimbatore,Peelamedu,883,1,1,Apartment,Fully-furnished,22,5,Yes,4119000
+PROP-0096,Chennai,Anna Nagar,2145,4,5,Villa,Semi-furnished,4,7,Yes,15666000
+PROP-0097,Chennai,OMR,2477,4,3,Apartment,Unfurnished,28,13,No,14615000
+PROP-0098,Pune,Baner,2315,5,5,Apartment,Fully-furnished,9,2,Yes,14895000
+PROP-0099,Pune,Hinjewadi,2090,4,3,Independent House,Fully-furnished,13,5,No,11488000
+PROP-0100,Bengaluru,Electronic City,1055,2,2,Independent House,Semi-furnished,4,3,Yes,6670000
+PROP-0101,Coimbatore,Saravanampatti,2422,4,5,Apartment,Fully-furnished,6,19,Yes,10247000
+PROP-0102,Bengaluru,Electronic City,1919,4,4,Independent House,Unfurnished,28,19,Yes,11420000
+PROP-0103,Coimbatore,Vadavalli,903,1,1,Apartment,Semi-furnished,8,15,Yes,4155000
+PROP-0104,Bengaluru,Whitefield,815,1,1,Independent House,Fully-furnished,15,5,No,6514000
+PROP-0105,Pune,Wakad,2336,4,4,Apartment,Unfurnished,30,12,Yes,13407000
+PROP-0106,Pune,Hinjewadi,1114,2,1,Apartment,Semi-furnished,19,13,No,6698000
+PROP-0107,Pune,Wakad,2120,3,4,Apartment,Fully-furnished,1,18,No,12892000
+PROP-0108,Pune,Hadapsar,834,2,1,Apartment,Fully-furnished,11,3,Yes,5164000
+PROP-0109,Hyderabad,Madhapur,1125,2,2,Apartment,Fully-furnished,11,15,Yes,8556000
+PROP-0110,Pune,Hinjewadi,1131,1,1,Apartment,Semi-furnished,8,4,Yes,6973000
+PROP-0111,Chennai,Porur,1126,2,1,Apartment,Fully-furnished,7,11,No,7467000
+PROP-0112,Pune,Wakad,1933,3,4,Apartment,Unfurnished,15,18,Yes,11356000
+PROP-0113,Hyderabad,Gachibowli,2425,5,5,Apartment,Semi-furnished,11,1,No,16355000
+PROP-0114,Hyderabad,Kondapur,2417,4,3,Apartment,Semi-furnished,9,3,No,14641000
+PROP-0115,Hyderabad,Gachibowli,2070,3,3,Independent House,Fully-furnished,12,17,Yes,14586000
+PROP-0116,Hyderabad,Miyapur,965,1,1,Villa,Fully-furnished,10,0,No,5758000
+PROP-0117,Bengaluru,Yelahanka,2520,5,5,Apartment,Semi-furnished,7,14,No,16091000
+PROP-0118,Bengaluru,Electronic City,1661,4,5,Villa,Semi-furnished,14,10,Yes,10777000
+PROP-0119,Chennai,Porur,1669,2,2,Apartment,Semi-furnished,29,7,Yes,9018000
+PROP-0120,Bengaluru,Electronic City,1988,4,5,Apartment,Semi-furnished,15,18,No,10970000
+PROP-0121,Hyderabad,Gachibowli,2127,5,5,Independent House,Semi-furnished,18,17,Yes,15397000
+PROP-0122,Pune,Hinjewadi,2504,4,4,Independent House,Unfurnished,30,6,No,12786000
+PROP-0123,Pune,Wakad,1744,4,3,Independent House,Semi-furnished,19,0,Yes,10437000
+PROP-0124,Hyderabad,Kondapur,1801,3,3,Apartment,Fully-furnished,6,2,No,11958000
+PROP-0125,Coimbatore,Vadavalli,2079,4,3,Independent House,Semi-furnished,12,2,No,8762000
+PROP-0126,Hyderabad,Madhapur,1073,1,2,Apartment,Fully-furnished,15,20,Yes,8483000
+PROP-0127,Bengaluru,Yelahanka,1181,1,2,Apartment,Semi-furnished,14,12,No,6840000
+PROP-0128,Pune,Baner,1832,4,5,Apartment,Semi-furnished,4,14,No,12814000
+PROP-0129,Hyderabad,Miyapur,681,1,2,Villa,Unfurnished,3,4,No,4681000
+PROP-0130,Pune,Baner,1207,2,1,Apartment,Semi-furnished,10,17,Yes,8029000
+PROP-0131,Hyderabad,Miyapur,2022,3,2,Independent House,Semi-furnished,28,15,Yes,10879000
+PROP-0132,Hyderabad,Kukatpally,2552,4,5,Independent House,Unfurnished,22,15,Yes,13248000
+PROP-0133,Bengaluru,HSR Layout,1615,3,3,Independent House,Unfurnished,26,9,Yes,12820000
+PROP-0134,Hyderabad,Kukatpally,1369,2,1,Independent House,Semi-furnished,5,14,Yes,8711000
+PROP-0135,Pune,Baner,1453,3,2,Independent House,Semi-furnished,12,11,Yes,8890000
+PROP-0136,Chennai,Anna Nagar,1955,4,5,Apartment,Semi-furnished,18,8,Yes,13802000
+PROP-0137,Pune,Baner,1666,3,3,Apartment,Unfurnished,13,12,Yes,10689000
+PROP-0138,Bengaluru,Sarjapur,597,1,1,Apartment,Semi-furnished,12,6,Yes,5617000
+PROP-0139,Chennai,Porur,1655,4,5,Apartment,Semi-furnished,11,20,Yes,8756000
+PROP-0140,Hyderabad,Miyapur,1370,2,1,Apartment,Semi-furnished,1,15,No,7750000
+PROP-0141,Coimbatore,Vadavalli,1987,4,4,Apartment,Semi-furnished,26,15,Yes,7706000
+PROP-0142,Chennai,Velachery,2344,5,4,Apartment,Unfurnished,28,15,No,13459000
+PROP-0143,Chennai,OMR,2523,5,5,Apartment,Fully-furnished,2,9,Yes,15707000
+PROP-0144,Hyderabad,Madhapur,1801,2,2,Apartment,Unfurnished,12,19,No,11622000
+PROP-0145,Coimbatore,Peelamedu,1293,2,3,Villa,Semi-furnished,16,4,No,6917000
+PROP-0146,Coimbatore,Saravanampatti,1460,3,3,Apartment,Unfurnished,24,11,Yes,5624000
+PROP-0147,Bengaluru,Electronic City,911,2,1,Villa,Semi-furnished,30,1,Yes,6580000
+PROP-0148,Chennai,Porur,2469,5,4,Villa,Unfurnished,12,6,Yes,14130000
+PROP-0149,Coimbatore,Gandhipuram,2287,4,3,Apartment,Fully-furnished,23,12,Yes,9269000
+PROP-0150,Bengaluru,Yelahanka,2301,4,4,Independent House,Semi-furnished,29,10,Yes,14319000
+PROP-0151,Coimbatore,Peelamedu,1222,2,1,Apartment,Semi-furnished,25,19,Yes,5820000
+PROP-0152,Chennai,Tambaram,1210,2,2,Independent House,Unfurnished,9,12,Yes,6421000
+PROP-0153,Coimbatore,Saravanampatti,2306,4,5,Apartment,Unfurnished,25,8,Yes,9733000
+PROP-0154,Chennai,OMR,1666,3,4,Apartment,Semi-furnished,12,8,Yes,10855000
+PROP-0155,Hyderabad,Kondapur,1995,3,3,Apartment,Semi-furnished,0,12,Yes,13091000
+PROP-0156,Pune,Kharadi,1554,3,4,Apartment,Semi-furnished,23,16,Yes,9394000
+PROP-0157,Bengaluru,Whitefield,1458,4,5,Villa,Fully-furnished,25,5,Yes,11130000
+PROP-0158,Hyderabad,Madhapur,1846,2,2,Independent House,Semi-furnished,10,12,Yes,13203000
+PROP-0159,Hyderabad,Kondapur,2217,4,5,Independent House,Fully-furnished,13,12,Yes,14524000
+PROP-0160,Pune,Wakad,1235,2,1,Villa,Unfurnished,11,0,Yes,7160000
+PROP-0161,Coimbatore,Saravanampatti,2209,4,5,Independent House,Fully-furnished,3,19,Yes,10245000
+PROP-0162,Pune,Kharadi,1050,2,1,Apartment,Semi-furnished,30,11,Yes,5999000
+PROP-0163,Hyderabad,Madhapur,1376,3,4,Independent House,Semi-furnished,0,5,Yes,10019000
+PROP-0164,Hyderabad,Miyapur,2421,5,5,Apartment,Fully-furnished,17,13,Yes,11915000
+PROP-0165,Hyderabad,Miyapur,2507,5,5,Apartment,Semi-furnished,0,14,Yes,13058000
+PROP-0166,Coimbatore,RS Puram,2444,5,4,Apartment,Fully-furnished,21,19,Yes,12152000
+PROP-0167,Chennai,Anna Nagar,1198,1,1,Villa,Semi-furnished,27,0,No,8147000
+PROP-0168,Bengaluru,Sarjapur,2279,5,5,Apartment,Unfurnished,19,8,Yes,16795000
+PROP-0169,Chennai,OMR,2469,5,5,Apartment,Semi-furnished,18,3,Yes,15253000
+PROP-0170,Bengaluru,Yelahanka,2556,5,5,Apartment,Semi-furnished,25,12,Yes,15217000
+PROP-0171,Bengaluru,HSR Layout,592,1,1,Apartment,Fully-furnished,30,10,No,4472000
+PROP-0172,Bengaluru,HSR Layout,2077,3,4,Apartment,Fully-furnished,26,9,Yes,16583000
+PROP-0173,Pune,Wakad,2594,5,5,Independent House,Unfurnished,7,20,Yes,14975000
+PROP-0174,Pune,Hinjewadi,2118,4,4,Independent House,Unfurnished,17,11,No,11225000
+PROP-0175,Pune,Hinjewadi,1028,2,3,Apartment,Unfurnished,25,8,Yes,4850000
+PROP-0176,Hyderabad,Kondapur,2114,4,5,Apartment,Semi-furnished,9,1,Yes,13727000
+PROP-0177,Pune,Wakad,765,1,1,Apartment,Unfurnished,20,6,Yes,4390000
+PROP-0178,Bengaluru,Whitefield,1535,3,3,Apartment,Semi-furnished,0,18,No,11024000
+PROP-0179,Coimbatore,Peelamedu,1834,3,4,Apartment,Semi-furnished,27,9,No,8168000
+PROP-0180,Hyderabad,Gachibowli,1486,3,4,Independent House,Fully-furnished,19,19,Yes,10705000
+PROP-0181,Coimbatore,Gandhipuram,1985,3,3,Independent House,Unfurnished,23,11,No,8776000
+PROP-0182,Bengaluru,Yelahanka,1042,2,1,Apartment,Semi-furnished,25,11,Yes,6243000
+PROP-0183,Hyderabad,Kukatpally,1793,2,1,Apartment,Unfurnished,6,9,Yes,9987000
+PROP-0184,Pune,Kharadi,1872,4,3,Apartment,Fully-furnished,13,11,No,11676000
+PROP-0185,Hyderabad,Miyapur,1849,2,2,Apartment,Unfurnished,26,1,Yes,9378000
+PROP-0186,Hyderabad,Kondapur,1143,2,2,Villa,Unfurnished,5,1,Yes,8493000
+PROP-0187,Bengaluru,Whitefield,1176,2,3,Independent House,Unfurnished,25,9,Yes,8658000
+PROP-0188,Chennai,Tambaram,1078,3,2,Villa,Fully-furnished,8,12,Yes,6833000
+PROP-0189,Chennai,Tambaram,1497,3,4,Villa,Unfurnished,17,11,Yes,8610000
+PROP-0190,Chennai,Anna Nagar,1751,3,3,Independent House,Semi-furnished,15,9,No,12307000
+PROP-0191,Pune,Kharadi,1293,2,1,Villa,Semi-furnished,21,6,No,9382000
+PROP-0192,Pune,Wakad,1390,3,3,Apartment,Fully-furnished,25,14,Yes,8198000
+PROP-0193,Pune,Hinjewadi,1137,2,1,Apartment,Unfurnished,10,12,Yes,5838000
+PROP-0194,Chennai,Porur,998,2,3,Apartment,Unfurnished,5,0,No,5164000
+PROP-0195,Coimbatore,Saravanampatti,1898,3,4,Apartment,Semi-furnished,13,9,No,7713000
+PROP-0196,Bengaluru,HSR Layout,2223,3,4,Apartment,Unfurnished,18,14,Yes,17861000
+PROP-0197,Chennai,Porur,1146,2,2,Apartment,Semi-furnished,23,16,No,5882000
+PROP-0198,Bengaluru,Yelahanka,2315,3,3,Independent House,Semi-furnished,23,6,Yes,15209000
+PROP-0199,Chennai,OMR,1721,4,3,Independent House,Semi-furnished,10,19,Yes,10784000
+PROP-0200,Coimbatore,Gandhipuram,893,2,3,Apartment,Unfurnished,29,13,Yes,3519000
+PROP-0201,Chennai,OMR,1300,4,3,Apartment,Semi-furnished,2,9,No,8815000
+PROP-0202,Coimbatore,Saravanampatti,565,1,1,Independent House,Unfurnished,3,13,No,1874000
+PROP-0203,Hyderabad,Madhapur,630,1,1,Apartment,Semi-furnished,0,18,Yes,5753000
+PROP-0204,Pune,Baner,1239,3,3,Apartment,Unfurnished,28,4,Yes,7252000
+PROP-0205,Hyderabad,Kukatpally,1482,3,2,Apartment,Fully-furnished,5,3,No,8343000
+PROP-0206,Chennai,OMR,2185,4,3,Apartment,Semi-furnished,18,9,Yes,13895000
+PROP-0207,Pune,Kharadi,825,2,2,Apartment,Unfurnished,25,1,Yes,5042000
+PROP-0208,Coimbatore,Gandhipuram,2271,4,5,Independent House,Unfurnished,23,17,No,9587000
+PROP-0209,Chennai,Velachery,1031,2,2,Independent House,Unfurnished,29,20,Yes,6807000
+PROP-0210,Pune,Hadapsar,833,1,2,Independent House,Unfurnished,1,12,No,4702000
+PROP-0211,Chennai,Porur,1985,4,5,Apartment,Unfurnished,12,20,Yes,11798000
+PROP-0212,Pune,Baner,2138,3,4,Independent House,Fully-furnished,15,1,No,14165000
+PROP-0213,Pune,Kharadi,1790,3,3,Independent House,Semi-furnished,21,13,Yes,12200000
+PROP-0214,Hyderabad,Madhapur,787,2,3,Apartment,Unfurnished,19,9,Yes,5637000
+PROP-0215,Pune,Hinjewadi,786,1,2,Independent House,Semi-furnished,17,5,Yes,3794000
+PROP-0216,Chennai,Anna Nagar,1350,1,2,Apartment,Unfurnished,9,6,Yes,10481000
+PROP-0217,Bengaluru,Electronic City,1474,3,3,Apartment,Fully-furnished,3,11,Yes,9281000
+PROP-0218,Bengaluru,HSR Layout,2598,5,4,Apartment,Unfurnished,13,13,Yes,21338000
+PROP-0219,Hyderabad,Madhapur,1137,2,2,Apartment,Semi-furnished,8,3,Yes,8000000
+PROP-0220,Coimbatore,Saravanampatti,945,2,3,Apartment,Fully-furnished,17,12,No,4843000
+PROP-0221,Bengaluru,HSR Layout,2490,4,5,Apartment,Unfurnished,24,19,Yes,19355000
+PROP-0222,Hyderabad,Miyapur,865,1,1,Apartment,Unfurnished,17,0,No,4179000
+PROP-0223,Pune,Hadapsar,604,1,1,Villa,Semi-furnished,18,18,Yes,3975000
+PROP-0224,Chennai,Porur,1417,3,3,Apartment,Fully-furnished,1,12,Yes,9234000
+PROP-0225,Pune,Kharadi,1372,2,3,Apartment,Semi-furnished,19,7,Yes,8624000
+PROP-0226,Chennai,OMR,1820,4,4,Apartment,Semi-furnished,13,15,Yes,11956000
+PROP-0227,Coimbatore,RS Puram,2350,4,4,Independent House,Fully-furnished,3,12,Yes,12034000
+PROP-0228,Hyderabad,Madhapur,2463,5,5,Apartment,Fully-furnished,6,16,No,17123000
+PROP-0229,Hyderabad,Gachibowli,1144,2,1,Villa,Semi-furnished,24,1,No,8448000
+PROP-0230,Bengaluru,Sarjapur,2561,5,4,Apartment,Semi-furnished,28,1,Yes,19179000
+PROP-0231,Hyderabad,Madhapur,1847,3,4,Apartment,Semi-furnished,15,13,No,12997000
+PROP-0232,Coimbatore,Gandhipuram,692,1,1,Apartment,Unfurnished,30,6,No,2206000
+PROP-0233,Bengaluru,Yelahanka,2474,4,5,Apartment,Fully-furnished,5,5,Yes,15934000
+PROP-0234,Pune,Baner,833,1,1,Independent House,Unfurnished,9,8,Yes,6169000
+PROP-0235,Hyderabad,Kukatpally,1757,2,2,Independent House,Unfurnished,28,15,Yes,8434000
+PROP-0236,Pune,Wakad,2171,4,4,Apartment,Fully-furnished,5,3,Yes,13075000
+PROP-0237,Pune,Hinjewadi,1061,2,3,Villa,Unfurnished,20,20,Yes,6267000
+PROP-0238,Hyderabad,Gachibowli,1105,3,4,Apartment,Unfurnished,6,8,No,6833000
+PROP-0239,Chennai,Velachery,1526,2,2,Apartment,Unfurnished,10,3,Yes,9312000
+PROP-0240,Pune,Hinjewadi,2364,4,4,Apartment,Semi-furnished,14,1,Yes,13032000
+PROP-0241,Bengaluru,Electronic City,1008,1,2,Apartment,Fully-furnished,11,18,Yes,7139000
+PROP-0242,Hyderabad,Kukatpally,1910,3,3,Independent House,Unfurnished,27,2,Yes,10109000
+PROP-0243,Bengaluru,Yelahanka,1478,3,2,Apartment,Unfurnished,30,8,Yes,9233000
+PROP-0244,Pune,Kharadi,779,1,1,Apartment,Semi-furnished,15,14,No,5196000
+PROP-0245,Pune,Hadapsar,2008,4,3,Apartment,Fully-furnished,16,10,Yes,10153000
+PROP-0246,Bengaluru,Yelahanka,2257,5,5,Apartment,Unfurnished,1,5,No,13652000
+PROP-0247,Pune,Hadapsar,1730,3,3,Apartment,Fully-furnished,7,2,Yes,8652000
+PROP-0248,Hyderabad,Miyapur,911,2,1,Independent House,Fully-furnished,1,14,No,5762000
+PROP-0249,Pune,Wakad,869,2,1,Apartment,Unfurnished,26,10,No,4483000
+PROP-0250,Bengaluru,Yelahanka,1418,2,3,Apartment,Fully-furnished,7,1,Yes,8848000
+PROP-0251,Bengaluru,Sarjapur,1588,3,3,Apartment,Semi-furnished,10,3,Yes,11389000
+PROP-0252,Hyderabad,Miyapur,1682,2,1,Apartment,Semi-furnished,26,11,Yes,8610000
+PROP-0253,Bengaluru,Whitefield,1049,2,3,Apartment,Semi-furnished,22,3,No,7135000
+PROP-0254,Chennai,Porur,1577,3,4,Independent House,Fully-furnished,19,8,Yes,9538000
+PROP-0255,Pune,Baner,1155,1,2,Villa,Fully-furnished,1,2,No,9165000
+PROP-0256,Bengaluru,Whitefield,1957,4,5,Apartment,Fully-furnished,17,16,No,13742000
+PROP-0257,Pune,Wakad,2183,4,5,Villa,Fully-furnished,17,13,Yes,13630000
+PROP-0258,Bengaluru,Electronic City,1888,3,3,Apartment,Semi-furnished,9,16,No,11445000
+PROP-0259,Bengaluru,Electronic City,552,1,1,Independent House,Fully-furnished,23,1,Yes,4097000
+PROP-0260,Hyderabad,Madhapur,2584,4,5,Independent House,Fully-furnished,28,7,No,18409000
+PROP-0261,Pune,Wakad,598,2,1,Independent House,Unfurnished,8,5,No,3011000
+PROP-0262,Bengaluru,Yelahanka,2599,4,3,Independent House,Unfurnished,10,13,Yes,16772000
+PROP-0263,Chennai,Tambaram,615,1,2,Apartment,Semi-furnished,9,17,No,3790000
+PROP-0264,Coimbatore,Vadavalli,1609,4,5,Apartment,Fully-furnished,25,4,Yes,6547000
+PROP-0265,Coimbatore,Peelamedu,767,2,2,Apartment,Unfurnished,2,16,Yes,3689000
+PROP-0266,Hyderabad,Gachibowli,745,1,2,Apartment,Semi-furnished,27,12,No,4968000
+PROP-0267,Hyderabad,Gachibowli,1951,3,4,Independent House,Unfurnished,24,17,Yes,13259000
+PROP-0268,Chennai,Velachery,2042,3,4,Apartment,Semi-furnished,14,1,No,12490000
+PROP-0269,Pune,Hadapsar,792,1,1,Apartment,Semi-furnished,18,20,Yes,4369000
+PROP-0270,Hyderabad,Gachibowli,2553,5,5,Apartment,Unfurnished,27,9,No,15972000
+PROP-0271,Chennai,Velachery,1207,2,1,Apartment,Fully-furnished,23,5,Yes,7981000
+PROP-0272,Bengaluru,Whitefield,1202,2,3,Independent House,Unfurnished,8,3,Yes,9532000
+PROP-0273,Bengaluru,Yelahanka,1159,2,1,Independent House,Fully-furnished,1,20,Yes,8433000
+PROP-0274,Coimbatore,Gandhipuram,1495,2,3,Apartment,Unfurnished,20,18,Yes,5481000
+PROP-0275,Hyderabad,Kukatpally,914,1,1,Apartment,Fully-furnished,4,2,Yes,5411000
+PROP-0276,Hyderabad,Kukatpally,1421,3,3,Apartment,Semi-furnished,2,9,Yes,8082000
+PROP-0277,Hyderabad,Kukatpally,980,1,1,Apartment,Unfurnished,30,15,Yes,4446000
+PROP-0278,Pune,Baner,655,1,2,Independent House,Unfurnished,14,12,Yes,4311000
+PROP-0279,Bengaluru,Whitefield,1306,2,2,Apartment,Unfurnished,20,3,Yes,8551000
+PROP-0280,Bengaluru,Yelahanka,1928,4,5,Apartment,Semi-furnished,6,7,Yes,12564000
+PROP-0281,Chennai,Porur,2115,4,3,Apartment,Fully-furnished,3,7,No,12157000
+PROP-0282,Hyderabad,Kukatpally,1274,3,3,Villa,Semi-furnished,1,6,Yes,7367000
+PROP-0283,Pune,Wakad,1214,3,4,Independent House,Semi-furnished,10,20,Yes,7756000
+PROP-0284,Hyderabad,Madhapur,2165,3,4,Apartment,Semi-furnished,0,4,Yes,15054000
+PROP-0285,Hyderabad,Kondapur,1947,4,3,Apartment,Semi-furnished,13,14,No,12150000
+PROP-0286,Coimbatore,RS Puram,2256,4,4,Apartment,Semi-furnished,10,19,Yes,11692000
+PROP-0287,Bengaluru,Yelahanka,2408,4,4,Villa,Semi-furnished,16,16,No,15515000
+PROP-0288,Hyderabad,Kondapur,2234,4,4,Apartment,Semi-furnished,18,16,Yes,13414000
+PROP-0289,Hyderabad,Gachibowli,2470,4,4,Apartment,Fully-furnished,9,3,Yes,16575000
+PROP-0290,Hyderabad,Kukatpally,1404,3,2,Villa,Semi-furnished,14,2,No,8354000
+PROP-0291,Coimbatore,Peelamedu,1359,2,3,Independent House,Unfurnished,2,16,Yes,6840000
+PROP-0292,Chennai,OMR,1209,2,1,Apartment,Unfurnished,9,15,No,7330000
+PROP-0293,Coimbatore,Saravanampatti,1032,1,1,Apartment,Semi-furnished,30,15,Yes,4272000
+PROP-0294,Chennai,Anna Nagar,2085,3,4,Apartment,Unfurnished,30,8,Yes,13815000
+PROP-0295,Hyderabad,Madhapur,2015,4,5,Apartment,Fully-furnished,15,10,Yes,15230000
+PROP-0296,Hyderabad,Miyapur,2193,4,4,Apartment,Semi-furnished,29,0,Yes,10219000
+PROP-0297,Coimbatore,Peelamedu,893,3,4,Villa,Semi-furnished,15,6,No,4715000
+PROP-0298,Hyderabad,Kukatpally,1557,4,4,Villa,Fully-furnished,3,11,Yes,11347000
+PROP-0299,Chennai,Tambaram,1005,1,1,Apartment,Unfurnished,26,2,Yes,4961000
+PROP-0300,Bengaluru,Whitefield,2381,4,3,Apartment,Fully-furnished,12,2,No,16705000
+PROP-0301,Chennai,Porur,1098,1,1,Apartment,Unfurnished,18,0,Yes,6243000
+PROP-0302,Coimbatore,Saravanampatti,845,1,1,Apartment,Semi-furnished,20,4,Yes,3330000
+PROP-0303,Bengaluru,HSR Layout,1718,3,3,Independent House,Fully-furnished,9,20,Yes,15081000
+PROP-0304,Coimbatore,Vadavalli,2352,4,5,Apartment,Fully-furnished,22,14,Yes,9620000
+PROP-0305,Hyderabad,Kukatpally,2428,4,4,Apartment,Fully-furnished,15,19,Yes,13232000
+PROP-0306,Bengaluru,HSR Layout,747,1,2,Apartment,Semi-furnished,11,5,Yes,6925000
+PROP-0307,Chennai,Velachery,1218,1,1,Apartment,Fully-furnished,9,12,No,7991000
+PROP-0308,Hyderabad,Kondapur,864,2,1,Apartment,Semi-furnished,23,18,Yes,5841000
+PROP-0309,Chennai,Tambaram,1181,2,3,Independent House,Semi-furnished,7,7,Yes,6837000
+PROP-0310,Bengaluru,Yelahanka,1644,5,5,Independent House,Unfurnished,3,13,No,10365000
+PROP-0311,Pune,Kharadi,1125,2,2,Apartment,Unfurnished,27,14,Yes,6881000
+PROP-0312,Pune,Wakad,688,1,1,Independent House,Semi-furnished,10,17,No,4981000
+PROP-0313,Bengaluru,HSR Layout,1596,2,1,Apartment,Unfurnished,19,20,Yes,12735000
+PROP-0314,Chennai,OMR,658,2,2,Independent House,Semi-furnished,22,12,Yes,5353000
+PROP-0315,Chennai,OMR,1014,3,3,Apartment,Fully-furnished,25,12,Yes,6963000
+PROP-0316,Pune,Wakad,551,1,1,Apartment,Fully-furnished,19,18,No,3510000
+PROP-0317,Pune,Baner,728,1,1,Villa,Unfurnished,21,14,Yes,5484000
+PROP-0318,Pune,Kharadi,1444,3,3,Apartment,Fully-furnished,25,7,Yes,9065000
+PROP-0319,Coimbatore,Saravanampatti,2294,3,3,Apartment,Unfurnished,29,13,Yes,9076000
+PROP-0320,Pune,Wakad,2138,5,5,Apartment,Semi-furnished,1,11,Yes,12477000
+PROP-0321,Chennai,Anna Nagar,752,2,1,Apartment,Fully-furnished,23,4,Yes,5545000
+PROP-0322,Bengaluru,Sarjapur,621,1,1,Apartment,Unfurnished,5,10,Yes,4635000
+PROP-0323,Pune,Kharadi,1243,1,1,Apartment,Unfurnished,27,13,Yes,7461000
+PROP-0324,Coimbatore,Vadavalli,1887,3,3,Independent House,Unfurnished,1,18,Yes,8149000
+PROP-0325,Coimbatore,Vadavalli,2081,4,3,Apartment,Semi-furnished,7,12,No,8813000
+PROP-0326,Chennai,Anna Nagar,2238,5,5,Apartment,Fully-furnished,5,3,Yes,16223000
+PROP-0327,Chennai,Porur,1251,3,4,Apartment,Unfurnished,18,20,Yes,6957000
+PROP-0328,Bengaluru,Whitefield,894,1,2,Independent House,Unfurnished,0,12,Yes,6415000
+PROP-0329,Bengaluru,HSR Layout,604,1,2,Apartment,Semi-furnished,0,6,Yes,6080000
+PROP-0330,Hyderabad,Kondapur,851,2,3,Apartment,Unfurnished,15,15,Yes,5128000
+PROP-0331,Hyderabad,Miyapur,683,1,1,Apartment,Semi-furnished,30,8,No,3065000
+PROP-0332,Chennai,Porur,2315,4,4,Independent House,Fully-furnished,16,7,Yes,13319000
+PROP-0333,Chennai,Tambaram,1100,2,2,Independent House,Fully-furnished,13,17,Yes,6247000
+PROP-0334,Coimbatore,Vadavalli,2238,4,5,Apartment,Fully-furnished,20,18,Yes,10030000
+PROP-0335,Hyderabad,Miyapur,1684,2,2,Independent House,Semi-furnished,17,11,Yes,9381000
+PROP-0336,Coimbatore,Vadavalli,1655,3,4,Apartment,Fully-furnished,11,7,Yes,7292000
+PROP-0337,Coimbatore,Gandhipuram,1482,2,1,Apartment,Unfurnished,18,18,Yes,6087000
+PROP-0338,Chennai,Velachery,2230,4,3,Apartment,Unfurnished,0,3,Yes,13832000
+PROP-0339,Chennai,Porur,639,1,1,Apartment,Semi-furnished,7,15,Yes,3969000
+PROP-0340,Coimbatore,Saravanampatti,740,1,1,Apartment,Unfurnished,20,12,Yes,3024000
+PROP-0341,Pune,Kharadi,1418,3,3,Apartment,Fully-furnished,10,17,No,9179000
+PROP-0342,Chennai,Anna Nagar,1359,3,2,Apartment,Semi-furnished,1,8,Yes,9581000
+PROP-0343,Pune,Hinjewadi,1669,3,4,Apartment,Fully-furnished,3,17,Yes,9571000
+PROP-0344,Hyderabad,Miyapur,2063,4,5,Apartment,Unfurnished,26,0,Yes,9830000
+PROP-0345,Coimbatore,RS Puram,1755,3,3,Independent House,Semi-furnished,10,15,Yes,9911000
+PROP-0346,Chennai,OMR,1078,1,1,Independent House,Semi-furnished,0,1,Yes,7147000
+PROP-0347,Coimbatore,Vadavalli,1221,3,4,Apartment,Unfurnished,22,13,Yes,5051000
+PROP-0348,Coimbatore,Gandhipuram,2093,4,5,Apartment,Semi-furnished,16,4,Yes,8410000
+PROP-0349,Bengaluru,HSR Layout,963,2,1,Apartment,Semi-furnished,13,20,Yes,7755000
+PROP-0350,Bengaluru,Electronic City,1584,3,2,Apartment,Fully-furnished,27,16,No,9392000
+PROP-0351,Hyderabad,Gachibowli,1655,2,2,Apartment,Semi-furnished,9,2,Yes,10707000
+PROP-0352,Bengaluru,Sarjapur,2088,3,3,Apartment,Unfurnished,17,18,Yes,16101000
+PROP-0353,Chennai,Tambaram,2015,4,3,Independent House,Semi-furnished,23,5,Yes,10082000
+PROP-0354,Hyderabad,Madhapur,1503,3,4,Independent House,Semi-furnished,18,11,No,10206000
+PROP-0355,Coimbatore,Peelamedu,1184,2,2,Apartment,Unfurnished,6,1,Yes,5992000
+PROP-0356,Coimbatore,Saravanampatti,1304,2,2,Apartment,Semi-furnished,21,2,Yes,5420000
+PROP-0357,Bengaluru,Sarjapur,1394,3,2,Independent House,Unfurnished,23,5,Yes,10496000
+PROP-0358,Coimbatore,RS Puram,999,2,3,Apartment,Unfurnished,3,11,No,4659000
+PROP-0359,Bengaluru,Whitefield,1832,4,3,Independent House,Semi-furnished,5,11,Yes,14263000
+PROP-0360,Pune,Wakad,977,2,3,Apartment,Unfurnished,20,17,Yes,5841000
+PROP-0361,Coimbatore,RS Puram,1880,2,2,Apartment,Semi-furnished,3,3,No,10095000
+PROP-0362,Coimbatore,RS Puram,2091,4,5,Apartment,Unfurnished,27,15,No,10501000
+PROP-0363,Chennai,Velachery,2522,5,4,Apartment,Semi-furnished,3,0,No,15323000
+PROP-0364,Coimbatore,Peelamedu,793,2,1,Villa,Unfurnished,30,6,Yes,3938000
+PROP-0365,Bengaluru,Electronic City,2108,3,4,Apartment,Fully-furnished,20,3,No,12406000
+PROP-0366,Hyderabad,Gachibowli,726,2,3,Villa,Unfurnished,13,2,Yes,6227000
+PROP-0367,Hyderabad,Kondapur,1241,3,3,Apartment,Semi-furnished,8,12,Yes,8244000
+PROP-0368,Chennai,Tambaram,911,3,2,Independent House,Unfurnished,10,18,Yes,4770000
+PROP-0369,Bengaluru,Yelahanka,882,1,2,Villa,Unfurnished,23,14,Yes,6256000
+PROP-0370,Pune,Baner,909,2,2,Apartment,Semi-furnished,23,17,Yes,5706000
+PROP-0371,Chennai,OMR,640,2,3,Apartment,Fully-furnished,6,12,No,3932000
+PROP-0372,Pune,Wakad,2238,4,5,Independent House,Fully-furnished,16,1,Yes,13400000
+PROP-0373,Hyderabad,Miyapur,675,1,2,Apartment,Unfurnished,30,7,No,2617000
+PROP-0374,Chennai,Tambaram,1367,3,4,Villa,Unfurnished,7,17,No,7355000
+PROP-0375,Coimbatore,Vadavalli,1983,4,5,Apartment,Semi-furnished,21,0,Yes,7231000
+PROP-0376,Bengaluru,Yelahanka,2581,5,5,Apartment,Semi-furnished,5,2,No,15412000
+PROP-0377,Pune,Hadapsar,2300,4,3,Apartment,Unfurnished,25,17,No,10659000
+PROP-0378,Pune,Baner,831,1,1,Independent House,Fully-furnished,5,1,Yes,6096000
+PROP-0379,Chennai,Tambaram,2575,5,5,Villa,Semi-furnished,9,20,Yes,13870000
+PROP-0380,Chennai,Tambaram,1890,3,4,Apartment,Semi-furnished,14,15,No,9906000
+PROP-0381,Bengaluru,Yelahanka,918,1,1,Independent House,Semi-furnished,11,13,Yes,6338000
+PROP-0382,Coimbatore,Peelamedu,1470,3,4,Villa,Semi-furnished,5,11,Yes,8236000
+PROP-0383,Coimbatore,Peelamedu,2432,5,4,Apartment,Unfurnished,19,1,Yes,10745000
+PROP-0384,Chennai,OMR,1355,2,2,Apartment,Fully-furnished,0,8,No,8559000
+PROP-0385,Bengaluru,Sarjapur,926,1,1,Independent House,Unfurnished,30,16,Yes,7107000
+PROP-0386,Bengaluru,Sarjapur,2344,3,4,Independent House,Fully-furnished,1,18,Yes,18127000
+PROP-0387,Bengaluru,Electronic City,2504,5,4,Apartment,Fully-furnished,10,9,No,15618000
+PROP-0388,Coimbatore,Peelamedu,2550,4,3,Independent House,Semi-furnished,28,17,No,11341000
+PROP-0389,Coimbatore,Vadavalli,2510,4,4,Apartment,Unfurnished,4,16,No,10415000
+PROP-0390,Bengaluru,Yelahanka,2340,5,4,Villa,Unfurnished,2,1,Yes,15350000
+PROP-0391,Pune,Wakad,1482,2,2,Independent House,Semi-furnished,23,13,No,9104000
+PROP-0392,Bengaluru,Electronic City,944,2,2,Independent House,Semi-furnished,2,12,Yes,5992000
+PROP-0393,Chennai,OMR,1815,3,4,Apartment,Fully-furnished,27,11,Yes,11161000
+PROP-0394,Hyderabad,Kukatpally,1002,2,3,Apartment,Semi-furnished,13,16,No,5634000
+PROP-0395,Pune,Wakad,1520,3,2,Apartment,Fully-furnished,26,18,Yes,9437000
+PROP-0396,Coimbatore,Saravanampatti,1895,3,2,Apartment,Unfurnished,7,11,No,8871000
+PROP-0397,Bengaluru,HSR Layout,2491,4,3,Independent House,Semi-furnished,4,6,No,20354000
+PROP-0398,Bengaluru,HSR Layout,1142,3,2,Apartment,Unfurnished,29,20,Yes,9721000
+PROP-0399,Chennai,Anna Nagar,1066,2,3,Apartment,Semi-furnished,23,20,Yes,7357000
+PROP-0400,Chennai,Velachery,2056,3,2,Apartment,Unfurnished,28,14,Yes,12602000
+PROP-0401,Coimbatore,Vadavalli,563,1,1,Apartment,Unfurnished,9,13,Yes,1938000
+PROP-0402,Pune,Wakad,1711,2,3,Apartment,Fully-furnished,12,2,No,10100000
+PROP-0403,Chennai,Velachery,2079,5,5,Independent House,Semi-furnished,17,8,Yes,11935000
+PROP-0404,Coimbatore,Peelamedu,1679,4,3,Independent House,Unfurnished,13,4,No,7228000
+PROP-0405,Hyderabad,Gachibowli,1337,3,2,Apartment,Unfurnished,7,10,Yes,9162000
+PROP-0406,Hyderabad,Gachibowli,2249,4,4,Independent House,Semi-furnished,11,17,Yes,14961000
+PROP-0407,Hyderabad,Kondapur,1310,2,2,Independent House,Unfurnished,18,4,Yes,8357000
+PROP-0408,Bengaluru,Yelahanka,2007,4,5,Apartment,Unfurnished,1,20,Yes,13143000
+PROP-0409,Coimbatore,RS Puram,1501,3,3,Independent House,Semi-furnished,10,2,Yes,8008000
+PROP-0410,Bengaluru,Sarjapur,604,1,1,Apartment,Unfurnished,9,2,Yes,4115000
+PROP-0411,Bengaluru,Whitefield,1638,4,4,Apartment,Semi-furnished,2,20,No,11892000
+PROP-0412,Chennai,Tambaram,651,1,1,Apartment,Semi-furnished,3,2,No,3045000
+PROP-0413,Chennai,Velachery,2459,4,4,Apartment,Unfurnished,15,15,No,14537000
+PROP-0414,Bengaluru,HSR Layout,1783,3,3,Independent House,Unfurnished,3,16,Yes,14805000
+PROP-0415,Bengaluru,Electronic City,1313,2,3,Villa,Unfurnished,10,6,Yes,8668000
+PROP-0416,Pune,Baner,1547,2,3,Independent House,Unfurnished,17,1,No,10460000
+PROP-0417,Coimbatore,Gandhipuram,1819,4,3,Apartment,Unfurnished,27,6,Yes,6933000
+PROP-0418,Bengaluru,Electronic City,1083,3,3,Apartment,Fully-furnished,3,1,Yes,7737000
+PROP-0419,Chennai,OMR,1141,3,4,Villa,Fully-furnished,13,14,No,7847000
+PROP-0420,Hyderabad,Miyapur,1408,2,2,Apartment,Semi-furnished,3,18,Yes,7414000
+PROP-0421,Coimbatore,Vadavalli,1080,2,2,Apartment,Semi-furnished,13,20,Yes,5181000
+PROP-0422,Pune,Hadapsar,2104,5,4,Apartment,Semi-furnished,14,16,Yes,11006000
+PROP-0423,Pune,Kharadi,762,1,1,Apartment,Fully-furnished,24,16,Yes,4799000
+PROP-0424,Hyderabad,Kukatpally,2245,4,5,Apartment,Unfurnished,13,18,Yes,12238000
+PROP-0425,Hyderabad,Kondapur,1264,1,2,Apartment,Unfurnished,29,16,Yes,7636000
+PROP-0426,Bengaluru,Yelahanka,1701,3,4,Apartment,Unfurnished,4,13,Yes,10486000
+PROP-0427,Coimbatore,Gandhipuram,873,1,1,Apartment,Unfurnished,1,20,Yes,4223000
+PROP-0428,Coimbatore,Vadavalli,1340,3,2,Apartment,Unfurnished,0,6,Yes,6373000
+PROP-0429,Bengaluru,Sarjapur,2097,3,2,Apartment,Fully-furnished,11,8,Yes,16441000
+PROP-0430,Pune,Baner,1105,2,2,Apartment,Fully-furnished,5,19,Yes,7911000
+PROP-0431,Bengaluru,Electronic City,821,2,2,Independent House,Unfurnished,2,6,No,5580000
+PROP-0432,Pune,Hinjewadi,1620,2,3,Apartment,Semi-furnished,7,6,No,7945000
+PROP-0433,Coimbatore,RS Puram,883,1,2,Independent House,Semi-furnished,30,3,Yes,4954000
+PROP-0434,Bengaluru,Electronic City,1195,1,1,Independent House,Semi-furnished,24,5,Yes,7082000
+PROP-0435,Hyderabad,Kondapur,1473,3,4,Apartment,Semi-furnished,0,12,Yes,9181000
+PROP-0436,Bengaluru,Whitefield,1706,3,2,Independent House,Unfurnished,28,18,Yes,13359000
+PROP-0437,Hyderabad,Miyapur,1861,2,1,Independent House,Fully-furnished,6,2,No,9690000
+PROP-0438,Coimbatore,Gandhipuram,1937,4,4,Apartment,Fully-furnished,12,14,No,8073000
+PROP-0439,Bengaluru,Sarjapur,2281,4,3,Apartment,Semi-furnished,10,16,Yes,17963000
+PROP-0440,Chennai,OMR,685,1,1,Apartment,Semi-furnished,12,18,No,3986000
+PROP-0441,Coimbatore,Gandhipuram,1293,2,2,Villa,Semi-furnished,23,15,Yes,6187000
+PROP-0442,Chennai,Tambaram,552,2,1,Independent House,Unfurnished,22,3,Yes,3492000
+PROP-0443,Bengaluru,Yelahanka,569,1,1,Villa,Unfurnished,18,10,Yes,4379000
+PROP-0444,Hyderabad,Miyapur,985,2,2,Villa,Semi-furnished,19,19,Yes,5243000
+PROP-0445,Hyderabad,Gachibowli,1776,4,5,Apartment,Unfurnished,22,19,Yes,11900000
+PROP-0446,Pune,Hinjewadi,2384,4,3,Independent House,Fully-furnished,5,12,Yes,13266000
+PROP-0447,Chennai,OMR,2136,4,3,Apartment,Semi-furnished,12,20,No,14056000
+PROP-0448,Coimbatore,Vadavalli,1875,3,3,Independent House,Semi-furnished,3,14,Yes,7997000
+PROP-0449,Hyderabad,Kukatpally,2146,4,3,Apartment,Unfurnished,21,1,Yes,11641000
+PROP-0450,Chennai,Anna Nagar,902,2,3,Apartment,Fully-furnished,13,19,No,7406000
+PROP-0451,Coimbatore,Peelamedu,2272,4,3,Independent House,Unfurnished,19,3,Yes,10090000
+PROP-0452,Coimbatore,RS Puram,2375,5,5,Independent House,Unfurnished,17,7,Yes,12251000
+PROP-0453,Hyderabad,Gachibowli,744,2,3,Apartment,Unfurnished,8,5,No,4977000
+PROP-0454,Bengaluru,Sarjapur,1513,1,1,Apartment,Semi-furnished,4,15,Yes,11417000
+PROP-0455,Hyderabad,Miyapur,2252,5,4,Apartment,Fully-furnished,30,0,Yes,11206000
+PROP-0456,Hyderabad,Gachibowli,1526,1,2,Villa,Unfurnished,9,13,Yes,10987000
+PROP-0457,Bengaluru,Yelahanka,2273,4,4,Apartment,Fully-furnished,3,18,Yes,14713000
+PROP-0458,Pune,Kharadi,2468,5,4,Apartment,Unfurnished,9,16,Yes,15071000
+PROP-0459,Coimbatore,Peelamedu,1523,3,2,Apartment,Semi-furnished,27,6,Yes,6906000
+PROP-0460,Bengaluru,Electronic City,672,1,2,Apartment,Unfurnished,8,18,Yes,4290000
+PROP-0461,Pune,Baner,1247,2,3,Apartment,Semi-furnished,30,7,No,7285000
+PROP-0462,Bengaluru,Sarjapur,991,2,2,Apartment,Semi-furnished,14,14,No,7282000
+PROP-0463,Pune,Hinjewadi,1522,2,2,Independent House,Semi-furnished,26,10,Yes,8263000
+PROP-0464,Hyderabad,Gachibowli,1751,4,5,Villa,Unfurnished,20,1,Yes,12244000
+PROP-0465,Bengaluru,Yelahanka,1501,3,2,Villa,Fully-furnished,1,0,No,10453000
+PROP-0466,Coimbatore,RS Puram,950,1,1,Apartment,Fully-furnished,15,3,Yes,5403000
+PROP-0467,Bengaluru,HSR Layout,1167,2,3,Apartment,Semi-furnished,12,19,Yes,8823000
+PROP-0468,Hyderabad,Kondapur,1943,3,2,Independent House,Semi-furnished,6,20,Yes,12275000
+PROP-0469,Bengaluru,HSR Layout,605,2,3,Independent House,Fully-furnished,17,8,Yes,5468000
+PROP-0470,Coimbatore,RS Puram,989,2,2,Apartment,Unfurnished,3,20,Yes,4939000
+PROP-0471,Pune,Hadapsar,2380,3,4,Independent House,Fully-furnished,21,1,Yes,12904000
+PROP-0472,Coimbatore,Gandhipuram,753,1,1,Independent House,Unfurnished,25,20,Yes,3377000
+PROP-0473,Hyderabad,Miyapur,1400,2,3,Independent House,Fully-furnished,2,4,No,7734000
+PROP-0474,Hyderabad,Kondapur,974,3,2,Independent House,Unfurnished,14,0,Yes,5951000
+PROP-0475,Pune,Hadapsar,764,1,1,Apartment,Unfurnished,20,15,No,3463000
+PROP-0476,Pune,Wakad,1417,4,5,Apartment,Semi-furnished,1,8,Yes,7895000
+PROP-0477,Coimbatore,Saravanampatti,1619,3,3,Apartment,Semi-furnished,12,6,No,6973000
+PROP-0478,Bengaluru,Sarjapur,911,1,2,Apartment,Fully-furnished,8,15,Yes,7059000
+PROP-0479,Pune,Wakad,709,1,1,Independent House,Fully-furnished,1,6,Yes,4923000
+PROP-0480,Bengaluru,Electronic City,826,1,1,Apartment,Unfurnished,24,15,No,3491000
+PROP-0481,Chennai,Anna Nagar,1886,3,3,Apartment,Unfurnished,13,4,Yes,12375000
+PROP-0482,Coimbatore,RS Puram,2314,4,5,Independent House,Semi-furnished,23,1,No,12595000
+PROP-0483,Chennai,Velachery,919,1,1,Independent House,Semi-furnished,18,6,Yes,6384000
+PROP-0484,Pune,Hinjewadi,1207,1,2,Independent House,Semi-furnished,27,12,Yes,7272000
+PROP-0485,Hyderabad,Miyapur,1255,2,3,Apartment,Fully-furnished,30,4,Yes,6900000
+PROP-0486,Chennai,OMR,1289,1,2,Independent House,Fully-furnished,18,3,Yes,8971000
+PROP-0487,Chennai,Anna Nagar,1051,1,1,Apartment,Unfurnished,10,15,Yes,7120000
+PROP-0488,Hyderabad,Gachibowli,663,1,2,Apartment,Semi-furnished,13,10,Yes,4187000
+PROP-0489,Pune,Hinjewadi,1627,2,2,Apartment,Semi-furnished,25,9,Yes,9037000
+PROP-0490,Pune,Kharadi,1282,4,5,Independent House,Semi-furnished,13,5,Yes,8353000
+PROP-0491,Coimbatore,Peelamedu,1251,2,2,Independent House,Unfurnished,16,0,Yes,7013000
+PROP-0492,Coimbatore,Saravanampatti,1093,2,2,Apartment,Semi-furnished,6,1,No,4687000
+PROP-0493,Pune,Hinjewadi,2456,3,3,Apartment,Semi-furnished,30,14,Yes,13675000
+PROP-0494,Pune,Wakad,1802,3,3,Independent House,Unfurnished,20,1,No,10048000
+PROP-0495,Chennai,Tambaram,1408,3,4,Independent House,Fully-furnished,10,5,Yes,8559000
+PROP-0496,Hyderabad,Miyapur,971,1,2,Apartment,Unfurnished,18,19,Yes,5510000
+PROP-0497,Bengaluru,Electronic City,2193,5,5,Villa,Semi-furnished,12,7,Yes,13831000
+PROP-0498,Chennai,Porur,2372,4,3,Independent House,Semi-furnished,4,15,No,13424000
+PROP-0499,Coimbatore,Saravanampatti,616,1,1,Villa,Fully-furnished,27,7,No,3161000
+PROP-0500,Hyderabad,Madhapur,2456,4,3,Villa,Unfurnished,27,19,Yes,16790000
+PROP-0501,Bengaluru,Electronic City,1984,4,3,Villa,Unfurnished,25,17,No,12768000
+PROP-0502,Pune,Wakad,754,1,1,Independent House,Unfurnished,11,9,Yes,4559000
+PROP-0503,Coimbatore,Peelamedu,2094,4,4,Apartment,Semi-furnished,7,14,Yes,9908000
+PROP-0504,Coimbatore,Peelamedu,770,1,2,Apartment,Unfurnished,1,8,Yes,3961000
+PROP-0505,Chennai,Tambaram,654,1,1,Apartment,Fully-furnished,22,19,No,2720000
+PROP-0506,Hyderabad,Kondapur,786,2,2,Independent House,Unfurnished,10,7,Yes,5746000
+PROP-0507,Hyderabad,Madhapur,1493,3,2,Apartment,Unfurnished,27,17,Yes,9768000
+PROP-0508,Chennai,Tambaram,1820,3,4,Independent House,Semi-furnished,26,12,Yes,9789000
+PROP-0509,Chennai,OMR,1385,2,1,Apartment,Fully-furnished,3,13,No,9368000
+PROP-0510,Chennai,Porur,800,2,3,Apartment,Fully-furnished,28,7,No,5053000
+PROP-0511,Coimbatore,Peelamedu,958,2,3,Apartment,Semi-furnished,4,17,Yes,4789000
+PROP-0512,Pune,Wakad,2298,4,5,Apartment,Semi-furnished,15,15,Yes,12245000
+PROP-0513,Coimbatore,Gandhipuram,2524,5,4,Apartment,Semi-furnished,14,17,Yes,10776000
+PROP-0514,Coimbatore,Peelamedu,2097,5,4,Apartment,Semi-furnished,29,16,No,9430000
+PROP-0515,Coimbatore,Peelamedu,762,1,1,Independent House,Unfurnished,20,3,Yes,3172000
+PROP-0516,Bengaluru,Yelahanka,2231,5,5,Apartment,Semi-furnished,27,18,No,13769000
+PROP-0517,Coimbatore,Saravanampatti,1969,2,1,Apartment,Fully-furnished,18,17,No,8633000
+PROP-0518,Bengaluru,Whitefield,1628,3,4,Apartment,Unfurnished,25,5,Yes,10811000
+PROP-0519,Hyderabad,Miyapur,843,2,1,Apartment,Semi-furnished,26,20,Yes,4541000
+PROP-0520,Hyderabad,Miyapur,2594,5,4,Apartment,Semi-furnished,26,11,No,12234000
+PROP-0521,Chennai,OMR,1457,3,2,Independent House,Semi-furnished,12,6,Yes,9404000
+PROP-0522,Bengaluru,HSR Layout,640,1,2,Independent House,Unfurnished,11,4,No,5055000
+PROP-0523,Bengaluru,Whitefield,980,2,2,Apartment,Semi-furnished,30,7,No,7336000
+PROP-0524,Coimbatore,RS Puram,1372,2,2,Apartment,Fully-furnished,23,0,Yes,7209000
+PROP-0525,Chennai,Porur,677,1,1,Apartment,Unfurnished,28,14,Yes,3542000
+PROP-0526,Chennai,Anna Nagar,1214,2,2,Apartment,Semi-furnished,17,14,Yes,8355000
+PROP-0527,Coimbatore,Peelamedu,1510,3,3,Independent House,Unfurnished,28,14,Yes,7178000
+PROP-0528,Bengaluru,Whitefield,2495,4,4,Apartment,Unfurnished,22,11,No,18149000
+PROP-0529,Coimbatore,RS Puram,727,1,1,Independent House,Fully-furnished,23,7,Yes,4659000
+PROP-0530,Coimbatore,Vadavalli,1733,2,1,Apartment,Semi-furnished,5,15,Yes,7640000
+PROP-0531,Hyderabad,Gachibowli,2428,5,5,Apartment,Semi-furnished,17,18,No,16374000
+PROP-0532,Bengaluru,Whitefield,2203,4,3,Apartment,Unfurnished,22,1,Yes,14923000
+PROP-0533,Bengaluru,Yelahanka,2447,5,5,Apartment,Fully-furnished,23,8,No,14874000
+PROP-0534,Chennai,Anna Nagar,899,2,1,Villa,Unfurnished,29,20,Yes,6795000
+PROP-0535,Hyderabad,Madhapur,2193,4,5,Apartment,Semi-furnished,10,18,Yes,14888000
+PROP-0536,Bengaluru,Whitefield,2557,5,4,Independent House,Unfurnished,9,20,No,18172000
+PROP-0537,Hyderabad,Gachibowli,1218,2,1,Independent House,Unfurnished,30,3,Yes,7199000
+PROP-0538,Bengaluru,Whitefield,1572,3,3,Apartment,Semi-furnished,30,9,No,10425000
+PROP-0539,Hyderabad,Kukatpally,1638,3,2,Apartment,Unfurnished,5,2,Yes,8661000
+PROP-0540,Bengaluru,HSR Layout,1562,4,4,Apartment,Semi-furnished,11,18,No,12569000
+PROP-0541,Pune,Kharadi,1144,2,1,Apartment,Unfurnished,29,10,No,6112000
+PROP-0542,Bengaluru,Sarjapur,2541,4,3,Independent House,Semi-furnished,6,5,Yes,19746000
+PROP-0543,Bengaluru,Whitefield,2511,5,5,Apartment,Fully-furnished,24,1,Yes,18015000
+PROP-0544,Bengaluru,Electronic City,1330,3,4,Villa,Semi-furnished,3,15,No,9675000
+PROP-0545,Coimbatore,Peelamedu,2201,3,2,Independent House,Unfurnished,5,17,Yes,10458000
+PROP-0546,Bengaluru,Electronic City,1365,3,4,Apartment,Semi-furnished,24,18,No,8456000
+PROP-0547,Hyderabad,Kukatpally,2180,4,5,Independent House,Fully-furnished,18,20,Yes,12514000
+PROP-0548,Hyderabad,Madhapur,1749,3,3,Apartment,Unfurnished,17,17,Yes,11202000
+PROP-0549,Hyderabad,Miyapur,1514,3,3,Villa,Unfurnished,26,16,No,7893000
+PROP-0550,Pune,Hinjewadi,812,2,3,Apartment,Fully-furnished,9,17,Yes,4337000
+PROP-0551,Coimbatore,Peelamedu,1892,3,3,Villa,Unfurnished,15,20,Yes,9484000
+PROP-0552,Chennai,OMR,1208,3,3,Independent House,Semi-furnished,18,9,Yes,7638000
+PROP-0553,Coimbatore,Saravanampatti,994,2,2,Independent House,Fully-furnished,22,15,Yes,5215000
+PROP-0554,Chennai,Porur,946,2,3,Apartment,Unfurnished,10,17,Yes,4725000
+PROP-0555,Coimbatore,Saravanampatti,2563,5,5,Independent House,Semi-furnished,19,2,Yes,11484000
+PROP-0556,Hyderabad,Gachibowli,761,1,1,Apartment,Semi-furnished,13,14,Yes,5593000
+PROP-0557,Pune,Hadapsar,2187,4,4,Independent House,Unfurnished,16,7,Yes,11290000
+PROP-0558,Coimbatore,Gandhipuram,2326,4,5,Apartment,Fully-furnished,26,2,Yes,9488000
+PROP-0559,Pune,Hadapsar,613,1,1,Apartment,Unfurnished,12,3,Yes,2963000
+PROP-0560,Coimbatore,Vadavalli,1758,3,4,Apartment,Semi-furnished,20,2,Yes,7126000
+PROP-0561,Hyderabad,Kondapur,1734,3,4,Apartment,Fully-furnished,29,18,Yes,11503000
+PROP-0562,Bengaluru,Sarjapur,1285,2,3,Apartment,Unfurnished,23,16,Yes,8849000
+PROP-0563,Hyderabad,Kondapur,1917,4,3,Independent House,Fully-furnished,30,2,Yes,11692000
+PROP-0564,Bengaluru,Yelahanka,1388,2,2,Apartment,Unfurnished,18,13,Yes,9806000
+PROP-0565,Coimbatore,Saravanampatti,1451,2,2,Independent House,Semi-furnished,8,13,Yes,6869000
+PROP-0566,Chennai,Tambaram,1435,2,2,Apartment,Unfurnished,30,10,Yes,6077000
+PROP-0567,Chennai,OMR,2192,4,5,Independent House,Semi-furnished,19,12,Yes,13778000
+PROP-0568,Chennai,Porur,1848,2,2,Independent House,Fully-furnished,7,19,Yes,9941000
+PROP-0569,Pune,Hadapsar,1327,3,3,Apartment,Fully-furnished,9,10,Yes,7134000
+PROP-0570,Hyderabad,Madhapur,2450,4,5,Independent House,Fully-furnished,8,13,No,17725000
+PROP-0571,Coimbatore,RS Puram,2195,5,5,Villa,Semi-furnished,25,11,Yes,11706000
+PROP-0572,Hyderabad,Kondapur,2463,4,5,Independent House,Fully-furnished,2,8,No,15570000
+PROP-0573,Chennai,Porur,2048,4,4,Apartment,Semi-furnished,22,18,No,11638000
+PROP-0574,Bengaluru,Yelahanka,1352,2,3,Apartment,Fully-furnished,17,8,Yes,8007000
+PROP-0575,Bengaluru,Whitefield,2135,4,3,Independent House,Semi-furnished,2,16,Yes,15559000
+PROP-0576,Chennai,Velachery,1225,3,3,Apartment,Fully-furnished,19,12,Yes,7675000
+PROP-0577,Coimbatore,Saravanampatti,1105,2,2,Independent House,Unfurnished,23,14,No,4475000
+PROP-0578,Hyderabad,Kukatpally,1475,3,2,Apartment,Semi-furnished,22,15,Yes,7842000
+PROP-0579,Coimbatore,RS Puram,2538,4,4,Independent House,Semi-furnished,16,15,Yes,12936000
+PROP-0580,Bengaluru,HSR Layout,1714,3,3,Apartment,Unfurnished,10,11,Yes,13787000
+PROP-0581,Bengaluru,Sarjapur,1336,3,3,Apartment,Unfurnished,5,12,Yes,10117000
+PROP-0582,Coimbatore,Peelamedu,1497,3,2,Villa,Fully-furnished,0,10,Yes,8676000
+PROP-0583,Bengaluru,Electronic City,1147,3,2,Independent House,Semi-furnished,11,7,No,7414000
+PROP-0584,Bengaluru,Electronic City,1901,3,2,Independent House,Unfurnished,19,15,No,11604000
+PROP-0585,Hyderabad,Kukatpally,1268,1,1,Villa,Unfurnished,1,18,No,7103000
+PROP-0586,Coimbatore,Peelamedu,1687,2,1,Apartment,Semi-furnished,30,14,Yes,7854000
+PROP-0587,Pune,Hadapsar,1308,3,3,Apartment,Semi-furnished,18,16,No,6247000
+PROP-0588,Bengaluru,Whitefield,1207,2,3,Apartment,Fully-furnished,9,17,No,9046000
+PROP-0589,Coimbatore,Vadavalli,2539,5,5,Apartment,Fully-furnished,29,7,No,10557000
+PROP-0590,Coimbatore,RS Puram,1259,2,1,Apartment,Semi-furnished,5,1,No,6233000
+PROP-0591,Coimbatore,Gandhipuram,694,2,3,Villa,Semi-furnished,29,7,Yes,4344000
+PROP-0592,Coimbatore,Peelamedu,1326,2,1,Apartment,Unfurnished,8,15,No,6628000
+PROP-0593,Chennai,Velachery,1641,4,3,Apartment,Fully-furnished,11,17,Yes,10795000
+PROP-0594,Coimbatore,RS Puram,744,3,2,Apartment,Unfurnished,13,10,No,3190000
+PROP-0595,Chennai,Porur,1176,2,1,Apartment,Unfurnished,30,16,No,5055000
+PROP-0596,Coimbatore,RS Puram,890,2,3,Apartment,Fully-furnished,7,1,No,5384000
+PROP-0597,Hyderabad,Kukatpally,1576,3,2,Independent House,Fully-furnished,30,13,Yes,8997000
+PROP-0598,Pune,Baner,2033,3,4,Apartment,Unfurnished,10,14,No,12297000
+PROP-0599,Pune,Hadapsar,2536,4,4,Apartment,Semi-furnished,8,10,Yes,13168000
+PROP-0600,Pune,Baner,1348,2,1,Independent House,Semi-furnished,19,15,No,8417000
+PROP-0601,Pune,Wakad,2320,3,3,Apartment,Unfurnished,21,10,Yes,12730000
+PROP-0602,Pune,Baner,990,3,2,Independent House,Unfurnished,10,10,No,6674000
+PROP-0603,Pune,Hadapsar,2150,4,4,Apartment,Unfurnished,4,12,Yes,10112000
+PROP-0604,Bengaluru,Sarjapur,1704,3,3,Apartment,Semi-furnished,12,16,Yes,13046000
+PROP-0605,Coimbatore,RS Puram,2105,4,4,Apartment,Semi-furnished,16,5,No,11178000
+PROP-0606,Hyderabad,Madhapur,2099,4,3,Villa,Semi-furnished,1,6,No,15449000
+PROP-0607,Chennai,Anna Nagar,1642,4,5,Independent House,Unfurnished,2,8,Yes,12359000
+PROP-0608,Hyderabad,Miyapur,1077,2,2,Apartment,Fully-furnished,28,4,No,5776000
+PROP-0609,Coimbatore,Peelamedu,1629,3,2,Apartment,Semi-furnished,1,7,No,7653000
+PROP-0610,Coimbatore,RS Puram,2245,4,4,Independent House,Fully-furnished,12,7,Yes,11217000
+PROP-0611,Coimbatore,Gandhipuram,2540,4,3,Independent House,Unfurnished,23,6,No,9978000
+PROP-0612,Hyderabad,Gachibowli,2452,4,5,Apartment,Semi-furnished,10,8,Yes,16819000
+PROP-0613,Pune,Baner,922,1,2,Independent House,Fully-furnished,15,10,Yes,5906000
+PROP-0614,Chennai,Porur,1775,3,2,Independent House,Unfurnished,2,14,Yes,10186000
+PROP-0615,Pune,Hinjewadi,764,1,2,Independent House,Unfurnished,24,6,No,4097000
+PROP-0616,Pune,Hinjewadi,1922,3,4,Apartment,Unfurnished,19,17,Yes,10647000
+PROP-0617,Chennai,Porur,2585,5,5,Apartment,Unfurnished,26,10,Yes,13688000
+PROP-0618,Chennai,Tambaram,657,1,1,Villa,Semi-furnished,26,15,No,3823000
+PROP-0619,Bengaluru,Whitefield,1896,2,3,Apartment,Unfurnished,10,2,Yes,13551000
+PROP-0620,Bengaluru,Yelahanka,2489,4,5,Apartment,Unfurnished,1,3,Yes,15716000
+PROP-0621,Hyderabad,Kondapur,2287,4,5,Apartment,Semi-furnished,10,9,Yes,14093000
+PROP-0622,Hyderabad,Gachibowli,1354,3,4,Apartment,Unfurnished,4,7,No,9383000
+PROP-0623,Bengaluru,Yelahanka,763,1,2,Independent House,Unfurnished,16,10,No,4504000
+PROP-0624,Hyderabad,Gachibowli,2444,5,5,Apartment,Semi-furnished,4,3,Yes,16540000
+PROP-0625,Pune,Kharadi,2439,5,4,Independent House,Unfurnished,28,9,Yes,15019000
+PROP-0626,Chennai,OMR,1737,4,4,Apartment,Unfurnished,18,14,Yes,10495000
+PROP-0627,Chennai,Tambaram,2557,5,4,Apartment,Unfurnished,7,15,No,13213000
+PROP-0628,Chennai,Tambaram,559,1,1,Apartment,Unfurnished,28,5,Yes,2592000
+PROP-0629,Hyderabad,Kondapur,1814,3,4,Independent House,Semi-furnished,23,7,No,11575000
+PROP-0630,Chennai,Anna Nagar,629,1,2,Apartment,Unfurnished,13,11,Yes,4435000
+PROP-0631,Pune,Kharadi,2469,5,5,Apartment,Unfurnished,4,10,Yes,15260000
+PROP-0632,Chennai,OMR,1945,4,5,Independent House,Fully-furnished,10,16,No,12503000
+PROP-0633,Hyderabad,Gachibowli,2423,4,3,Apartment,Fully-furnished,18,8,No,15927000
+PROP-0634,Chennai,OMR,1704,4,3,Apartment,Unfurnished,23,14,No,10753000
+PROP-0635,Bengaluru,Electronic City,720,1,2,Apartment,Unfurnished,8,18,Yes,4790000
+PROP-0636,Pune,Kharadi,604,2,2,Independent House,Semi-furnished,23,6,Yes,3603000
+PROP-0637,Chennai,Anna Nagar,1238,3,3,Apartment,Fully-furnished,8,17,Yes,9238000
+PROP-0638,Chennai,Porur,2074,3,3,Apartment,Fully-furnished,7,6,Yes,10889000
+PROP-0639,Pune,Hinjewadi,859,1,1,Apartment,Unfurnished,13,7,Yes,4218000
+PROP-0640,Coimbatore,Peelamedu,2297,5,5,Apartment,Unfurnished,4,13,Yes,11028000
+PROP-0641,Pune,Baner,1041,2,3,Apartment,Semi-furnished,12,13,Yes,6771000
+PROP-0642,Coimbatore,RS Puram,1568,2,3,Apartment,Fully-furnished,11,11,Yes,8590000
+PROP-0643,Coimbatore,Saravanampatti,966,1,1,Apartment,Fully-furnished,8,4,Yes,3368000
+PROP-0644,Hyderabad,Miyapur,1505,3,3,Apartment,Unfurnished,24,2,Yes,6904000
+PROP-0645,Pune,Hinjewadi,1477,3,4,Independent House,Semi-furnished,10,19,Yes,8604000
+PROP-0646,Chennai,Velachery,561,1,1,Apartment,Unfurnished,21,18,Yes,3531000
+PROP-0647,Hyderabad,Kondapur,1714,4,4,Apartment,Semi-furnished,22,18,Yes,10995000
+PROP-0648,Hyderabad,Kukatpally,2163,3,2,Villa,Fully-furnished,20,10,Yes,12662000
+PROP-0649,Coimbatore,Vadavalli,2470,4,4,Independent House,Semi-furnished,8,18,No,10315000
+PROP-0650,Coimbatore,Vadavalli,1228,2,2,Independent House,Unfurnished,25,9,Yes,4420000
+PROP-0651,Hyderabad,Gachibowli,2356,5,5,Apartment,Semi-furnished,7,1,No,15562000
+PROP-0652,Pune,Hinjewadi,2352,5,4,Apartment,Semi-furnished,8,4,Yes,11985000
+PROP-0653,Chennai,Anna Nagar,2577,5,4,Apartment,Fully-furnished,27,5,Yes,17034000
+PROP-0654,Coimbatore,Saravanampatti,1315,3,4,Apartment,Unfurnished,10,7,Yes,5229000
+PROP-0655,Hyderabad,Gachibowli,2295,4,4,Apartment,Fully-furnished,21,19,No,16091000
+PROP-0656,Hyderabad,Kondapur,1708,3,3,Apartment,Unfurnished,1,6,Yes,10424000
+PROP-0657,Pune,Hadapsar,669,1,1,Apartment,Unfurnished,19,12,Yes,3280000
+PROP-0658,Pune,Hadapsar,1104,2,2,Apartment,Unfurnished,26,5,Yes,4865000
+PROP-0659,Bengaluru,Yelahanka,1928,4,5,Apartment,Unfurnished,21,13,Yes,11019000
+PROP-0660,Chennai,Velachery,879,2,1,Apartment,Unfurnished,18,11,Yes,5637000
+PROP-0661,Bengaluru,HSR Layout,1441,3,4,Independent House,Semi-furnished,26,3,Yes,10789000
+PROP-0662,Pune,Baner,2139,4,3,Independent House,Unfurnished,9,9,No,13367000
+PROP-0663,Bengaluru,Whitefield,857,1,1,Apartment,Unfurnished,11,2,Yes,6103000
+PROP-0664,Chennai,Tambaram,1568,3,3,Apartment,Unfurnished,2,18,Yes,8275000
+PROP-0665,Hyderabad,Miyapur,990,2,3,Apartment,Unfurnished,21,14,No,4232000
+PROP-0666,Pune,Wakad,1650,3,2,Apartment,Fully-furnished,22,19,Yes,8894000
+PROP-0667,Hyderabad,Kukatpally,1043,3,3,Independent House,Fully-furnished,23,18,Yes,5937000
+PROP-0668,Coimbatore,Gandhipuram,2530,4,3,Apartment,Unfurnished,23,4,Yes,9909000
+PROP-0669,Coimbatore,Saravanampatti,707,2,1,Apartment,Fully-furnished,3,14,Yes,3444000
+PROP-0670,Bengaluru,HSR Layout,2526,5,5,Apartment,Semi-furnished,20,2,Yes,20556000
+PROP-0671,Coimbatore,Gandhipuram,2174,4,5,Apartment,Fully-furnished,23,20,No,8694000
+PROP-0672,Pune,Kharadi,2304,5,5,Apartment,Unfurnished,6,16,Yes,14249000
+PROP-0673,Pune,Wakad,2296,4,4,Apartment,Unfurnished,14,14,Yes,13020000
+PROP-0674,Bengaluru,HSR Layout,934,2,2,Villa,Semi-furnished,28,20,Yes,8845000
+PROP-0675,Pune,Baner,2459,4,3,Apartment,Fully-furnished,12,17,Yes,15901000
+PROP-0676,Pune,Hadapsar,1768,3,3,Apartment,Semi-furnished,23,18,Yes,9084000
+PROP-0677,Hyderabad,Gachibowli,2523,5,4,Apartment,Semi-furnished,16,2,Yes,16704000
+PROP-0678,Bengaluru,Electronic City,2351,5,5,Apartment,Unfurnished,20,0,No,13894000
+PROP-0679,Hyderabad,Madhapur,1738,3,3,Apartment,Semi-furnished,19,20,Yes,11323000
+PROP-0680,Coimbatore,Saravanampatti,1318,3,2,Apartment,Fully-furnished,20,5,Yes,4845000
+PROP-0681,Pune,Hadapsar,790,1,1,Independent House,Semi-furnished,24,8,Yes,4410000
+PROP-0682,Bengaluru,Whitefield,757,1,2,Apartment,Semi-furnished,28,0,No,5353000
+PROP-0683,Coimbatore,RS Puram,1349,4,3,Apartment,Semi-furnished,9,13,Yes,7444000
+PROP-0684,Coimbatore,Gandhipuram,2213,4,5,Apartment,Semi-furnished,28,17,No,8798000
+PROP-0685,Bengaluru,Sarjapur,1586,2,2,Apartment,Semi-furnished,19,17,Yes,12767000
+PROP-0686,Coimbatore,Saravanampatti,1538,2,2,Apartment,Fully-furnished,18,12,Yes,6870000
+PROP-0687,Hyderabad,Miyapur,1051,1,2,Independent House,Fully-furnished,10,13,No,6084000
+PROP-0688,Hyderabad,Miyapur,1707,4,4,Apartment,Semi-furnished,12,10,Yes,8868000
+PROP-0689,Hyderabad,Madhapur,1858,3,2,Apartment,Unfurnished,20,9,Yes,13216000
+PROP-0690,Pune,Hinjewadi,2564,5,5,Independent House,Semi-furnished,11,11,No,13691000
+PROP-0691,Coimbatore,Gandhipuram,2046,4,3,Apartment,Unfurnished,8,19,Yes,8359000
+PROP-0692,Pune,Hadapsar,1795,4,4,Apartment,Unfurnished,25,5,Yes,7781000
+PROP-0693,Coimbatore,Gandhipuram,2416,4,5,Apartment,Unfurnished,12,9,No,10537000
+PROP-0694,Coimbatore,Peelamedu,1421,2,2,Independent House,Semi-furnished,19,12,Yes,7151000
+PROP-0695,Bengaluru,Whitefield,2467,5,5,Apartment,Unfurnished,0,11,Yes,18122000
+PROP-0696,Chennai,Porur,1308,3,3,Independent House,Unfurnished,2,0,No,8874000
+PROP-0697,Pune,Kharadi,812,2,1,Independent House,Fully-furnished,26,6,No,5480000
+PROP-0698,Hyderabad,Gachibowli,1406,2,1,Independent House,Unfurnished,4,13,Yes,9252000
+PROP-0699,Bengaluru,Sarjapur,814,2,2,Villa,Semi-furnished,24,14,Yes,7020000
+PROP-0700,Bengaluru,Yelahanka,792,1,1,Independent House,Fully-furnished,27,15,Yes,5131000
+PROP-0701,Hyderabad,Kondapur,2357,4,4,Independent House,Semi-furnished,14,20,Yes,14785000
+PROP-0702,Pune,Hinjewadi,2180,3,3,Independent House,Unfurnished,27,14,Yes,11325000
+PROP-0703,Bengaluru,HSR Layout,1003,3,4,Independent House,Unfurnished,13,12,Yes,8094000
+PROP-0704,Bengaluru,Whitefield,2268,5,4,Independent House,Semi-furnished,29,6,Yes,15901000
+PROP-0705,Bengaluru,Yelahanka,691,2,3,Villa,Semi-furnished,7,7,Yes,6251000
+PROP-0706,Hyderabad,Madhapur,1133,3,3,Apartment,Unfurnished,13,17,Yes,7881000
+PROP-0707,Bengaluru,Yelahanka,1998,5,5,Independent House,Semi-furnished,12,9,Yes,12881000
+PROP-0708,Hyderabad,Madhapur,1173,1,1,Apartment,Semi-furnished,24,15,Yes,8392000
+PROP-0709,Hyderabad,Kondapur,2048,3,2,Independent House,Unfurnished,1,2,Yes,13128000
+PROP-0710,Hyderabad,Kondapur,2343,4,5,Apartment,Semi-furnished,25,2,No,14113000
+PROP-0711,Pune,Wakad,685,1,1,Independent House,Unfurnished,0,4,Yes,4721000
+PROP-0712,Hyderabad,Miyapur,599,1,1,Independent House,Unfurnished,9,4,Yes,3375000
+PROP-0713,Pune,Hadapsar,2477,4,5,Villa,Fully-furnished,18,12,No,13464000
+PROP-0714,Pune,Baner,1617,2,2,Apartment,Unfurnished,4,13,No,10474000
+PROP-0715,Coimbatore,Gandhipuram,1588,3,4,Independent House,Semi-furnished,15,11,Yes,7237000
+PROP-0716,Pune,Hadapsar,1500,3,3,Independent House,Semi-furnished,30,6,Yes,7449000
+PROP-0717,Hyderabad,Kukatpally,1439,3,2,Villa,Unfurnished,25,12,Yes,9042000
+PROP-0718,Hyderabad,Kondapur,1965,4,3,Villa,Fully-furnished,0,2,Yes,13267000
+PROP-0719,Chennai,Tambaram,1739,4,4,Apartment,Unfurnished,18,9,Yes,8836000
+PROP-0720,Hyderabad,Miyapur,885,1,1,Apartment,Unfurnished,18,3,Yes,4370000
+PROP-0721,Bengaluru,Whitefield,1835,5,5,Apartment,Fully-furnished,2,1,No,13319000
+PROP-0722,Coimbatore,Gandhipuram,1920,4,3,Villa,Semi-furnished,20,3,Yes,8559000
+PROP-0723,Coimbatore,Gandhipuram,782,1,2,Apartment,Semi-furnished,16,2,No,3049000
+PROP-0724,Bengaluru,HSR Layout,1322,2,1,Independent House,Unfurnished,21,10,Yes,10504000
+PROP-0725,Pune,Kharadi,2171,3,2,Independent House,Unfurnished,9,11,Yes,12906000
+PROP-0726,Bengaluru,HSR Layout,1818,3,2,Apartment,Semi-furnished,7,12,Yes,14536000
+PROP-0727,Pune,Hadapsar,829,1,1,Apartment,Unfurnished,22,9,Yes,3994000
+PROP-0728,Bengaluru,Electronic City,632,1,1,Apartment,Unfurnished,22,3,Yes,4160000
+PROP-0729,Hyderabad,Miyapur,1742,4,3,Independent House,Fully-furnished,5,0,No,9476000
+PROP-0730,Pune,Hinjewadi,1497,3,3,Apartment,Unfurnished,6,14,No,6633000
+PROP-0731,Pune,Baner,2521,5,5,Apartment,Unfurnished,18,20,No,15876000
+PROP-0732,Hyderabad,Madhapur,1621,2,1,Independent House,Unfurnished,25,5,No,10636000
+PROP-0733,Coimbatore,Gandhipuram,2460,4,3,Apartment,Semi-furnished,6,4,Yes,10717000
+PROP-0734,Pune,Hadapsar,989,2,1,Independent House,Semi-furnished,6,6,Yes,5502000
+PROP-0735,Chennai,OMR,1467,3,2,Apartment,Fully-furnished,25,4,Yes,9210000
+PROP-0736,Pune,Baner,836,1,1,Apartment,Unfurnished,21,4,Yes,5009000
+PROP-0737,Pune,Kharadi,1727,3,2,Apartment,Unfurnished,27,10,No,10011000
+PROP-0738,Chennai,Anna Nagar,936,2,2,Apartment,Semi-furnished,24,16,No,6969000
+PROP-0739,Pune,Hinjewadi,1559,3,2,Apartment,Semi-furnished,29,14,Yes,8132000
+PROP-0740,Coimbatore,Peelamedu,1255,2,1,Independent House,Semi-furnished,5,20,Yes,7025000
+PROP-0741,Coimbatore,Saravanampatti,930,1,1,Apartment,Fully-furnished,8,7,Yes,5021000
+PROP-0742,Pune,Baner,748,1,1,Apartment,Semi-furnished,7,10,No,5182000
+PROP-0743,Pune,Kharadi,1600,3,2,Apartment,Semi-furnished,1,7,Yes,9322000
+PROP-0744,Chennai,Anna Nagar,2492,5,4,Apartment,Fully-furnished,24,0,Yes,17796000
+PROP-0745,Pune,Wakad,957,2,2,Villa,Unfurnished,20,8,Yes,5960000
+PROP-0746,Chennai,OMR,1380,2,1,Apartment,Fully-furnished,2,5,No,9326000
+PROP-0747,Hyderabad,Madhapur,1010,2,2,Villa,Semi-furnished,6,10,No,7512000
+PROP-0748,Chennai,Velachery,2209,4,5,Apartment,Semi-furnished,5,3,Yes,13055000
+PROP-0749,Chennai,OMR,1400,3,3,Apartment,Fully-furnished,12,15,Yes,10107000
+PROP-0750,Bengaluru,HSR Layout,2548,4,3,Apartment,Semi-furnished,14,17,Yes,20106000
+PROP-0751,Coimbatore,Vadavalli,1052,2,3,Apartment,Semi-furnished,8,20,Yes,5143000
+PROP-0752,Bengaluru,Yelahanka,715,2,1,Independent House,Unfurnished,28,1,Yes,4503000
+PROP-0753,Bengaluru,HSR Layout,1744,4,3,Apartment,Semi-furnished,6,2,Yes,13981000
+PROP-0754,Coimbatore,Peelamedu,1886,4,3,Apartment,Semi-furnished,17,20,Yes,8799000
+PROP-0755,Hyderabad,Kukatpally,2582,4,5,Independent House,Unfurnished,13,17,Yes,13527000
+PROP-0756,Hyderabad,Kondapur,2337,4,5,Independent House,Semi-furnished,12,12,Yes,14800000
+PROP-0757,Pune,Wakad,2363,4,4,Villa,Semi-furnished,25,6,Yes,13717000
+PROP-0758,Chennai,Porur,1850,3,3,Villa,Semi-furnished,30,10,Yes,10825000
+PROP-0759,Bengaluru,Electronic City,1287,2,2,Independent House,Unfurnished,0,11,Yes,8742000
+PROP-0760,Pune,Kharadi,1429,2,2,Independent House,Semi-furnished,14,17,Yes,9415000
+PROP-0761,Bengaluru,Sarjapur,824,2,2,Independent House,Unfurnished,3,11,Yes,6067000
+PROP-0762,Hyderabad,Miyapur,1434,2,3,Apartment,Unfurnished,13,0,Yes,7298000
+PROP-0763,Coimbatore,RS Puram,1297,2,3,Independent House,Semi-furnished,19,14,Yes,7142000
+PROP-0764,Coimbatore,Gandhipuram,623,1,1,Apartment,Unfurnished,12,16,Yes,2436000
+PROP-0765,Chennai,Tambaram,969,1,1,Independent House,Unfurnished,9,6,Yes,5619000
+PROP-0766,Pune,Hadapsar,1646,3,4,Villa,Semi-furnished,9,2,Yes,9071000
+PROP-0767,Pune,Kharadi,1307,2,2,Apartment,Unfurnished,9,2,Yes,7395000
+PROP-0768,Hyderabad,Miyapur,2587,5,4,Independent House,Fully-furnished,10,17,Yes,14407000
+PROP-0769,Bengaluru,Whitefield,1531,4,5,Villa,Fully-furnished,11,9,Yes,12402000
+PROP-0770,Chennai,Anna Nagar,2516,5,5,Apartment,Semi-furnished,21,11,No,17144000
+PROP-0771,Pune,Wakad,1905,4,4,Apartment,Fully-furnished,2,20,Yes,11340000
+PROP-0772,Coimbatore,Peelamedu,632,1,1,Villa,Fully-furnished,1,1,Yes,4955000
+PROP-0773,Bengaluru,Sarjapur,967,1,1,Villa,Unfurnished,16,4,Yes,7820000
+PROP-0774,Pune,Wakad,1997,5,5,Apartment,Semi-furnished,21,17,Yes,10725000
+PROP-0775,Coimbatore,Gandhipuram,1668,2,2,Apartment,Unfurnished,8,11,Yes,6715000
+PROP-0776,Coimbatore,RS Puram,1168,1,2,Independent House,Semi-furnished,6,0,Yes,7195000
+PROP-0777,Hyderabad,Kondapur,1620,3,2,Apartment,Semi-furnished,19,14,Yes,10386000
+PROP-0778,Bengaluru,Whitefield,2402,4,3,Apartment,Unfurnished,11,2,Yes,17060000
+PROP-0779,Chennai,Velachery,1347,2,2,Apartment,Unfurnished,22,16,Yes,8608000
+PROP-0780,Coimbatore,Gandhipuram,642,1,2,Apartment,Fully-furnished,4,16,Yes,3739000
+PROP-0781,Coimbatore,RS Puram,1187,3,3,Apartment,Unfurnished,3,17,Yes,6182000
+PROP-0782,Pune,Wakad,2469,4,4,Independent House,Unfurnished,17,9,Yes,14096000
+PROP-0783,Bengaluru,Whitefield,2112,3,4,Independent House,Unfurnished,12,5,Yes,15608000
+PROP-0784,Bengaluru,Yelahanka,2267,5,5,Independent House,Semi-furnished,22,18,No,13990000
+PROP-0785,Hyderabad,Kukatpally,2419,5,4,Apartment,Fully-furnished,15,11,Yes,13312000
+PROP-0786,Hyderabad,Kondapur,791,1,2,Apartment,Fully-furnished,10,13,No,5360000
+PROP-0787,Bengaluru,Whitefield,1129,1,1,Apartment,Semi-furnished,4,2,Yes,7689000
+PROP-0788,Pune,Hinjewadi,672,1,1,Apartment,Unfurnished,5,13,Yes,3616000
+PROP-0789,Hyderabad,Miyapur,559,1,1,Apartment,Unfurnished,23,12,Yes,2454000
+PROP-0790,Bengaluru,HSR Layout,2261,5,5,Apartment,Semi-furnished,7,6,Yes,18750000
+PROP-0791,Bengaluru,Electronic City,2471,4,4,Apartment,Fully-furnished,15,16,Yes,14501000
+PROP-0792,Hyderabad,Madhapur,869,2,2,Apartment,Semi-furnished,25,2,Yes,5692000
+PROP-0793,Pune,Wakad,2031,4,4,Independent House,Semi-furnished,27,15,Yes,11618000
+PROP-0794,Coimbatore,Peelamedu,1647,2,3,Independent House,Semi-furnished,8,20,Yes,8684000
+PROP-0795,Hyderabad,Miyapur,691,2,3,Villa,Semi-furnished,3,11,Yes,4714000
+PROP-0796,Chennai,Velachery,2428,4,3,Independent House,Semi-furnished,24,2,Yes,15706000
+PROP-0797,Coimbatore,Vadavalli,2336,4,4,Apartment,Semi-furnished,21,11,No,9510000
+PROP-0798,Hyderabad,Gachibowli,1713,3,3,Apartment,Semi-furnished,10,11,No,11270000
+PROP-0799,Chennai,Tambaram,2001,4,3,Apartment,Semi-furnished,18,11,Yes,10350000
+PROP-0800,Hyderabad,Miyapur,1364,3,4,Apartment,Fully-furnished,5,5,No,6925000
+PROP-0801,Bengaluru,Whitefield,2176,3,2,Apartment,Semi-furnished,21,13,Yes,16114000
+PROP-0802,Chennai,Tambaram,1462,2,2,Apartment,Unfurnished,22,5,No,6383000
+PROP-0803,Hyderabad,Miyapur,2578,5,4,Apartment,Unfurnished,9,11,Yes,12275000
+PROP-0804,Coimbatore,Peelamedu,679,1,1,Apartment,Semi-furnished,14,12,No,3377000
+PROP-0805,Pune,Hinjewadi,903,2,3,Independent House,Semi-furnished,10,13,No,5784000
+PROP-0806,Pune,Hinjewadi,2536,5,4,Independent House,Semi-furnished,0,16,Yes,13120000
+PROP-0807,Hyderabad,Gachibowli,1142,2,1,Independent House,Semi-furnished,3,18,Yes,9030000
+PROP-0808,Bengaluru,Electronic City,1187,2,3,Independent House,Unfurnished,29,16,Yes,7187000
+PROP-0809,Chennai,Anna Nagar,2172,3,4,Apartment,Semi-furnished,14,16,Yes,14331000
+PROP-0810,Coimbatore,Vadavalli,938,1,1,Apartment,Semi-furnished,4,18,No,2700000
+PROP-0811,Bengaluru,Sarjapur,1603,3,2,Independent House,Semi-furnished,1,5,Yes,12101000
+PROP-0812,Coimbatore,Gandhipuram,1136,1,2,Apartment,Semi-furnished,10,6,Yes,4985000
+PROP-0813,Pune,Baner,955,2,3,Apartment,Unfurnished,30,11,No,5489000
+PROP-0814,Chennai,Tambaram,2527,5,5,Apartment,Semi-furnished,11,9,Yes,13273000
+PROP-0815,Pune,Hadapsar,959,2,2,Villa,Fully-furnished,30,14,Yes,5556000
+PROP-0816,Coimbatore,RS Puram,743,1,1,Independent House,Fully-furnished,15,0,Yes,4031000
+PROP-0817,Bengaluru,Sarjapur,1932,3,4,Apartment,Semi-furnished,23,2,Yes,14290000
+PROP-0818,Bengaluru,Sarjapur,2328,5,4,Independent House,Unfurnished,24,15,Yes,17650000
+PROP-0819,Pune,Hinjewadi,811,1,1,Apartment,Semi-furnished,0,17,No,4724000
+PROP-0820,Coimbatore,Peelamedu,2001,2,3,Apartment,Semi-furnished,0,6,Yes,9163000
+PROP-0821,Bengaluru,Sarjapur,1659,4,4,Apartment,Unfurnished,28,6,Yes,12537000
+PROP-0822,Pune,Baner,2252,4,3,Apartment,Fully-furnished,28,11,No,13868000
+PROP-0823,Bengaluru,Sarjapur,810,2,1,Independent House,Unfurnished,4,10,No,6031000
+PROP-0824,Pune,Hadapsar,2551,5,5,Apartment,Unfurnished,20,3,Yes,11940000
+PROP-0825,Pune,Baner,1819,4,3,Independent House,Unfurnished,28,10,Yes,11950000
+PROP-0826,Bengaluru,Yelahanka,2277,4,5,Apartment,Unfurnished,29,17,Yes,13812000
+PROP-0827,Pune,Hinjewadi,1292,3,3,Independent House,Fully-furnished,9,15,Yes,7409000
+PROP-0828,Coimbatore,Vadavalli,2484,5,5,Independent House,Semi-furnished,25,17,Yes,10726000
+PROP-0829,Coimbatore,Gandhipuram,1834,4,4,Independent House,Unfurnished,20,13,Yes,8822000
+PROP-0830,Bengaluru,Yelahanka,810,1,1,Apartment,Semi-furnished,28,18,Yes,5184000
+PROP-0831,Chennai,Velachery,2442,5,5,Villa,Semi-furnished,4,5,Yes,16474000
+PROP-0832,Chennai,OMR,2182,5,5,Apartment,Unfurnished,18,0,No,13575000
+PROP-0833,Hyderabad,Miyapur,1165,3,3,Independent House,Unfurnished,0,2,No,5757000
+PROP-0834,Bengaluru,Whitefield,1669,3,3,Independent House,Semi-furnished,11,20,Yes,12707000
+PROP-0835,Coimbatore,Saravanampatti,1345,3,3,Apartment,Unfurnished,0,13,No,5323000
+PROP-0836,Pune,Hinjewadi,1664,4,3,Apartment,Fully-furnished,13,5,Yes,9052000
+PROP-0837,Coimbatore,Vadavalli,2529,5,5,Apartment,Unfurnished,25,17,Yes,9606000
+PROP-0838,Bengaluru,Sarjapur,2393,4,4,Apartment,Semi-furnished,20,6,Yes,17830000
+PROP-0839,Bengaluru,Sarjapur,992,1,2,Apartment,Fully-furnished,9,12,Yes,7704000
+PROP-0840,Coimbatore,Saravanampatti,2543,4,5,Apartment,Unfurnished,13,5,Yes,10797000
+PROP-0841,Chennai,Tambaram,1448,2,3,Apartment,Unfurnished,11,1,No,7314000
+PROP-0842,Pune,Hinjewadi,1995,3,4,Apartment,Fully-furnished,22,5,Yes,10649000
+PROP-0843,Coimbatore,Vadavalli,2117,2,3,Independent House,Semi-furnished,8,4,No,8028000
+PROP-0844,Bengaluru,Yelahanka,1540,3,3,Apartment,Semi-furnished,2,11,Yes,9667000
+PROP-0845,Bengaluru,HSR Layout,1486,3,4,Independent House,Unfurnished,15,0,No,11180000
+PROP-0846,Bengaluru,HSR Layout,1486,2,1,Apartment,Unfurnished,25,5,No,11489000
+PROP-0847,Bengaluru,Electronic City,2319,5,5,Apartment,Semi-furnished,14,11,No,14191000
+PROP-0848,Bengaluru,Electronic City,1342,2,1,Apartment,Fully-furnished,6,8,Yes,8785000
+PROP-0849,Coimbatore,Saravanampatti,1124,3,4,Independent House,Unfurnished,1,13,No,4928000
+PROP-0850,Pune,Hinjewadi,1291,3,2,Apartment,Fully-furnished,29,13,Yes,7099000
+PROP-0851,Coimbatore,RS Puram,949,2,2,Villa,Semi-furnished,23,20,Yes,5700000
+PROP-0852,Coimbatore,Peelamedu,1352,3,2,Apartment,Unfurnished,4,17,Yes,5853000
+PROP-0853,Coimbatore,Saravanampatti,783,2,1,Apartment,Unfurnished,2,4,Yes,3881000
+PROP-0854,Chennai,Anna Nagar,734,1,2,Apartment,Unfurnished,4,14,No,5443000
+PROP-0855,Chennai,Anna Nagar,2034,4,5,Independent House,Semi-furnished,11,13,Yes,15039000
+PROP-0856,Coimbatore,Vadavalli,708,2,1,Apartment,Semi-furnished,25,12,Yes,2615000
+PROP-0857,Chennai,Velachery,1715,3,2,Apartment,Semi-furnished,4,16,Yes,11297000
+PROP-0858,Bengaluru,Electronic City,2149,4,5,Apartment,Unfurnished,25,3,Yes,12386000
+PROP-0859,Pune,Kharadi,2035,5,5,Apartment,Semi-furnished,0,7,Yes,13062000
+PROP-0860,Coimbatore,Gandhipuram,1464,2,1,Apartment,Semi-furnished,22,17,Yes,6000000
+PROP-0861,Coimbatore,Gandhipuram,947,2,2,Villa,Semi-furnished,8,18,No,4976000
+PROP-0862,Coimbatore,Peelamedu,2458,5,4,Apartment,Semi-furnished,29,0,Yes,9916000
+PROP-0863,Bengaluru,Yelahanka,2262,5,5,Apartment,Unfurnished,14,9,No,13661000
+PROP-0864,Pune,Wakad,1805,3,3,Villa,Semi-furnished,8,5,Yes,11409000
+PROP-0865,Coimbatore,Vadavalli,727,1,1,Apartment,Semi-furnished,7,3,Yes,3022000
+PROP-0866,Pune,Kharadi,622,1,1,Apartment,Semi-furnished,25,1,No,4351000
+PROP-0867,Coimbatore,RS Puram,1196,1,1,Independent House,Unfurnished,12,11,No,5778000
+PROP-0868,Coimbatore,Gandhipuram,873,2,3,Villa,Semi-furnished,10,14,Yes,4626000
+PROP-0869,Hyderabad,Gachibowli,2314,4,3,Independent House,Semi-furnished,22,11,Yes,15320000
+PROP-0870,Bengaluru,HSR Layout,972,2,3,Apartment,Unfurnished,16,7,Yes,7409000
+PROP-0871,Hyderabad,Gachibowli,1129,2,2,Villa,Fully-furnished,20,16,Yes,9266000
+PROP-0872,Chennai,Velachery,2551,4,5,Apartment,Fully-furnished,13,13,Yes,16496000
+PROP-0873,Bengaluru,HSR Layout,2228,4,5,Villa,Unfurnished,1,19,Yes,18586000
+PROP-0874,Bengaluru,Yelahanka,998,2,1,Independent House,Semi-furnished,0,7,No,6500000
+PROP-0875,Pune,Kharadi,1336,2,1,Villa,Semi-furnished,1,5,Yes,8895000
+PROP-0876,Hyderabad,Gachibowli,1607,3,4,Apartment,Fully-furnished,17,9,Yes,11630000
+PROP-0877,Hyderabad,Kondapur,1912,5,4,Apartment,Unfurnished,15,10,Yes,12068000
+PROP-0878,Pune,Hadapsar,2470,5,4,Independent House,Unfurnished,23,9,Yes,12094000
+PROP-0879,Hyderabad,Kukatpally,2336,5,5,Apartment,Semi-furnished,27,17,No,11651000
+PROP-0880,Pune,Hinjewadi,2554,5,5,Apartment,Unfurnished,5,0,No,12603000
+PROP-0881,Bengaluru,Sarjapur,633,2,3,Villa,Semi-furnished,29,11,No,5535000
+PROP-0882,Coimbatore,Peelamedu,1034,2,2,Independent House,Semi-furnished,28,9,No,5093000
+PROP-0883,Hyderabad,Gachibowli,1704,2,1,Apartment,Unfurnished,19,4,Yes,10170000
+PROP-0884,Bengaluru,Yelahanka,650,1,1,Apartment,Semi-furnished,16,13,No,3948000
+PROP-0885,Coimbatore,Gandhipuram,1278,3,4,Apartment,Fully-furnished,5,16,Yes,6738000
+PROP-0886,Pune,Hinjewadi,865,1,1,Apartment,Fully-furnished,5,11,Yes,5089000
+PROP-0887,Bengaluru,HSR Layout,2463,4,4,Apartment,Semi-furnished,0,1,Yes,20641000
+PROP-0888,Bengaluru,Electronic City,679,1,1,Independent House,Unfurnished,20,1,Yes,4531000
+PROP-0889,Bengaluru,Whitefield,854,2,1,Independent House,Unfurnished,13,8,Yes,5986000
+PROP-0890,Chennai,Tambaram,950,2,1,Apartment,Fully-furnished,5,14,Yes,5349000
+PROP-0891,Bengaluru,Whitefield,854,2,3,Apartment,Semi-furnished,4,6,Yes,6460000
+PROP-0892,Pune,Wakad,1716,3,4,Independent House,Semi-furnished,1,6,Yes,10024000
+PROP-0893,Hyderabad,Madhapur,1297,2,1,Independent House,Fully-furnished,19,18,Yes,9168000
+PROP-0894,Coimbatore,Gandhipuram,2421,5,5,Independent House,Unfurnished,21,0,Yes,10824000
+PROP-0895,Pune,Hinjewadi,1084,1,1,Apartment,Semi-furnished,19,1,Yes,5294000
+PROP-0896,Pune,Hadapsar,1651,2,3,Independent House,Unfurnished,3,3,Yes,8973000
+PROP-0897,Hyderabad,Miyapur,1903,4,5,Apartment,Unfurnished,1,20,Yes,9394000
+PROP-0898,Bengaluru,Yelahanka,1833,4,3,Apartment,Semi-furnished,3,10,Yes,11773000
+PROP-0899,Bengaluru,HSR Layout,2183,5,5,Independent House,Semi-furnished,23,3,Yes,17957000
+PROP-0900,Pune,Wakad,964,3,3,Apartment,Fully-furnished,22,6,Yes,5482000
+PROP-0901,Bengaluru,Electronic City,1590,4,3,Apartment,Unfurnished,9,20,Yes,9962000
+PROP-0902,Bengaluru,Electronic City,2191,3,2,Apartment,Fully-furnished,1,14,Yes,12969000
+PROP-0903,Chennai,Porur,2320,4,5,Apartment,Semi-furnished,9,4,Yes,13197000
+PROP-0904,Coimbatore,Peelamedu,1817,4,4,Apartment,Semi-furnished,25,5,Yes,7118000
+PROP-0905,Hyderabad,Kondapur,1887,5,5,Independent House,Fully-furnished,4,1,No,12097000
+PROP-0906,Pune,Wakad,2322,5,4,Apartment,Semi-furnished,24,16,Yes,13567000
+PROP-0907,Hyderabad,Kondapur,1831,4,5,Apartment,Semi-furnished,14,2,Yes,11550000
+PROP-0908,Bengaluru,Whitefield,2496,4,3,Independent House,Unfurnished,4,6,Yes,17774000
+PROP-0909,Chennai,Anna Nagar,811,1,1,Apartment,Unfurnished,28,7,Yes,4760000
+PROP-0910,Bengaluru,Yelahanka,1263,3,3,Villa,Fully-furnished,16,13,Yes,8898000
+PROP-0911,Pune,Hinjewadi,780,1,2,Apartment,Semi-furnished,20,12,Yes,4318000
+PROP-0912,Bengaluru,Yelahanka,735,1,1,Apartment,Unfurnished,2,16,No,3732000
+PROP-0913,Chennai,Anna Nagar,1517,3,2,Apartment,Unfurnished,11,6,No,10226000
+PROP-0914,Coimbatore,Gandhipuram,1013,3,3,Independent House,Semi-furnished,19,8,Yes,4832000
+PROP-0915,Hyderabad,Kondapur,1385,2,1,Apartment,Semi-furnished,20,8,Yes,8391000
+PROP-0916,Hyderabad,Miyapur,1448,1,1,Villa,Unfurnished,1,0,Yes,8336000
+PROP-0917,Hyderabad,Kondapur,1823,4,3,Apartment,Fully-furnished,18,15,No,11437000
+PROP-0918,Pune,Kharadi,2489,4,3,Apartment,Semi-furnished,29,11,Yes,14777000
+PROP-0919,Chennai,Tambaram,2292,4,3,Apartment,Fully-furnished,24,9,Yes,10954000
+PROP-0920,Pune,Kharadi,1325,2,3,Apartment,Unfurnished,6,20,Yes,8304000
+PROP-0921,Coimbatore,Peelamedu,1217,2,3,Apartment,Semi-furnished,28,3,Yes,5019000
+PROP-0922,Hyderabad,Miyapur,2130,4,4,Apartment,Unfurnished,21,20,Yes,10074000
+PROP-0923,Hyderabad,Madhapur,803,1,1,Apartment,Semi-furnished,1,14,Yes,6174000
+PROP-0924,Bengaluru,Electronic City,1658,3,4,Independent House,Semi-furnished,3,4,Yes,11315000
+PROP-0925,Chennai,Velachery,1417,3,2,Apartment,Semi-furnished,28,14,No,8336000
+PROP-0926,Coimbatore,RS Puram,924,1,1,Apartment,Unfurnished,6,15,No,4965000
+PROP-0927,Hyderabad,Kondapur,1814,2,3,Apartment,Fully-furnished,2,7,Yes,11028000
+PROP-0928,Chennai,Anna Nagar,1207,3,4,Apartment,Unfurnished,13,7,Yes,8375000
+PROP-0929,Hyderabad,Gachibowli,930,2,1,Apartment,Semi-furnished,16,17,Yes,6395000
+PROP-0930,Hyderabad,Madhapur,1889,3,4,Apartment,Fully-furnished,17,3,Yes,13705000
+PROP-0931,Hyderabad,Gachibowli,907,1,1,Apartment,Semi-furnished,20,0,Yes,5802000
+PROP-0932,Pune,Kharadi,1930,4,5,Independent House,Fully-furnished,30,13,Yes,12140000
+PROP-0933,Chennai,OMR,882,1,1,Apartment,Semi-furnished,23,19,Yes,6093000
+PROP-0934,Pune,Hadapsar,1441,3,3,Apartment,Fully-furnished,0,10,Yes,7697000
+PROP-0935,Hyderabad,Gachibowli,2207,3,4,Independent House,Semi-furnished,2,2,Yes,14803000
+PROP-0936,Coimbatore,RS Puram,1018,1,1,Apartment,Semi-furnished,0,11,Yes,6843000
+PROP-0937,Bengaluru,Sarjapur,2124,4,5,Apartment,Unfurnished,12,5,Yes,15401000
+PROP-0938,Bengaluru,Electronic City,2030,4,3,Villa,Semi-furnished,10,17,Yes,13413000
+PROP-0939,Hyderabad,Madhapur,2401,4,5,Villa,Unfurnished,28,12,No,16867000
+PROP-0940,Hyderabad,Kondapur,896,2,2,Independent House,Fully-furnished,11,7,Yes,6434000
+PROP-0941,Pune,Hinjewadi,2016,3,2,Apartment,Unfurnished,0,13,Yes,10695000
+PROP-0942,Hyderabad,Kondapur,2471,5,4,Apartment,Unfurnished,27,14,Yes,14681000
+PROP-0943,Coimbatore,Vadavalli,2114,4,5,Villa,Fully-furnished,8,14,No,9639000
+PROP-0944,Hyderabad,Gachibowli,935,1,1,Villa,Unfurnished,28,7,Yes,6297000
+PROP-0945,Bengaluru,Sarjapur,2236,4,4,Apartment,Semi-furnished,24,11,Yes,17779000
+PROP-0946,Bengaluru,Whitefield,770,1,1,Apartment,Semi-furnished,27,0,Yes,5351000
+PROP-0947,Coimbatore,RS Puram,1757,3,4,Apartment,Unfurnished,25,8,Yes,8986000
+PROP-0948,Bengaluru,Yelahanka,1570,3,3,Apartment,Unfurnished,4,7,No,9535000
+PROP-0949,Coimbatore,RS Puram,1639,2,3,Independent House,Semi-furnished,19,11,Yes,8694000
+PROP-0950,Chennai,Velachery,1615,3,2,Apartment,Unfurnished,12,19,Yes,9596000
+PROP-0951,Bengaluru,Yelahanka,614,1,1,Apartment,Unfurnished,19,20,No,2932000
+PROP-0952,Chennai,Porur,1592,4,4,Apartment,Unfurnished,23,10,Yes,8495000
+PROP-0953,Pune,Hinjewadi,2471,3,3,Apartment,Semi-furnished,15,13,Yes,12943000
+PROP-0954,Hyderabad,Miyapur,1445,2,3,Apartment,Unfurnished,9,2,No,7406000
+PROP-0955,Pune,Hadapsar,1117,3,4,Apartment,Unfurnished,28,10,Yes,4629000
+PROP-0956,Pune,Kharadi,2590,5,5,Apartment,Semi-furnished,20,14,Yes,15559000
+PROP-0957,Hyderabad,Miyapur,753,1,1,Villa,Semi-furnished,27,14,Yes,4225000
+PROP-0958,Pune,Kharadi,1547,2,1,Apartment,Unfurnished,7,20,Yes,10215000
+PROP-0959,Coimbatore,Gandhipuram,1601,3,4,Apartment,Unfurnished,25,9,No,5849000
+PROP-0960,Hyderabad,Gachibowli,1530,1,1,Apartment,Fully-furnished,10,19,Yes,11004000
+PROP-0961,Bengaluru,Yelahanka,2440,3,4,Apartment,Semi-furnished,14,20,Yes,15862000
+PROP-0962,Hyderabad,Madhapur,1415,2,2,Apartment,Semi-furnished,26,12,No,9375000
+PROP-0963,Coimbatore,RS Puram,2546,5,4,Apartment,Semi-furnished,10,1,Yes,12558000
+PROP-0964,Chennai,OMR,687,1,1,Apartment,Unfurnished,7,7,No,3552000
+PROP-0965,Coimbatore,Vadavalli,2055,4,5,Apartment,Fully-furnished,28,16,Yes,8836000
+PROP-0966,Hyderabad,Kukatpally,1766,4,4,Independent House,Fully-furnished,29,12,Yes,9394000
+PROP-0967,Pune,Wakad,1043,3,2,Apartment,Fully-furnished,9,19,Yes,6723000
+PROP-0968,Chennai,Tambaram,1017,2,1,Apartment,Unfurnished,9,17,Yes,5324000
+PROP-0969,Coimbatore,Vadavalli,2026,4,5,Apartment,Unfurnished,7,1,No,8068000
+PROP-0970,Bengaluru,Whitefield,1857,4,5,Apartment,Unfurnished,0,18,Yes,13832000
+PROP-0971,Chennai,OMR,1803,2,3,Apartment,Unfurnished,17,7,Yes,10616000
+PROP-0972,Hyderabad,Madhapur,654,2,1,Apartment,Unfurnished,7,17,Yes,4183000
+PROP-0973,Hyderabad,Kukatpally,1776,3,3,Apartment,Semi-furnished,26,10,Yes,9772000
+PROP-0974,Hyderabad,Kondapur,2562,5,5,Apartment,Unfurnished,5,9,No,15203000
+PROP-0975,Bengaluru,Electronic City,585,1,1,Villa,Fully-furnished,19,1,No,3328000
+PROP-0976,Chennai,Anna Nagar,1511,2,2,Villa,Unfurnished,15,2,No,11275000
+PROP-0977,Bengaluru,Yelahanka,1563,2,2,Villa,Unfurnished,18,12,No,9869000
+PROP-0978,Hyderabad,Kondapur,2389,5,4,Apartment,Fully-furnished,3,11,No,15204000
+PROP-0979,Chennai,Anna Nagar,1130,3,2,Apartment,Semi-furnished,14,11,Yes,8633000
+PROP-0980,Hyderabad,Kukatpally,1525,3,4,Apartment,Semi-furnished,19,3,Yes,8193000
+PROP-0981,Hyderabad,Kukatpally,2020,4,3,Apartment,Semi-furnished,10,10,Yes,11478000
+PROP-0982,Pune,Baner,673,2,1,Apartment,Unfurnished,27,1,Yes,3972000
+PROP-0983,Hyderabad,Gachibowli,2193,3,3,Apartment,Unfurnished,16,3,Yes,15081000
+PROP-0984,Pune,Baner,2236,5,5,Apartment,Semi-furnished,11,10,Yes,13797000
+PROP-0985,Hyderabad,Kukatpally,2025,4,4,Apartment,Semi-furnished,0,12,Yes,11251000
+PROP-0986,Pune,Baner,1879,5,5,Apartment,Semi-furnished,5,13,Yes,12485000
+PROP-0987,Pune,Hadapsar,2083,4,4,Independent House,Unfurnished,14,20,Yes,10446000
+PROP-0988,Chennai,Velachery,2153,4,3,Apartment,Semi-furnished,12,17,Yes,13771000
+PROP-0989,Chennai,Velachery,2402,5,4,Independent House,Fully-furnished,27,7,Yes,14789000
+PROP-0990,Pune,Hadapsar,1428,3,2,Apartment,Unfurnished,24,16,Yes,7729000
+PROP-0991,Chennai,Tambaram,1485,2,3,Apartment,Unfurnished,4,2,Yes,8530000
+PROP-0992,Hyderabad,Miyapur,1858,3,4,Apartment,Semi-furnished,18,18,Yes,9425000
+PROP-0993,Bengaluru,Sarjapur,946,2,1,Apartment,Fully-furnished,14,8,Yes,7820000
+PROP-0994,Hyderabad,Kukatpally,2306,4,3,Apartment,Semi-furnished,3,15,No,13071000
+PROP-0995,Hyderabad,Kukatpally,2130,4,3,Apartment,Semi-furnished,20,20,No,10808000
+PROP-0996,Pune,Hinjewadi,1844,3,4,Apartment,Semi-furnished,16,14,Yes,9266000
+PROP-0997,Hyderabad,Miyapur,1168,3,3,Apartment,Unfurnished,2,19,No,6377000
+PROP-0998,Chennai,OMR,1263,2,3,Apartment,Semi-furnished,14,0,Yes,8076000
+PROP-0999,Coimbatore,Peelamedu,1442,2,2,Villa,Unfurnished,22,3,No,6940000
+PROP-1000,Hyderabad,Kondapur,1908,2,3,Apartment,Semi-furnished,10,13,Yes,11912000
